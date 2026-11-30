@@ -26,6 +26,7 @@ SOURCES = [
     {"url": "https://ittza7aa.com/repo.json", "type": "altstore", "prefix": "ittza", "label": "IttzA7aa"},
     {"url": "https://community-apps.sidestore.io/sidecommunity.json", "type": "altstore", "prefix": "ss", "label": "SideStore精选"},
     {"url": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/all-apps.json", "type": "altstore", "prefix": "altg", "label": "AltGallery"},
+    {"url": "https://ipa.g201.com/data/source.json", "type": "altstore", "prefix": "g201", "label": "巨魔ProIPAStore"},
     {"url": "https://ccxhuan.top/appstore", "type": "esign", "prefix": "ccx", "label": "ccxhuan源"},
     {"url": "https://yxy.ioswg.com/appstore", "type": "esign", "prefix": "yxy", "label": "yxy源"},
     {"url": "https://qnq.ioswg.com/appstore", "type": "esign", "prefix": "qnq", "label": "qnq源"},
@@ -46,6 +47,63 @@ TYPE_CATEGORY = {
     5: "utilities",
 }
 
+# 部分源（如 ipa.g201.com）使用中文 category，需归一化到 AltStore 四大类
+CN_CATEGORY_MAP = {
+    "应用商店": "utilities",
+    "影音娱乐": "entertainment",
+    "影音": "entertainment",
+    "音乐": "entertainment",
+    "视频": "entertainment",
+    "模拟器": "games",
+    "游戏": "games",
+    "网络工具": "utilities",
+    "其他": "other",
+    "开发调试": "utilities",
+    "社交通讯": "utilities",
+    "社交": "utilities",
+    "系统工具": "utilities",
+    "阅读漫画": "entertainment",
+    "阅读": "entertainment",
+    "越狱组件": "utilities",
+    "实用工具": "utilities",
+    "效率工具": "utilities",
+}
+
+# 英文别名 -> 四大类
+EN_CATEGORY_ALIAS = {
+    "utility": "utilities", "utilities": "utilities", "tools": "utilities",
+    "tool": "utilities", "productivity": "utilities", "social": "utilities",
+    "game": "games", "games": "games", "action": "games", "arcade": "games",
+    "entertainment": "entertainment", "music": "entertainment",
+    "video": "entertainment", "media": "entertainment", "news": "entertainment",
+    "books": "entertainment", "other": "other", "misc": "other",
+}
+
+# 源自带的中文分类 -> 细分标签（比关键词推断更准）
+CN_CATEGORY_FINE = {
+    "应用商店": "系统工具",
+    "影音娱乐": "影音",
+    "影音": "影音",
+    "音乐": "影音",
+    "视频": "影音",
+    "模拟器": "游戏",
+    "游戏": "游戏",
+    "网络工具": "网络工具",
+    "其他": "其他",
+    "开发调试": "系统工具",
+    "社交通讯": "社交",
+    "社交": "社交",
+    "系统工具": "系统工具",
+    "阅读漫画": "阅读",
+    "阅读": "阅读",
+    "越狱组件": "系统工具",
+    "实用工具": "系统工具",
+    "效率工具": "办公",
+}
+
+# esign 源 type 字段 -> 细分标签
+TYPE_FINE = {2: "游戏", 3: "影音", 0: "其他"}
+
 MAX_DESC = 300
 
 GAME_KW = ["游戏", "game", "斗地主", "麻将", "消消乐", "赛车", "rpg", "模拟器", "minecraft", "我的世界", "酷跑", "棋牌", "捕鱼", "传奇", "三国", "西游", "五子棋", "象棋", "围棋", "泡泡龙", "街机", "射击", "冒险", "解谜", "休闲"]
@@ -60,6 +118,30 @@ def infer_category(name):
     if any(k in n for k in MEDIA_KW):
         return "entertainment"
     return "utilities"
+
+
+def normalize_category(cat, name=""):
+    """把任意来源的 category 归一化到 AltStore 四大类（utilities/games/entertainment/other）。"""
+    if not cat:
+        return infer_category(name)
+    c = str(cat).strip()
+    if c in ("utilities", "games", "entertainment", "other"):
+        return c
+    if c in CN_CATEGORY_MAP:
+        return CN_CATEGORY_MAP[c]
+    low = c.lower()
+    if low in EN_CATEGORY_ALIAS:
+        return EN_CATEGORY_ALIAS[low]
+    return infer_category(name)
+
+
+def source_fine_label(cat, name=""):
+    """优先用源自带的分类（中文分类更准），否则回退到关键词推断。"""
+    if cat:
+        c = str(cat).strip()
+        if c in CN_CATEGORY_FINE:
+            return CN_CATEGORY_FINE[c]
+    return None
 
 
 # 细分分类（按顺序匹配，命中第一个即返回）
@@ -169,12 +251,13 @@ def process_esign(src, prefix, label):
             "localizedDescription": desc or name,
             "iconURL": a.get("iconURL", ""),
             "tintColor": tint,
-            "category": TYPE_CATEGORY.get(a.get("type"), "other"),
+            "category": normalize_category(TYPE_CATEGORY.get(a.get("type")), name),
             "version": ver,
             "versionDate": date,
             "versionDescription": desc,
             "downloadURL": dl,
             "size": parse_size(a.get("size")),
+            "_fine": TYPE_FINE.get(a.get("type")),
         })
     return out, skipped
 
@@ -208,7 +291,8 @@ def process_altstore(src, prefix, label):
         desc = trim_desc(a.get("localizedDescription"))
         subtitle = (a.get("subtitle") or (desc.split("\n")[0] if desc else name) or "").strip()
         icon = a.get("iconURL") or a.get("icon") or ""
-        cat = a.get("category") or TYPE_CATEGORY.get(a.get("type")) or infer_category(name)
+        raw_cat = a.get("category")
+        cat = normalize_category(raw_cat or TYPE_CATEGORY.get(a.get("type")), name)
         dev = (a.get("developerName") or label or "").strip() or label
 
         out.append({
@@ -225,6 +309,7 @@ def process_altstore(src, prefix, label):
             "versionDescription": desc,
             "downloadURL": dl,
             "size": parse_size(a.get("size") or v0.get("size")),
+            "_fine": source_fine_label(raw_cat, name),
         })
     return out, skipped
 
@@ -378,9 +463,10 @@ def main():
     merged = merge(all_apps)
     dupes = len(all_apps) - len(merged)
 
-    # 给每个应用名加细分分类前缀
+    # 给每个应用名加细分分类前缀（优先用源自带分类，其次关键词推断）
     for app in merged:
-        app["name"] = "[%s] %s" % (infer_fine_category(app["name"]), app["name"])
+        label = app.pop("_fine", None) or infer_fine_category(app["name"])
+        app["name"] = "[%s] %s" % (label, app["name"])
 
     # 合并版
     write_json(OUT, build_source("小王的ipa资源聚合", "com.iospo.wz", merged))
