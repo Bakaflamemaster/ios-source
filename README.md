@@ -18,6 +18,19 @@ https://raw.githubusercontent.com/Bakaflamemaster/ios-source/main/apps.json
 
 在 SideStore / LiveContainer 的「添加源」处粘贴即可导入。
 
+## 分类源（按需导入，加载更快）
+
+除合并源外，也可按类别分别导入：
+
+| 分类 | 应用数 | 源地址 |
+|------|:---:|------|
+| 工具 | 1072 | `https://gh-proxy.com/https://raw.githubusercontent.com/Bakaflamemaster/ios-source/main/apps_tools.json` |
+| 游戏 | 131 | `https://gh-proxy.com/https://raw.githubusercontent.com/Bakaflamemaster/ios-source/main/apps_games.json` |
+| 影音 | 8 | `https://gh-proxy.com/https://raw.githubusercontent.com/Bakaflamemaster/ios-source/main/apps_media.json` |
+| 其他 | 291 | `https://gh-proxy.com/https://raw.githubusercontent.com/Bakaflamemaster/ios-source/main/apps_other.json` |
+
+> 以上为 gh-proxy 加速链接（国内可用）；raw 直链去掉前面的 `https://gh-proxy.com/` 前缀即可。
+
 ## 收录应用
 
 共 **1502** 个应用，聚合自以下软件源（已转换为 AltStore 格式并去重）：
