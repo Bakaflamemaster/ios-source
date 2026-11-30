@@ -1,36 +1,73 @@
-# ios-source
+# ios-source — 小王的ipa资源聚合
 
-iOS 软件源（AltStore / SideStore / LiveContainer 格式）。
+聚合多个 iOS 软件源的 AltStore / SideStore / LiveContainer 源。
 
 ## 源地址
 
-### 源 1：小王的ipa资源聚合
+推荐（国内可直连，gh-proxy 加速）：
+
+```
+https://gh-proxy.com/https://raw.githubusercontent.com/Bakaflamemaster/ios-source/main/apps.json
+```
+
+直链（海外 / 代理环境）：
 
 ```
 https://raw.githubusercontent.com/Bakaflamemaster/ios-source/main/apps.json
 ```
 
-### 源 2：情海网盘 iOS资源专区
+在 SideStore / LiveContainer 的「添加源」处粘贴即可导入。
+
+## 分类源（按需导入，加载更快）
+
+除合并源外，也可按类别分别导入：
+
+| 分类 | 应用数 | 源地址 |
+|------|:---:|------|
+| 工具 | 2869 | `https://gh-proxy.com/https://raw.githubusercontent.com/Bakaflamemaster/ios-source/main/apps_tools.json` |
+| 游戏 | 147 | `https://gh-proxy.com/https://raw.githubusercontent.com/Bakaflamemaster/ios-source/main/apps_games.json` |
+| 影音 | 244 | `https://gh-proxy.com/https://raw.githubusercontent.com/Bakaflamemaster/ios-source/main/apps_media.json` |
+| 其他 | 262 | `https://gh-proxy.com/https://raw.githubusercontent.com/Bakaflamemaster/ios-source/main/apps_other.json` |
+
+> 以上为 gh-proxy 加速链接（国内可用）；raw 直链去掉前面的 `https://gh-proxy.com/` 前缀即可。
+
+## 收录应用
+
+共 **3522** 个应用，聚合自以下软件源（已转换为 AltStore 格式并去重）：
+
+- 小王子源（wz.iospo.cn/appstore）
+- 酷卡源（app.ioskuka.com/appstore）
+- ZZS IPA Store（repo.zrh.jp）
+- AppTesters IPA Repo（repo.apptesters.org）
+- Ittz_A7aa（ittza7aa.com）
+- 情海网盘（qinghai.json，静态源）
+
+完整清单见 [apps_list.md](./apps_list.md) 或 [apps_list.csv](./apps_list.csv)。
+
+## 情海源（静态）
+
+情海网盘源单独存放于 [qinghai.json](./qinghai.json)，**不参与自动更新**，内容保持静态；它已同时合并进上面的 `apps.json` 和分类源中。
+
+情海源独立订阅地址：
 
 ```
-https://raw.githubusercontent.com/Bakaflamemaster/ios-source/main/qinghai.json
+https://gh-proxy.com/https://raw.githubusercontent.com/Bakaflamemaster/ios-source/main/qinghai.json
 ```
 
-在 SideStore / LiveContainer 中「添加源」处粘贴对应地址即可导入。
+## 自动更新
 
-## 更新方式
-
-- `apps.json`：由 GitHub Actions 每小时自动同步（源：wz.iospo.cn）。
-- `qinghai.json`：手动更新（源：wp.iosqh.top），本地运行 `python build_iosqh.py` 后提交。
+本仓库通过 GitHub Actions 每小时自动拉取各源、转换并合并更新 `apps.json`，无需手动维护。
 
 ## 本地转换
 
+`convert_source.py` 可手动拉取多源并转换合并：
+
 ```bash
-python convert_source.py    # 小王子源 -> apps.json
-python build_iosqh.py       # 情海网盘 -> qinghai.json
+python convert_source.py
 ```
 
 ## 注意
 
-- 两个源均不含真实 `bundleIdentifier`，转换时合成了唯一 ID（可正常安装，但不会覆盖原版 App）。
-- 应用 IPA 均来自互联网收集，仅供学习测试，请自行甄别风险。
+- 原始源不含 `bundleIdentifier`，转换时合成唯一 ID（可正常安装，但不会覆盖原版 App）。
+- 各源中锁定付费 / 无下载链接的应用未收录。
+- 应用 IPA 均来自互联网收集，仅供学习测试，请在 24 小时内卸载。
