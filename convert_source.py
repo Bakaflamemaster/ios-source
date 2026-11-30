@@ -192,6 +192,32 @@ def merge(apps):
     return list(by_name.values())
 
 
+def build_source(name, identifier, apps):
+    return {
+        "name": name,
+        "identifier": identifier,
+        "subtitle": "IPA及插件均来自互联网收集",
+        "description": "聚合多个 iOS 软件源（AltStore 格式），仅供学习测试，请在 24 小时内卸载。",
+        "iconURL": "",
+        "website": "https://github.com/Bakaflamemaster/ios-source",
+        "apps": apps,
+    }
+
+
+def write_json(path, obj):
+    with open(path, "w", encoding="utf-8") as f:
+        json.dump(obj, f, ensure_ascii=False, separators=(",", ":"))
+
+
+# 分类：category -> (输出文件, 中文名)
+CATEGORY_FILES = [
+    ("utilities", "apps_tools.json", "工具"),
+    ("games", "apps_games.json", "游戏"),
+    ("entertainment", "apps_media.json", "影音"),
+    ("other", "apps_other.json", "其他"),
+]
+
+
 def main():
     all_apps = []
     total_skipped = 0
@@ -210,24 +236,23 @@ def main():
     merged = merge(all_apps)
     dupes = len(all_apps) - len(merged)
 
-    out = {
-        "name": "小王的ipa资源聚合",
-        "identifier": "com.iospo.wz",
-        "subtitle": "IPA及插件均来自互联网收集",
-        "description": "聚合多个 iOS 软件源（AltStore 格式），仅供学习测试，请在 24 小时内卸载。",
-        "iconURL": "",
-        "website": "https://github.com/Bakaflamemaster/ios-source",
-        "apps": merged,
-    }
+    # 合并版
+    write_json(OUT, build_source("小王的ipa资源聚合", "com.iospo.wz", merged))
 
-    with open(OUT, "w", encoding="utf-8") as f:
-        json.dump(out, f, ensure_ascii=False, separators=(",", ":"))
+    # 分类版
+    print()
+    print("分类源输出:")
+    for cat, fname, cname in CATEGORY_FILES:
+        cat_apps = [a for a in merged if a.get("category") == cat]
+        write_json(fname, build_source("小王的ipa资源聚合 · " + cname, "com.iospo.wz." + cat, cat_apps))
+        print("  %s（%s）: %d 个 -> %s" % (cname, cat, len(cat_apps), fname))
 
     import os
     size = os.path.getsize(OUT)
+    print()
     print("合并完成 ->", OUT)
     print("合并后应用总数:", len(merged), "（去重", dupes, "个，跳过", total_skipped, "个）")
-    print("文件大小: %.2f MB" % (size / 1024 / 1024))
+    print("合并版文件大小: %.2f MB" % (size / 1024 / 1024))
 
 
 if __name__ == "__main__":
