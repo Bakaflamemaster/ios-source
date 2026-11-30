@@ -24,6 +24,11 @@ SOURCES = [
     {"url": "https://repo.zrh.jp/source.json", "type": "altstore", "prefix": "zrh", "label": "ZZS源"},
     {"url": "https://repo.apptesters.org/", "type": "altstore", "prefix": "at", "label": "AppTesters"},
     {"url": "https://ittza7aa.com/repo.json", "type": "altstore", "prefix": "ittza", "label": "IttzA7aa"},
+    {"url": "https://community-apps.sidestore.io/sidecommunity.json", "type": "altstore", "prefix": "ss", "label": "SideStore精选"},
+    {"url": "https://ccxhuan.top/appstore", "type": "esign", "prefix": "ccx", "label": "ccxhuan源"},
+    {"url": "https://yxy.ioswg.com/appstore", "type": "esign", "prefix": "yxy", "label": "yxy源"},
+    {"url": "https://qnq.ioswg.com/appstore", "type": "esign", "prefix": "qnq", "label": "qnq源"},
+    {"url": "https://app.jikebird.com/appstore", "type": "esign", "prefix": "jike", "label": "jikebird源"},
 ]
 
 # 静态源：不下载、不自动更新，直接读取仓库内已有的本地文件参与合并
@@ -269,8 +274,12 @@ def main():
     total_skipped = 0
     for s in SOURCES:
         print("下载源 [%s]: %s" % (s["type"], s["url"]))
-        raw = download(s["url"])
-        src = json.loads(raw)
+        try:
+            raw = download(s["url"])
+            src = json.loads(raw)
+        except Exception as e:
+            print("  下载/解析失败，跳过该源:", type(e).__name__, str(e)[:100])
+            continue
         if s["type"] == "esign":
             apps, skipped = process_esign(src, s["prefix"], s["label"])
         else:
