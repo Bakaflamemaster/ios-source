@@ -25,9 +25,9 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          # 只提交自动生成的源文件（白名单），静态资源一律不动：
-          # qinghai.json / qinghai_files.md / build_iosqh.py / README.md / apps_list.* / convert_source.py
-          git add apps.json apps_tools.json apps_games.json apps_media.json apps_other.json xiaowangzi_altstore.json
+          # 只提交自动生成的源文件与清单（白名单），静态资源一律不动：
+          # qinghai.json / qinghai_files.md / build_iosqh.py / README.md / convert_source.py
+          git add apps.json apps_tools.json apps_games.json apps_media.json apps_other.json xiaowangzi_altstore.json apps_list.md apps_list.csv
           if git diff --cached --quiet; then
             echo "No changes detected, skip commit."
           else
