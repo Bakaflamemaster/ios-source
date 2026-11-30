@@ -24,16 +24,16 @@ https://raw.githubusercontent.com/Bakaflamemaster/ios-source/main/apps.json
 
 | 分类 | 应用数 | 源地址 |
 |------|:---:|------|
-| 工具 | 2913 | `https://gh-proxy.com/https://raw.githubusercontent.com/Bakaflamemaster/ios-source/main/apps_tools.json` |
-| 游戏 | 147 | `https://gh-proxy.com/https://raw.githubusercontent.com/Bakaflamemaster/ios-source/main/apps_games.json` |
-| 影音 | 246 | `https://gh-proxy.com/https://raw.githubusercontent.com/Bakaflamemaster/ios-source/main/apps_media.json` |
-| 其他 | 251 | `https://gh-proxy.com/https://raw.githubusercontent.com/Bakaflamemaster/ios-source/main/apps_other.json` |
+| 工具 | 3044 | `https://gh-proxy.com/https://raw.githubusercontent.com/Bakaflamemaster/ios-source/main/apps_tools.json` |
+| 游戏 | 177 | `https://gh-proxy.com/https://raw.githubusercontent.com/Bakaflamemaster/ios-source/main/apps_games.json` |
+| 影音 | 322 | `https://gh-proxy.com/https://raw.githubusercontent.com/Bakaflamemaster/ios-source/main/apps_media.json` |
+| 其他 | 275 | `https://gh-proxy.com/https://raw.githubusercontent.com/Bakaflamemaster/ios-source/main/apps_other.json` |
 
 > 以上为 gh-proxy 加速链接（国内可用）；raw 直链去掉前面的 `https://gh-proxy.com/` 前缀即可。
 
 ## 收录应用
 
-共 **3557** 个应用，聚合自以下软件源（已转换为 AltStore 格式并去重）：
+共 **3818** 个应用，聚合自以下软件源（已转换为 AltStore 格式并去重）：
 
 - 小王子源（wz.iospo.cn/appstore）
 - 酷卡源（app.ioskuka.com/appstore）
@@ -42,9 +42,10 @@ https://raw.githubusercontent.com/Bakaflamemaster/ios-source/main/apps.json
 - Ittz_A7aa（ittza7aa.com）
 - SideStore Team Picks（community-apps.sidestore.io）
 - AltGallery（bebound/AltGallery）
+- 巨魔Pro IPA Store（ipa.g201.com）
 - 情海网盘（qinghai.json，静态源）
 
-> 每个应用名前的 `[分类]` 标签由关键词自动归类，新增应用会在每次更新时自动打标。
+> 每个应用名前的 `[分类]` 标签优先采用源自带分类（更准），源未提供时才按关键词推断；新增应用会在每次更新时自动打标。
 
 完整清单见 [apps_list.md](./apps_list.md) 或 [apps_list.csv](./apps_list.csv)（随每次自动更新同步刷新）。
 
