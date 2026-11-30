@@ -1,22 +1,23 @@
 # -*- coding: utf-8 -*-
 """
-把小王子 iOS 源 (wz.iospo.cn/appstore 的爱签/ESign 格式)
-转换为 AltStore / SideStore / LiveContainer 源格式 (apps.json)。
+把多个 iOS 软件源（爱签/ESign 格式）转换为 AltStore 源格式并合并去重。
+
+- 自动下载各源
+- 跳过无下载链接（信息卡 / 锁定付费）的应用
+- 按应用名去重，同名保留版本更新者
 """
 import json
 import re
 import hashlib
+import urllib.request
 
-SRC = "appstore_raw.txt"
 OUT = "xiaowangzi_altstore.json"
 
-def make_bundle(name):
-    """生成确定性的 bundleIdentifier（源里没有，只能合成唯一 ID）。"""
-    ascii_slug = re.sub(r"[^a-zA-Z0-9]+", "", name).lower()
-    if not ascii_slug:
-        ascii_slug = "app"
-    h = hashlib.md5(name.encode("utf-8")).hexdigest()[:4]
-    return "com.iospo.wz.%s%s" % (ascii_slug, h)
+# 源列表：prefix 用于区分 bundleIdentifier 前缀，label 作为 developerName
+SOURCES = [
+    {"url": "https://wz.iospo.cn/appstore", "prefix": "wz", "label": "小王子源"},
+    {"url": "https://app.ioskuka.com/appstore", "prefix": "kuka", "label": "酷卡源"},
+]
 
 TYPE_CATEGORY = {
     0: "other",
@@ -24,24 +25,38 @@ TYPE_CATEGORY = {
     2: "games",
     3: "entertainment",
     4: "utilities",
+    5: "utilities",
 }
+
+
+def download(url):
+    req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0"})
+    return urllib.request.urlopen(req, timeout=60).read().decode("utf-8")
+
+
+def make_bundle(name, prefix):
+    """生成确定性的 bundleIdentifier（源里没有，只能合成唯一 ID）。"""
+    ascii_slug = re.sub(r"[^a-zA-Z0-9]+", "", name).lower()
+    if not ascii_slug:
+        ascii_slug = "app"
+    h = hashlib.md5(name.encode("utf-8")).hexdigest()[:4]
+    return "com.iospo.%s.%s%s" % (prefix, ascii_slug, h)
+
 
 def normalize_version(version, download_url):
     """尽量提取出真正的版本号；提取不到就用 1.0。"""
     v = (version or "").strip()
-    m = re.match(r"^\d+(\.\d+){0,3}$", v)
-    if m:
+    if re.match(r"^\d+(\.\d+){0,3}$", v):
         return v
-    # 从版本字段里找版本号
     m = re.search(r"\d+(\.\d+){1,3}", v)
     if m:
         return m.group(0)
-    # 从下载链接里找版本号
     if download_url:
         m = re.search(r"\d+(\.\d+){1,3}", download_url)
         if m:
             return m.group(0)
     return "1.0"
+
 
 def parse_size(s):
     try:
@@ -49,24 +64,21 @@ def parse_size(s):
     except (TypeError, ValueError):
         return 0
 
+
 def parse_date(s):
-    # "2026-11-12T15:17:07+08:00" -> "2026-11-12"
     if not s:
         return "2026-01-01"
     return s[:10]
 
-def main():
-    with open(SRC, encoding="utf-8") as f:
-        src = json.load(f)
 
+def convert_source(src, prefix, label):
     converted = []
-    skipped = []
-
+    skipped = 0
     for a in src.get("apps", []):
         name = a.get("name", "")
         dl = (a.get("downloadURL") or "").strip()
         if not dl:
-            skipped.append((name, "无下载链接(信息卡或锁定付费)"))
+            skipped += 1
             continue
 
         ver = normalize_version(a.get("version"), dl)
@@ -79,8 +91,8 @@ def main():
 
         app = {
             "name": name,
-            "bundleIdentifier": make_bundle(name),
-            "developerName": "小王子iOS源",
+            "bundleIdentifier": make_bundle(name, prefix),
+            "developerName": label,
             "subtitle": subtitle,
             "localizedDescription": desc or name,
             "iconURL": a.get("iconURL", ""),
@@ -93,7 +105,6 @@ def main():
             "downloadURL": dl,
             "size": parse_size(a.get("size")),
         }
-        # 附带单个版本的 versions 数组，兼容新版客户端
         app["versions"] = [{
             "version": ver,
             "date": date,
@@ -101,30 +112,50 @@ def main():
             "size": parse_size(a.get("size")),
         }]
         converted.append(app)
+    return converted, skipped
 
-    # 顶部说明
-    msg = (src.get("message") or "").strip()
-    description = "小王子 iOS 软件源（AltStore 转换版）。\n\n" + msg
+
+def merge(apps):
+    """按 name 去重，同名保留 versionDate 更新者。"""
+    seen = {}
+    for app in apps:
+        name = app["name"]
+        if name not in seen or app["versionDate"] > seen[name]["versionDate"]:
+            seen[name] = app
+    return list(seen.values())
+
+
+def main():
+    all_apps = []
+    total_skipped = 0
+    for s in SOURCES:
+        print("下载源:", s["url"])
+        raw = download(s["url"])
+        src = json.loads(raw)
+        apps, skipped = convert_source(src, s["prefix"], s["label"])
+        all_apps.extend(apps)
+        total_skipped += skipped
+        print("  转换 %d 个，跳过锁定/无链接 %d 个" % (len(apps), skipped))
+
+    merged = merge(all_apps)
+    dupes = len(all_apps) - len(merged)
 
     out = {
         "name": "小王的ipa资源聚合",
         "identifier": "com.iospo.wz",
         "subtitle": "IPA及插件均来自互联网收集",
-        "description": description,
-        "iconURL": src.get("sourceicon", ""),
-        "website": src.get("sourceURL", "https://wz.iospo.cn/appstore"),
-        "apps": converted,
+        "description": "聚合多个 iOS 软件源（AltStore 格式），仅供学习测试，请在 24 小时内卸载。",
+        "iconURL": "",
+        "website": "https://github.com/Bakaflamemaster/ios-source",
+        "apps": merged,
     }
 
     with open(OUT, "w", encoding="utf-8") as f:
         json.dump(out, f, ensure_ascii=False, indent=2)
 
-    print("转换完成 ->", OUT)
-    print("成功转换应用数:", len(converted))
-    print()
-    print("跳过的应用(无下载链接):", len(skipped))
-    for n, r in skipped:
-        print("  -", n, "|", r)
+    print("合并完成 ->", OUT)
+    print("合并后应用总数:", len(merged), "（去重", dupes, "个，跳过锁定", total_skipped, "个）")
+
 
 if __name__ == "__main__":
     main()

@@ -15,10 +15,7 @@ jobs:
       - name: Checkout
         uses: actions/checkout@v4
 
-      - name: Download input source
-        run: curl -sL "https://wz.iospo.cn/appstore" -o appstore_raw.txt
-
-      - name: Convert to AltStore format
+      - name: Convert and merge sources
         run: python3 convert_source.py
 
       - name: Copy to apps.json
