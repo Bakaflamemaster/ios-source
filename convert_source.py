@@ -26,6 +26,11 @@ SOURCES = [
     {"url": "https://ittza7aa.com/repo.json", "type": "altstore", "prefix": "ittza", "label": "IttzA7aa"},
 ]
 
+# 静态源：不下载、不自动更新，直接读取仓库内已有的本地文件参与合并
+STATIC_SOURCES = [
+    {"file": "qinghai.json", "type": "altstore", "prefix": "qh", "label": "情海网盘"},
+]
+
 TYPE_CATEGORY = {
     0: "other",
     1: "utilities",
@@ -36,6 +41,19 @@ TYPE_CATEGORY = {
 }
 
 MAX_DESC = 300
+
+GAME_KW = ["游戏", "game", "斗地主", "麻将", "消消乐", "赛车", "rpg", "模拟器", "minecraft", "我的世界", "酷跑", "棋牌", "捕鱼", "传奇", "三国", "西游", "五子棋", "象棋", "围棋", "泡泡龙", "街机", "射击", "冒险", "解谜", "休闲"]
+MEDIA_KW = ["影视", "视频", "音乐", "music", "video", "短剧", "直播", "电视", "影院", "听书", "小说", "漫画", "阅读", "电台", "追剧", "电影", "播放器", "mv", "ktv", "点歌", "动漫", "综艺", "壁纸", "铃声", "tv"]
+
+
+def infer_category(name):
+    """源里没有 category 时，按应用名关键词粗略推断类别。"""
+    n = (name or "").lower()
+    if any(k in n for k in GAME_KW):
+        return "games"
+    if any(k in n for k in MEDIA_KW):
+        return "entertainment"
+    return "utilities"
 
 
 def download(url):
@@ -156,7 +174,7 @@ def process_altstore(src, prefix, label):
         desc = trim_desc(a.get("localizedDescription"))
         subtitle = (a.get("subtitle") or (desc.split("\n")[0] if desc else name) or "").strip()
         icon = a.get("iconURL") or a.get("icon") or ""
-        cat = a.get("category") or TYPE_CATEGORY.get(a.get("type"), "other")
+        cat = a.get("category") or TYPE_CATEGORY.get(a.get("type")) or infer_category(name)
         dev = (a.get("developerName") or label or "").strip() or label
 
         out.append({
@@ -229,6 +247,19 @@ def main():
             apps, skipped = process_esign(src, s["prefix"], s["label"])
         else:
             apps, skipped = process_altstore(src, s["prefix"], s["label"])
+        all_apps.extend(apps)
+        total_skipped += skipped
+        print("  收录 %d 个，跳过 %d 个" % (len(apps), skipped))
+
+    for s in STATIC_SOURCES:
+        print("读取静态源 [%s]: %s" % (s["type"], s["file"]))
+        try:
+            with open(s["file"], encoding="utf-8") as f:
+                src = json.load(f)
+        except (FileNotFoundError, json.JSONDecodeError) as e:
+            print("  静态源读取失败，跳过:", e)
+            continue
+        apps, skipped = process_altstore(src, s["prefix"], s["label"])
         all_apps.extend(apps)
         total_skipped += skipped
         print("  收录 %d 个，跳过 %d 个" % (len(apps), skipped))
