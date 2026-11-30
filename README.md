@@ -24,23 +24,27 @@ https://raw.githubusercontent.com/Bakaflamemaster/ios-source/main/apps.json
 
 | 分类 | 应用数 | 源地址 |
 |------|:---:|------|
-| 工具 | 2869 | `https://gh-proxy.com/https://raw.githubusercontent.com/Bakaflamemaster/ios-source/main/apps_tools.json` |
+| 工具 | 2913 | `https://gh-proxy.com/https://raw.githubusercontent.com/Bakaflamemaster/ios-source/main/apps_tools.json` |
 | 游戏 | 147 | `https://gh-proxy.com/https://raw.githubusercontent.com/Bakaflamemaster/ios-source/main/apps_games.json` |
-| 影音 | 244 | `https://gh-proxy.com/https://raw.githubusercontent.com/Bakaflamemaster/ios-source/main/apps_media.json` |
-| 其他 | 262 | `https://gh-proxy.com/https://raw.githubusercontent.com/Bakaflamemaster/ios-source/main/apps_other.json` |
+| 影音 | 246 | `https://gh-proxy.com/https://raw.githubusercontent.com/Bakaflamemaster/ios-source/main/apps_media.json` |
+| 其他 | 251 | `https://gh-proxy.com/https://raw.githubusercontent.com/Bakaflamemaster/ios-source/main/apps_other.json` |
 
 > 以上为 gh-proxy 加速链接（国内可用）；raw 直链去掉前面的 `https://gh-proxy.com/` 前缀即可。
 
 ## 收录应用
 
-共 **3522** 个应用，聚合自以下软件源（已转换为 AltStore 格式并去重）：
+共 **3557** 个应用，聚合自以下软件源（已转换为 AltStore 格式并去重）：
 
 - 小王子源（wz.iospo.cn/appstore）
 - 酷卡源（app.ioskuka.com/appstore）
 - ZZS IPA Store（repo.zrh.jp）
 - AppTesters IPA Repo（repo.apptesters.org）
 - Ittz_A7aa（ittza7aa.com）
+- SideStore Team Picks（community-apps.sidestore.io）
+- AltGallery（bebound/AltGallery）
 - 情海网盘（qinghai.json，静态源）
+
+> 每个应用名前的 `[分类]` 标签由关键词自动归类，新增应用会在每次更新时自动打标。
 
 完整清单见 [apps_list.md](./apps_list.md) 或 [apps_list.csv](./apps_list.csv)。
 
@@ -56,7 +60,9 @@ https://gh-proxy.com/https://raw.githubusercontent.com/Bakaflamemaster/ios-sourc
 
 ## 自动更新
 
-本仓库通过 GitHub Actions 每小时自动拉取各源、转换并合并更新 `apps.json`，无需手动维护。
+本仓库通过 GitHub Actions **每 6 小时**自动拉取各源、转换并合并更新（UTC 0/6/12/18 点，即北京时间 8/14/20/2 点），无需手动维护，也可在 Actions 页手动触发。
+
+自动更新**只写入**这些生成文件：`apps.json` 及 4 个分类源（`apps_tools/games/media/other.json`）。以下静态资源**不会被自动更新改动**：`qinghai.json`、`qinghai_files.md`、`build_iosqh.py`、`README.md`、`apps_list.md`、`apps_list.csv`、`convert_source.py`。
 
 ## 本地转换
 
