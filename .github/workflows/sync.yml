@@ -2,7 +2,7 @@ name: Sync iOS Source
 
 on:
   schedule:
-    - cron: '0 * * * *'   # 每小时整点 (UTC)
+    - cron: '0 */6 * * *'   # 每 6 小时 (UTC 0/6/12/18 点，即北京时间 8/14/20/2 点)
   workflow_dispatch:        # 支持手动触发
 
 permissions:
@@ -25,10 +25,12 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add -A
+          # 只提交自动生成的源文件（白名单），静态资源一律不动：
+          # qinghai.json / qinghai_files.md / build_iosqh.py / README.md / apps_list.* / convert_source.py
+          git add apps.json apps_tools.json apps_games.json apps_media.json apps_other.json xiaowangzi_altstore.json
           if git diff --cached --quiet; then
             echo "No changes detected, skip commit."
           else
-            git commit -m "chore: sync apps.json"
+            git commit -m "chore: sync sources (every 6h)"
             git push
           fi
