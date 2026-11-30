@@ -1,24 +1,39 @@
-# ios-source
+# ios-source — 小王的ipa资源聚合
 
-小王子 iOS 软件源（AltStore / SideStore / LiveContainer 格式）。
+聚合多个 iOS 软件源的 AltStore / SideStore / LiveContainer 源。
 
 ## 源地址
+
+推荐（国内可直连，gh-proxy 加速）：
+
+```
+https://gh-proxy.com/https://raw.githubusercontent.com/Bakaflamemaster/ios-source/main/apps.json
+```
+
+直链（海外 / 代理环境）：
 
 ```
 https://raw.githubusercontent.com/Bakaflamemaster/ios-source/main/apps.json
 ```
 
-在 SideStore / LiveContainer 中「添加源」处粘贴该地址即可导入。
+在 SideStore / LiveContainer 的「添加源」处粘贴即可导入。
 
-## 说明
+## 收录应用
 
-- 源数据来自[小王子 iOS 官方软件源](https://wz.iospo.cn/appstore)（爱签 / ESign 格式），已转换为 AltStore 源格式。
-- 共收录 **63** 个应用（工具、游戏、影音等）。
-- 原源中 22 个锁定付费 / 信息卡应用因无直接下载链接，未收录。
+共 **84** 个应用，来自以下软件源（爱签 / ESign 格式，已转换为 AltStore 格式）：
+
+- 小王子源（wz.iospo.cn/appstore）：60 个
+- 酷卡源（app.ioskuka.com/appstore）：25 个
+
+完整清单见 [apps_list.md](./apps_list.md) 或 [apps_list.csv](./apps_list.csv)。
+
+## 自动更新
+
+本仓库通过 GitHub Actions 每小时自动拉取各源、转换并合并更新 `apps.json`，无需手动维护。
 
 ## 本地转换
 
-`convert_source.py` 可将原始源重新转换为本格式：
+`convert_source.py` 可手动拉取多源并转换合并：
 
 ```bash
 python convert_source.py
@@ -26,5 +41,6 @@ python convert_source.py
 
 ## 注意
 
-- 原始源中不含 `bundleIdentifier`，转换时用 `com.iospo.wz.<name><hash>` 合成了唯一 ID（可正常安装，但不会覆盖原版 App）。
-- 应用 IPA 均来自互联网收集，仅供学习测试，请自行甄别风险。
+- 原始源不含 `bundleIdentifier`，转换时合成唯一 ID（可正常安装，但不会覆盖原版 App）。
+- 各源中锁定付费 / 无下载链接的应用未收录。
+- 应用 IPA 均来自互联网收集，仅供学习测试，请在 24 小时内卸载。
