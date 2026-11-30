@@ -107,7 +107,7 @@ def main():
     description = "小王子 iOS 软件源（AltStore 转换版）。\n\n" + msg
 
     out = {
-        "name": src.get("name", "小王子iOS软件源"),
+        "name": "小王的ipa资源聚合",
         "identifier": "com.iospo.wz",
         "subtitle": "IPA及插件均来自互联网收集",
         "description": description,
