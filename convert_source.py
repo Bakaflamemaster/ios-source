@@ -261,6 +261,79 @@ def write_json(path, obj):
         json.dump(obj, f, ensure_ascii=False, separators=(",", ":"))
 
 
+# 4 大类 -> 中文名（清单与分类源共用）
+CAT_CN = {
+    "utilities": "工具",
+    "games": "游戏",
+    "entertainment": "影音",
+    "other": "其他",
+}
+CAT_ORDER = ["工具", "游戏", "影音", "其他"]
+
+
+def human_size(n):
+    """字节数转可读体积。"""
+    try:
+        n = int(n or 0)
+    except (TypeError, ValueError):
+        return "0 B"
+    if n >= 1 << 30:
+        return "%.1f GB" % (n / (1 << 30))
+    if n >= 1 << 20:
+        return "%.1f MB" % (n / (1 << 20))
+    if n >= 1 << 10:
+        return "%.1f KB" % (n / (1 << 10))
+    return "%d B" % n
+
+
+def write_lists(merged):
+    """生成应用清单：apps_list.md（Markdown 表格）与 apps_list.csv（Excel 友好）。"""
+    import csv
+    import os
+
+    groups = {}
+    for a in merged:
+        groups.setdefault(CAT_CN.get(a.get("category"), "其他"), []).append(a)
+
+    lines = [
+        "# 小王的ipa资源聚合 - 应用清单",
+        "",
+        "- 应用总数：%d" % len(merged),
+        "- 生成时间：%s" % __import__("datetime").date.today().isoformat(),
+        "",
+    ]
+    for cat in CAT_ORDER:
+        lst = groups.get(cat, [])
+        if not lst:
+            continue
+        lst.sort(key=lambda x: x["name"].lower())
+        lines.append("## %s（%d 个）" % (cat, len(lst)))
+        lines.append("")
+        lines.append("| # | 应用名 | 版本 | 开发者 | 大小 |")
+        lines.append("|---|--------|------|--------|------|")
+        for i, a in enumerate(lst, 1):
+            lines.append("| %d | %s | %s | %s | %s |" % (
+                i, a["name"], a.get("version", ""), a.get("developerName", ""), human_size(a.get("size"))))
+        lines.append("")
+    with open("apps_list.md", "w", encoding="utf-8") as f:
+        f.write("\n".join(lines))
+
+    with open("apps_list.csv", "w", newline="", encoding="utf-8-sig") as f:
+        w = csv.writer(f)
+        w.writerow(["应用名", "版本", "开发者", "类别", "大小", "下载链接"])
+        for a in sorted(merged, key=lambda x: x["name"].lower()):
+            w.writerow([
+                a["name"], a.get("version", ""), a.get("developerName", ""),
+                CAT_CN.get(a.get("category"), "其他"), human_size(a.get("size")),
+                a.get("downloadURL", ""),
+            ])
+
+    return (
+        os.path.getsize("apps_list.md"),
+        os.path.getsize("apps_list.csv"),
+    )
+
+
 # 分类：category -> (输出文件, 中文名)
 CATEGORY_FILES = [
     ("utilities", "apps_tools.json", "工具"),
@@ -322,10 +395,15 @@ def main():
 
     import os
     size = os.path.getsize(OUT)
+
+    # 清单（Markdown + CSV）
+    md_size, csv_size = write_lists(merged)
+
     print()
     print("合并完成 ->", OUT)
     print("合并后应用总数:", len(merged), "（去重", dupes, "个，跳过", total_skipped, "个）")
     print("合并版文件大小: %.2f MB" % (size / 1024 / 1024))
+    print("清单: apps_list.md (%.0f KB), apps_list.csv (%.0f KB)" % (md_size / 1024, csv_size / 1024))
 
 
 if __name__ == "__main__":
