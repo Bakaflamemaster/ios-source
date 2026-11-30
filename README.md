@@ -46,7 +46,7 @@ https://raw.githubusercontent.com/Bakaflamemaster/ios-source/main/apps.json
 
 > 每个应用名前的 `[分类]` 标签由关键词自动归类，新增应用会在每次更新时自动打标。
 
-完整清单见 [apps_list.md](./apps_list.md) 或 [apps_list.csv](./apps_list.csv)。
+完整清单见 [apps_list.md](./apps_list.md) 或 [apps_list.csv](./apps_list.csv)（随每次自动更新同步刷新）。
 
 ## 情海源（静态）
 
@@ -62,7 +62,7 @@ https://gh-proxy.com/https://raw.githubusercontent.com/Bakaflamemaster/ios-sourc
 
 本仓库通过 GitHub Actions **每 6 小时**自动拉取各源、转换并合并更新（UTC 0/6/12/18 点，即北京时间 8/14/20/2 点），无需手动维护，也可在 Actions 页手动触发。
 
-自动更新**只写入**这些生成文件：`apps.json` 及 4 个分类源（`apps_tools/games/media/other.json`）。以下静态资源**不会被自动更新改动**：`qinghai.json`、`qinghai_files.md`、`build_iosqh.py`、`README.md`、`apps_list.md`、`apps_list.csv`、`convert_source.py`。
+自动更新**只写入**这些生成文件：`apps.json`、4 个分类源（`apps_tools/games/media/other.json`）以及应用清单（`apps_list.md`、`apps_list.csv`）。以下静态资源**不会被自动更新改动**：`qinghai.json`、`qinghai_files.md`、`build_iosqh.py`、`README.md`、`convert_source.py`。
 
 ## 本地转换
 
