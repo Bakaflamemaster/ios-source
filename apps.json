@@ -1,0 +1,1711 @@
+{
+  "name": "小王子iOS官方软件源",
+  "identifier": "com.iospo.wz",
+  "subtitle": "IPA及插件均来自互联网收集",
+  "description": "小王子 iOS 软件源（AltStore 转换版）。\n\n欢迎使用小王子软件源!\r\nipa及插件均来自互联网收集\r\niOS微信注意事项:\r\n①刚下载登录只能使用主题字体防撤回，其余功能建议稳定三四天再开\r\n②秒赞不建议使用，如有需求建议开延迟\r\n③禁止同时挂其他秒赞云端等\r\n④刚登录的24h内禁点赞、加好友和发朋友圈\r\n⑤禁止登录未满3个月的微信账号\r\n⑥不要频繁换头像、发朋友圈、改昵称、进退群等\r\n⑦第三方软件均含有封号风险，iOS封号概率较低不代表完全没有",
+  "iconURL": "https://iospo.cn/uploads/logo/4ba06ddccc0a5244e38af02ffb742e5d.jpg",
+  "website": "https://wz.iospo.cn/appstore",
+  "apps": [
+    {
+      "name": "全能签",
+      "bundleIdentifier": "com.iospo.wz.app3a70",
+      "developerName": "小王子iOS源",
+      "subtitle": "全能签签名工具",
+      "localizedDescription": "全能签签名工具",
+      "iconURL": "https://iospo.cn/uploads/icons/06df0e9c60a82eaf91fed48c805b8f1e.png",
+      "tintColor": "#018084",
+      "category": "utilities",
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "27.1.2",
+      "versionDate": "2026-11-12",
+      "versionDescription": "全能签签名工具",
+      "downloadURL": "https://pan.iospo.cn/d/appstore/iospo.cn/wz/1794621273530675048_全能签_全功能.ipa",
+      "size": 9856614,
+      "versions": [
+        {
+          "version": "27.1.2",
+          "date": "2026-11-12",
+          "downloadURL": "https://pan.iospo.cn/d/appstore/iospo.cn/wz/1794621273530675048_全能签_全功能.ipa",
+          "size": 9856614
+        }
+      ]
+    },
+    {
+      "name": "QQ-消息防撤回",
+      "bundleIdentifier": "com.iospo.wz.qq4caa",
+      "developerName": "小王子iOS源",
+      "subtitle": "插件默认关闭，自行按需开启，更新图层防撤回插件\r",
+      "localizedDescription": "插件默认关闭，自行按需开启，更新图层防撤回插件\r\n插件设置在QQ设置界面\r\nQQ有检测，自行斟酌使用，封号自理",
+      "iconURL": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/f3/92/91/f3929182-160a-23ee-f19e-e34a68788565/AppIcon-1-0-1x_U007epad-0-1-0-sRGB-85-220-0.png/100x100bb.jpg",
+      "tintColor": "#018084",
+      "category": "utilities",
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "9.2.90",
+      "versionDate": "2026-11-21",
+      "versionDescription": "插件默认关闭，自行按需开启，更新图层防撤回插件\r\n插件设置在QQ设置界面\r\nQQ有检测，自行斟酌使用，封号自理",
+      "downloadURL": "https://dumppan.iosr.cn/d/%E7%A7%BB%E5%8A%A8%E4%BA%91%E7%9B%982/2026/5/19/QQ_9.2.90_%E9%98%B2%E6%92%A4%E5%9B%9E.ipa",
+      "size": 843055104,
+      "versions": [
+        {
+          "version": "9.2.90",
+          "date": "2026-11-21",
+          "downloadURL": "https://dumppan.iosr.cn/d/%E7%A7%BB%E5%8A%A8%E4%BA%91%E7%9B%982/2026/5/19/QQ_9.2.90_%E9%98%B2%E6%92%A4%E5%9B%9E.ipa",
+          "size": 843055104
+        }
+      ]
+    },
+    {
+      "name": "闲鱼_可多开",
+      "bundleIdentifier": "com.iospo.wz.app4d0a",
+      "developerName": "小王子iOS源",
+      "subtitle": "去除启动广告可多开",
+      "localizedDescription": "去除启动广告可多开",
+      "iconURL": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/16/03/b6/1603b60d-c610-b57a-a8b5-dde44849964d/AppIcon-0-0-1x_U007epad-0-1-0-sRGB-85-220.png/100x100bb.jpg",
+      "tintColor": "#018084",
+      "category": "utilities",
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "7.26.20",
+      "versionDate": "2026-11-21",
+      "versionDescription": "去除启动广告可多开",
+      "downloadURL": "https://dumppan.iosr.cn/d/%E7%A7%BB%E5%8A%A8%E4%BA%91%E7%9B%982/2026/5/5/%E9%97%B2%E9%B1%BC_7.26.20.ipa",
+      "size": 350224384,
+      "versions": [
+        {
+          "version": "7.26.20",
+          "date": "2026-11-21",
+          "downloadURL": "https://dumppan.iosr.cn/d/%E7%A7%BB%E5%8A%A8%E4%BA%91%E7%9B%982/2026/5/5/%E9%97%B2%E9%B1%BC_7.26.20.ipa",
+          "size": 350224384
+        }
+      ]
+    },
+    {
+      "name": "QQ音乐_解锁音质",
+      "bundleIdentifier": "com.iospo.wz.qq15f1",
+      "developerName": "小王子iOS源",
+      "subtitle": "优化去除广告\r",
+      "localizedDescription": "优化去除广告\r\n精简个人主页\r\n免费解锁臻品音质2.0\r\n插件来自搬运工越狱源",
+      "iconURL": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/ea/8a/d4/ea8ad4cc-18a4-83c4-0da9-13c812b52e12/AppIcon-0-0-1x_U007ephone-0-0-0-1-0-0-sRGB-85-220.png/100x100bb.jpg",
+      "tintColor": "#018084",
+      "category": "entertainment",
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "20.4.0",
+      "versionDate": "2026-11-21",
+      "versionDescription": "优化去除广告\r\n精简个人主页\r\n免费解锁臻品音质2.0\r\n插件来自搬运工越狱源",
+      "downloadURL": "https://dumppan.iosr.cn/d/%E7%A7%BB%E5%8A%A8%E4%BA%91%E7%9B%982/2026/5/7/QQ%E9%9F%B3%E4%B9%90_20.4.0_%E4%BC%98%E5%8C%96%E5%A2%9E%E5%BC%BA.ipa",
+      "size": 585105408,
+      "versions": [
+        {
+          "version": "20.4.0",
+          "date": "2026-11-21",
+          "downloadURL": "https://dumppan.iosr.cn/d/%E7%A7%BB%E5%8A%A8%E4%BA%91%E7%9B%982/2026/5/7/QQ%E9%9F%B3%E4%B9%90_20.4.0_%E4%BC%98%E5%8C%96%E5%A2%9E%E5%BC%BA.ipa",
+          "size": 585105408
+        }
+      ]
+    },
+    {
+      "name": "高德地图_支持carplay",
+      "bundleIdentifier": "com.iospo.wz.carplay8296",
+      "developerName": "小王子iOS源",
+      "subtitle": "净化广告支持carplay\r",
+      "localizedDescription": "净化广告支持carplay\r\n自签不能使用carplay功能\r\n长按首页底部1秒开启插件",
+      "iconURL": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/f1/9b/5a/f19b5a5c-2a4e-79bc-641a-47b68baef10e/AppIcon-0-0-1x_U007epad-0-1-0-sRGB-85-220.png/100x100bb.jpg",
+      "tintColor": "#018084",
+      "category": "utilities",
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "16.16.0",
+      "versionDate": "2026-11-21",
+      "versionDescription": "净化广告支持carplay\r\n自签不能使用carplay功能\r\n长按首页底部1秒开启插件",
+      "downloadURL": "https://dumppan.iosr.cn/d/%E7%A7%BB%E5%8A%A8%E4%BA%91%E7%9B%982/2026/5/7/%E9%AB%98%E5%BE%B7%E5%9C%B0%E5%9B%BE_16.16.0k.ipa",
+      "size": 284164096,
+      "versions": [
+        {
+          "version": "16.16.0",
+          "date": "2026-11-21",
+          "downloadURL": "https://dumppan.iosr.cn/d/%E7%A7%BB%E5%8A%A8%E4%BA%91%E7%9B%982/2026/5/7/%E9%AB%98%E5%BE%B7%E5%9C%B0%E5%9B%BE_16.16.0k.ipa",
+          "size": 284164096
+        }
+      ]
+    },
+    {
+      "name": "哔哩哔哩_去除广告",
+      "bundleIdentifier": "com.iospo.wz.app717d",
+      "developerName": "小王子iOS源",
+      "subtitle": "净化广告视频三倍速播放\r",
+      "localizedDescription": "净化广告视频三倍速播放\r\n点击查看此版本Git项目地址 https://github.com/TouchFriend/BiliBiliMApp)\r\n插件功能在个人页面设置里面",
+      "iconURL": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/d0/92/fb/d092fb46-eb6b-a087-c0c5-1cf056940140/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/100x100bb.jpg",
+      "tintColor": "#018084",
+      "category": "utilities",
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "8.93.0",
+      "versionDate": "2026-11-21",
+      "versionDescription": "净化广告视频三倍速播放\r\n点击查看此版本Git项目地址 https://github.com/TouchFriend/BiliBiliMApp)\r\n插件功能在个人页面设置里面",
+      "downloadURL": "https://dumppan.iosr.cn/d/%E7%A7%BB%E5%8A%A8%E4%BA%91%E7%9B%982/2026/5/10/%E5%93%94%E5%93%A9%E5%93%94%E5%93%A9_8.93.0.ipa",
+      "size": 689963008,
+      "versions": [
+        {
+          "version": "8.93.0",
+          "date": "2026-11-21",
+          "downloadURL": "https://dumppan.iosr.cn/d/%E7%A7%BB%E5%8A%A8%E4%BA%91%E7%9B%982/2026/5/10/%E5%93%94%E5%93%A9%E5%93%94%E5%93%A9_8.93.0.ipa",
+          "size": 689963008
+        }
+      ]
+    },
+    {
+      "name": "中国移动_净化广告",
+      "bundleIdentifier": "com.iospo.wz.app9e60",
+      "developerName": "小王子iOS源",
+      "subtitle": "净化广告",
+      "localizedDescription": "净化广告",
+      "iconURL": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/ee/c0/18/eec018fb-586e-fa32-b9c8-17ed231e76e6/AppIcon-0-0-1x_U007epad-0-1-0-0-sRGB-85-220.png/100x100bb.jpg",
+      "tintColor": "#018084",
+      "category": "utilities",
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "12.1.0",
+      "versionDate": "2026-11-21",
+      "versionDescription": "净化广告",
+      "downloadURL": "https://dumppan.iosr.cn/d/%E7%A7%BB%E5%8A%A8%E4%BA%91%E7%9B%982/2026/5/10/%E4%B8%AD%E5%9B%BD%E7%A7%BB%E5%8A%A8_12.1.0.ipa",
+      "size": 538968064,
+      "versions": [
+        {
+          "version": "12.1.0",
+          "date": "2026-11-21",
+          "downloadURL": "https://dumppan.iosr.cn/d/%E7%A7%BB%E5%8A%A8%E4%BA%91%E7%9B%982/2026/5/10/%E4%B8%AD%E5%9B%BD%E7%A7%BB%E5%8A%A8_12.1.0.ipa",
+          "size": 538968064
+        }
+      ]
+    },
+    {
+      "name": "PiliPlus_第三方客户端",
+      "bundleIdentifier": "com.iospo.wz.piliplus4abe",
+      "developerName": "小王子iOS源",
+      "subtitle": "Flutter开发的BiliBili第三方客户端\r",
+      "localizedDescription": "Flutter开发的BiliBili第三方客户端\r\n清爽简洁干净的B站客户端",
+      "iconURL": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/d0/92/fb/d092fb46-eb6b-a087-c0c5-1cf056940140/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/100x100bb.jpg",
+      "tintColor": "#018084",
+      "category": "entertainment",
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "2.0.7",
+      "versionDate": "2026-11-21",
+      "versionDescription": "Flutter开发的BiliBili第三方客户端\r\n清爽简洁干净的B站客户端",
+      "downloadURL": "https://dumppan.iosr.cn/d/%E7%A7%BB%E5%8A%A8%E4%BA%91%E7%9B%982/2026/5/10/PiliPlus_2.0.7.ipa",
+      "size": 689963008,
+      "versions": [
+        {
+          "version": "2.0.7",
+          "date": "2026-11-21",
+          "downloadURL": "https://dumppan.iosr.cn/d/%E7%A7%BB%E5%8A%A8%E4%BA%91%E7%9B%982/2026/5/10/PiliPlus_2.0.7.ipa",
+          "size": 689963008
+        }
+      ]
+    },
+    {
+      "name": "SOUL_无水印下载照片视频",
+      "bundleIdentifier": "com.iospo.wz.soul7b21",
+      "developerName": "小王子iOS源",
+      "subtitle": "解锁广场私聊送礼物限制\r",
+      "localizedDescription": "解锁广场私聊送礼物限制\r\n消息防撤回\r\n无水印下载照片视频\r\n去除所有广告\r\n插件来自图层",
+      "iconURL": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/19/db/67/19db6725-0a8b-de17-f1ff-eb358b41d158/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/100x100bb.jpg",
+      "tintColor": "#018084",
+      "category": "utilities",
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "6.18.0",
+      "versionDate": "2026-11-21",
+      "versionDescription": "解锁广场私聊送礼物限制\r\n消息防撤回\r\n无水印下载照片视频\r\n去除所有广告\r\n插件来自图层",
+      "downloadURL": "https://dumppan.iosr.cn/d/%E7%A7%BB%E5%8A%A8%E4%BA%91%E7%9B%982/2026/5/10/SOUL_6.18.0_%E8%A7%A3%E9%94%81%E7%A7%81%E8%81%8A%E9%99%90%E5%88%B6%E9%98%B2%E6%92%A4%E5%9B%9E.ipa",
+      "size": 467664896,
+      "versions": [
+        {
+          "version": "6.18.0",
+          "date": "2026-11-21",
+          "downloadURL": "https://dumppan.iosr.cn/d/%E7%A7%BB%E5%8A%A8%E4%BA%91%E7%9B%982/2026/5/10/SOUL_6.18.0_%E8%A7%A3%E9%94%81%E7%A7%81%E8%81%8A%E9%99%90%E5%88%B6%E9%98%B2%E6%92%A4%E5%9B%9E.ipa",
+          "size": 467664896
+        }
+      ]
+    },
+    {
+      "name": "TikTok（ACT2_0）",
+      "bundleIdentifier": "com.iospo.wz.tiktokact20343a",
+      "developerName": "小王子iOS源",
+      "subtitle": "❶先更改手机地区\r",
+      "localizedDescription": "❶先更改手机地区\r\n❷️再到软件中插件内更改地区\r\n❸即可正常登录账号，如无法登录更换节点或地区\r\n❹安装方法：证书签名或巨魔安装",
+      "iconURL": "https://htl123.cn/zy/2025/02/12/67ab787f3050b.png",
+      "tintColor": "#018084",
+      "category": "utilities",
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "44.8.0",
+      "versionDate": "2026-11-21",
+      "versionDescription": "❶先更改手机地区\r\n❷️再到软件中插件内更改地区\r\n❸即可正常登录账号，如无法登录更换节点或地区\r\n❹安装方法：证书签名或巨魔安装",
+      "downloadURL": "https://alist.htl123.com/d/182%E7%A7%BB%E5%8A%A8/26/4%20%E6%9C%88/21/TikTok_44.8.0_AC_%E7%81%B0%E5%A4%AA%E7%8B%BC.ipa",
+      "size": 392167424,
+      "versions": [
+        {
+          "version": "44.8.0",
+          "date": "2026-11-21",
+          "downloadURL": "https://alist.htl123.com/d/182%E7%A7%BB%E5%8A%A8/26/4%20%E6%9C%88/21/TikTok_44.8.0_AC_%E7%81%B0%E5%A4%AA%E7%8B%BC.ipa",
+          "size": 392167424
+        }
+      ]
+    },
+    {
+      "name": "TrollFools 巨魔注入器 修改版",
+      "bundleIdentifier": "com.iospo.wz.trollfoolsc391",
+      "developerName": "小王子iOS源",
+      "subtitle": "新增后台守护服务\r",
+      "localizedDescription": "新增后台守护服务\r\n支持iOS14.0~16.61、17.0的巨魔环境\r\niosdump微改版",
+      "iconURL": "http://yuan.waixbd.com/uploads/20250909/3a21d5594c007cd693109410ccd9cecd.png",
+      "tintColor": "#018084",
+      "category": "utilities",
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "4.3",
+      "versionDate": "2026-11-21",
+      "versionDescription": "新增后台守护服务\r\n支持iOS14.0~16.61、17.0的巨魔环境\r\niosdump微改版",
+      "downloadURL": "https://pan.xuxuyuan.top/d/%E5%85%B6%E4%BB%96%E6%9D%82%E7%B1%BB/2026/rj2604/TrollFools_4.3-249.tipa?sign=dYvCVBTn8ChCmnIjT5Xxeq6gRbzYPNKzd2jXGklnc6c=:0",
+      "size": 8388608,
+      "versions": [
+        {
+          "version": "4.3",
+          "date": "2026-11-21",
+          "downloadURL": "https://pan.xuxuyuan.top/d/%E5%85%B6%E4%BB%96%E6%9D%82%E7%B1%BB/2026/rj2604/TrollFools_4.3-249.tipa?sign=dYvCVBTn8ChCmnIjT5Xxeq6gRbzYPNKzd2jXGklnc6c=:0",
+          "size": 8388608
+        }
+      ]
+    },
+    {
+      "name": "星露谷物语 - 整合包",
+      "bundleIdentifier": "com.iospo.wz.appa839",
+      "developerName": "小王子iOS源",
+      "subtitle": "星露谷物语 整合包",
+      "localizedDescription": "星露谷物语 整合包",
+      "iconURL": "http://yuan.waixbd.com/uploads/20240405/a3b257c1335f8df60ccf781561f7453c.jpg",
+      "tintColor": "#018084",
+      "category": "games",
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "1.0",
+      "versionDate": "2026-11-21",
+      "versionDescription": "星露谷物语 整合包",
+      "downloadURL": "https://pan.xuxuyuan.top/d/%E8%8B%B9%E6%9E%9Cipa/youxi/2026/2604/%E6%98%9F%E9%9C%B2%E8%B0%B7%E7%89%A9%E8%AF%AD%E6%95%B4%E5%90%88%E5%8C%85.zip?sign=WUgEMGQNGfn10U2NMklq4B5rgOrdCDm4xHWRzd0vf3k=:0",
+      "size": 73400320,
+      "versions": [
+        {
+          "version": "1.0",
+          "date": "2026-11-21",
+          "downloadURL": "https://pan.xuxuyuan.top/d/%E8%8B%B9%E6%9E%9Cipa/youxi/2026/2604/%E6%98%9F%E9%9C%B2%E8%B0%B7%E7%89%A9%E8%AF%AD%E6%95%B4%E5%90%88%E5%8C%85.zip?sign=WUgEMGQNGfn10U2NMklq4B5rgOrdCDm4xHWRzd0vf3k=:0",
+          "size": 73400320
+        }
+      ]
+    },
+    {
+      "name": "Minecraft - 我的世界",
+      "bundleIdentifier": "com.iospo.wz.minecraft363b",
+      "developerName": "小王子iOS源",
+      "subtitle": "App商店收费游戏砸壳",
+      "localizedDescription": "App商店收费游戏砸壳",
+      "iconURL": "http://yuan.waixbd.com/uploads/20250220/8efb384b47d24526c0e45076b48cfd1a.png",
+      "tintColor": "#018084",
+      "category": "games",
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "1.26.13",
+      "versionDate": "2026-11-21",
+      "versionDescription": "App商店收费游戏砸壳",
+      "downloadURL": "https://pan.xuxuyuan.top/d/%E8%8B%B9%E6%9E%9Cipa/youxi/2026/2604/%E6%88%91%E7%9A%84%E4%B8%96%E7%95%8C_1.26.13.ipa?sign=_0hg075g3jpyViiU3Ho4q4k9IKMbUs4iiaSEV1-FcRk=:0",
+      "size": 545259520,
+      "versions": [
+        {
+          "version": "1.26.13",
+          "date": "2026-11-21",
+          "downloadURL": "https://pan.xuxuyuan.top/d/%E8%8B%B9%E6%9E%9Cipa/youxi/2026/2604/%E6%88%91%E7%9A%84%E4%B8%96%E7%95%8C_1.26.13.ipa?sign=_0hg075g3jpyViiU3Ho4q4k9IKMbUs4iiaSEV1-FcRk=:0",
+          "size": 545259520
+        }
+      ]
+    },
+    {
+      "name": "Swiftgram_第三方电报",
+      "bundleIdentifier": "com.iospo.wz.swiftgrama4e9",
+      "developerName": "小王子iOS源",
+      "subtitle": "注入TGExtra插件（去限制、禁用广告等）\r",
+      "localizedDescription": "注入TGExtra插件（去限制、禁用广告等）\r\n如何进入插件选项：\r\n「设置」—> 长按倒数第三个按钮 （如果打不开，把语言切换自带的英文或香港中文）\r\n\r\n解锁 Swifgram Pro功能，首次会有一个弹窗\r\nTGE首次进入插件如果为英文，底部「Change language」选择「Chinese」",
+      "iconURL": "http://yuan.waixbd.com/uploads/20240421/12d95f1a8c6b95205aa9f58f24f359f3.jpg",
+      "tintColor": "#018084",
+      "category": "utilities",
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "12.6.2",
+      "versionDate": "2026-11-21",
+      "versionDescription": "注入TGExtra插件（去限制、禁用广告等）\r\n如何进入插件选项：\r\n「设置」—> 长按倒数第三个按钮 （如果打不开，把语言切换自带的英文或香港中文）\r\n\r\n解锁 Swifgram Pro功能，首次会有一个弹窗\r\nTGE首次进入插件如果为英文，底部「Change language」选择「Chinese」",
+      "downloadURL": "https://pan.xuxuyuan.top/d/%E5%85%B6%E4%BB%96%E6%9D%82%E7%B1%BB/2026/rj2604/Swiftgram_Pro_12.6.2_TGE174.ipa?sign=dMSOBp2lpypAFs7mML5Usp_-mZU4mvuqJE5WBJ8XoZU=:0",
+      "size": 65011712,
+      "versions": [
+        {
+          "version": "12.6.2",
+          "date": "2026-11-21",
+          "downloadURL": "https://pan.xuxuyuan.top/d/%E5%85%B6%E4%BB%96%E6%9D%82%E7%B1%BB/2026/rj2604/Swiftgram_Pro_12.6.2_TGE174.ipa?sign=dMSOBp2lpypAFs7mML5Usp_-mZU4mvuqJE5WBJ8XoZU=:0",
+          "size": 65011712
+        }
+      ]
+    },
+    {
+      "name": "TikTok",
+      "bundleIdentifier": "com.iospo.wz.tiktokd7a9",
+      "developerName": "小王子iOS源",
+      "subtitle": "-增强功能：\r",
+      "localizedDescription": "-增强功能：\r\n-首次进入如果没网，打开设置，第一个BHTIKTOK选择国家区域，可恢复\r\n-支持去广告，下一条，纯净模式，切换地区等",
+      "iconURL": "https://software.tsud.cn/uploads/20240324/a39bbaf2bb11964a54f6c4c9b13221c8.jpeg",
+      "tintColor": "#ffc0cb",
+      "category": "utilities",
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "3.8.20",
+      "versionDate": "2026-08-30",
+      "versionDescription": "-增强功能：\r\n-首次进入如果没网，打开设置，第一个BHTIKTOK选择国家区域，可恢复\r\n-支持去广告，下一条，纯净模式，切换地区等",
+      "downloadURL": "https://wp.tianshio.cn/d/%E4%BB%A3%E7%90%863/2026%E5%B9%B48%E6%9C%8829%E6%97%A5/TikTok_46.6.0_%E6%94%AF%E6%8C%81%E4%BF%9D%E5%AD%98%E8%A7%86%E9%A2%91%E3%80%81%E5%8E%BB%E5%B9%BF%E5%91%8A%E3%80%81%E8%87%AA%E5%8A%A8%E4%B8%8B%E4%B8%80%E6%9D%A1%E3%80%81%E7%BA%AF%E5%87%80%E6%A8%A1%E5%BC%8F(20260830210800).ipa?sign=ApIyEGdLExNwchIjgrd8Eg2WOX-xGXzMvglZt0hwxQw=:0",
+      "size": 341835776,
+      "versions": [
+        {
+          "version": "3.8.20",
+          "date": "2026-08-30",
+          "downloadURL": "https://wp.tianshio.cn/d/%E4%BB%A3%E7%90%863/2026%E5%B9%B48%E6%9C%8829%E6%97%A5/TikTok_46.6.0_%E6%94%AF%E6%8C%81%E4%BF%9D%E5%AD%98%E8%A7%86%E9%A2%91%E3%80%81%E5%8E%BB%E5%B9%BF%E5%91%8A%E3%80%81%E8%87%AA%E5%8A%A8%E4%B8%8B%E4%B8%80%E6%9D%A1%E3%80%81%E7%BA%AF%E5%87%80%E6%A8%A1%E5%BC%8F(20260830210800).ipa?sign=ApIyEGdLExNwchIjgrd8Eg2WOX-xGXzMvglZt0hwxQw=:0",
+          "size": 341835776
+        }
+      ]
+    },
+    {
+      "name": "闲鱼-多开",
+      "bundleIdentifier": "com.iospo.wz.app04d8",
+      "developerName": "小王子iOS源",
+      "subtitle": "-应用说明\r",
+      "localizedDescription": "-应用说明\r\n-多开",
+      "iconURL": "https://software.tsud.cn/uploads/20240328/a592511ee0b786ab0b6a95ad2c1a9ab0.jpg",
+      "tintColor": "#ffc0cb",
+      "category": "utilities",
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "7.14.90",
+      "versionDate": "2025-06-18",
+      "versionDescription": "-应用说明\r\n-多开",
+      "downloadURL": "https://wp.tianshio.cn/d/%E6%9D%82%E4%B9%B1/%E6%9D%82%E4%B9%B1App/%E9%97%B2%E9%B1%BC_7.19.50_1739254970.ipa?sign=mdzq9FSXUBEaEFaeY1CeUNX4H71nzPT9S7hPHfy-e90=:0",
+      "size": 181403648,
+      "versions": [
+        {
+          "version": "7.14.90",
+          "date": "2025-06-18",
+          "downloadURL": "https://wp.tianshio.cn/d/%E6%9D%82%E4%B9%B1/%E6%9D%82%E4%B9%B1App/%E9%97%B2%E9%B1%BC_7.19.50_1739254970.ipa?sign=mdzq9FSXUBEaEFaeY1CeUNX4H71nzPT9S7hPHfy-e90=:0",
+          "size": 181403648
+        }
+      ]
+    },
+    {
+      "name": "闲鱼",
+      "bundleIdentifier": "com.iospo.wz.app9d48",
+      "developerName": "小王子iOS源",
+      "subtitle": "-增强功能：\r",
+      "localizedDescription": "-增强功能：\r\n-去广告",
+      "iconURL": "https://software.tsud.cn/uploads/20240328/a592511ee0b786ab0b6a95ad2c1a9ab0.jpg",
+      "tintColor": "#ffc0cb",
+      "category": "utilities",
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "7.21.30",
+      "versionDate": "2026-01-08",
+      "versionDescription": "-增强功能：\r\n-去广告",
+      "downloadURL": "https://wp.tianshio.cn/d/%E4%BB%A3%E7%90%863/1%E6%9C%888%E6%97%A5/%E9%97%B2%E9%B1%BC_7.24.50_%E5%8E%BB%E5%B9%BF%E5%91%8A.ipa?sign=19P0UM3V4RK5pj-GUkZXzU3YgiCwiW_-BXvI04Lsh6E=:0",
+      "size": 124780544,
+      "versions": [
+        {
+          "version": "7.21.30",
+          "date": "2026-01-08",
+          "downloadURL": "https://wp.tianshio.cn/d/%E4%BB%A3%E7%90%863/1%E6%9C%888%E6%97%A5/%E9%97%B2%E9%B1%BC_7.24.50_%E5%8E%BB%E5%B9%BF%E5%91%8A.ipa?sign=19P0UM3V4RK5pj-GUkZXzU3YgiCwiW_-BXvI04Lsh6E=:0",
+          "size": 124780544
+        }
+      ]
+    },
+    {
+      "name": "百度网盘",
+      "bundleIdentifier": "com.iospo.wz.app77ee",
+      "developerName": "小王子iOS源",
+      "subtitle": "-增强功能：\r",
+      "localizedDescription": "-增强功能：\r\n-破解特点\r\n-登录账户，解锁SVIP加速下载\r\n-除了下载加速完全加速外，其他会员功能基本都解锁了",
+      "iconURL": "https://software.tsud.cn/uploads/20240324/b23a34160b9ea818e0d007ede922f320.jpeg",
+      "tintColor": "#ffc0cb",
+      "category": "utilities",
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "11.14.0",
+      "versionDate": "2026-09-30",
+      "versionDescription": "-增强功能：\r\n-破解特点\r\n-登录账户，解锁SVIP加速下载\r\n-除了下载加速完全加速外，其他会员功能基本都解锁了",
+      "downloadURL": "https://wp.tianshio.cn/d/%E4%BB%A3%E7%90%863/2026%E5%B9%B49%E6%9C%8820%E6%97%A5/%E7%99%BE%E5%BA%A6%E7%BD%91%E7%9B%98_13.34.0_%E8%A7%A3%E9%94%81%E4%BC%9A%E5%91%98_%E9%99%A4%E4%BA%86%E4%B8%8B%E8%BD%BD%E5%8A%A0%E9%80%9F%E5%AE%8C%E5%85%A8%E5%8A%A0%E9%80%9F%E5%A4%96%EF%BC%8C%E5%85%B6%E4%BB%96%E4%BC%9A%E5%91%98%E5%8A%9F%E8%83%BD%E5%9F%BA%E6%9C%AC%E9%83%BD%E8%A7%A3%E9%94%81%E4%BA%86.ipa?sign=h23ZppJ5Ai6kIEPz0BRbO7mZ6_YycDTJLKSQoY3nc1Y=:0",
+      "size": 118489088,
+      "versions": [
+        {
+          "version": "11.14.0",
+          "date": "2026-09-30",
+          "downloadURL": "https://wp.tianshio.cn/d/%E4%BB%A3%E7%90%863/2026%E5%B9%B49%E6%9C%8820%E6%97%A5/%E7%99%BE%E5%BA%A6%E7%BD%91%E7%9B%98_13.34.0_%E8%A7%A3%E9%94%81%E4%BC%9A%E5%91%98_%E9%99%A4%E4%BA%86%E4%B8%8B%E8%BD%BD%E5%8A%A0%E9%80%9F%E5%AE%8C%E5%85%A8%E5%8A%A0%E9%80%9F%E5%A4%96%EF%BC%8C%E5%85%B6%E4%BB%96%E4%BC%9A%E5%91%98%E5%8A%9F%E8%83%BD%E5%9F%BA%E6%9C%AC%E9%83%BD%E8%A7%A3%E9%94%81%E4%BA%86.ipa?sign=h23ZppJ5Ai6kIEPz0BRbO7mZ6_YycDTJLKSQoY3nc1Y=:0",
+          "size": 118489088
+        }
+      ]
+    },
+    {
+      "name": "爱思笔X",
+      "bundleIdentifier": "com.iospo.wz.x0e9f",
+      "developerName": "小王子iOS源",
+      "subtitle": "☑应用说明：\r",
+      "localizedDescription": "☑应用说明：\r\n ☑解锁全功能\r\n ☑一款轻巧绘画工具app",
+      "iconURL": "https://software.tsud.cn/uploads/20240613/1c199e06c7183293b08f3132efa9423f.jpg",
+      "tintColor": "#ffc0cb",
+      "category": "utilities",
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "12.2.11",
+      "versionDate": "2025-04-08",
+      "versionDescription": "☑应用说明：\r\n ☑解锁全功能\r\n ☑一款轻巧绘画工具app",
+      "downloadURL": "https://wp.tianshio.cn/d/%E4%BB%A3%E7%90%863/4.5%E5%BA%94%E7%94%A8/%E7%88%B1%E7%AC%94%E6%80%9D%E7%94%BB%20X_13.0.4.ipa?sign=Gb06aY7wPbo_AM9PAzZ8I1lJ8bRE1n7_s7faPzJbGZA=:0",
+      "size": 45088768,
+      "versions": [
+        {
+          "version": "12.2.11",
+          "date": "2025-04-08",
+          "downloadURL": "https://wp.tianshio.cn/d/%E4%BB%A3%E7%90%863/4.5%E5%BA%94%E7%94%A8/%E7%88%B1%E7%AC%94%E6%80%9D%E7%94%BB%20X_13.0.4.ipa?sign=Gb06aY7wPbo_AM9PAzZ8I1lJ8bRE1n7_s7faPzJbGZA=:0",
+          "size": 45088768
+        }
+      ]
+    },
+    {
+      "name": "Procret",
+      "bundleIdentifier": "com.iospo.wz.procret512d",
+      "developerName": "小王子iOS源",
+      "subtitle": "-应用说明\r",
+      "localizedDescription": "-应用说明\r\n-App Store价值38的应用\r\n-手绘画画专业工具\r\n-需要一定的绘画功底\r\n-不支持15系统以下",
+      "iconURL": "https://software.tsud.cn/uploads/20240604/ecf364803612ed087d763951a8b2546a.jpg",
+      "tintColor": "#ffc0cb",
+      "category": "utilities",
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "4.0.9",
+      "versionDate": "2025-06-27",
+      "versionDescription": "-应用说明\r\n-App Store价值38的应用\r\n-手绘画画专业工具\r\n-需要一定的绘画功底\r\n-不支持15系统以下",
+      "downloadURL": "https://wp.tianshio.cn/d/%E6%9D%82%E4%B9%B1/%E6%9D%82%E4%B9%B1App/Procret.ipa?sign=q5bgYhzMubYfWE-vOUhubb5tnSDQxwhYcMjL0etluuE=:0",
+      "size": 298844160,
+      "versions": [
+        {
+          "version": "4.0.9",
+          "date": "2025-06-27",
+          "downloadURL": "https://wp.tianshio.cn/d/%E6%9D%82%E4%B9%B1/%E6%9D%82%E4%B9%B1App/Procret.ipa?sign=q5bgYhzMubYfWE-vOUhubb5tnSDQxwhYcMjL0etluuE=:0",
+          "size": 298844160
+        }
+      ]
+    },
+    {
+      "name": "Picsart美易",
+      "bundleIdentifier": "com.iospo.wz.picsart4e4d",
+      "developerName": "小王子iOS源",
+      "subtitle": "-增强功能：\r",
+      "localizedDescription": "-增强功能：\r\n-解锁VIP会员功能\r\n-软件简介：\r\n-图片/视频编辑工具，海量贴纸素材\r\n-一键p图末班，平面设计神器",
+      "iconURL": "https://software.tsud.cn/uploads/20240324/3572ccf8d9c5ea1d7ba9334c28bf245b.jpeg",
+      "tintColor": "#ffc0cb",
+      "category": "utilities",
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "27.8.4",
+      "versionDate": "2026-09-22",
+      "versionDescription": "-增强功能：\r\n-解锁VIP会员功能\r\n-软件简介：\r\n-图片/视频编辑工具，海量贴纸素材\r\n-一键p图末班，平面设计神器",
+      "downloadURL": "https://wp.tianshio.cn/d/%E4%BB%A3%E7%90%863/2026%E5%B9%B49%E6%9C%8820%E6%97%A5/Picsart_30.7.2_%E8%A7%A3%E9%94%81%E4%BC%9A%E5%91%98_%E7%99%BB%E5%BD%95%E5%8D%B3%E8%A7%A3%E9%94%81%E4%BC%9A%E5%91%98.ipa?sign=UHpOXkcHpukXge7VAwI2VlDOdrgqsQnAqeqnPevQmSc=:0",
+      "size": 110100480,
+      "versions": [
+        {
+          "version": "27.8.4",
+          "date": "2026-09-22",
+          "downloadURL": "https://wp.tianshio.cn/d/%E4%BB%A3%E7%90%863/2026%E5%B9%B49%E6%9C%8820%E6%97%A5/Picsart_30.7.2_%E8%A7%A3%E9%94%81%E4%BC%9A%E5%91%98_%E7%99%BB%E5%BD%95%E5%8D%B3%E8%A7%A3%E9%94%81%E4%BC%9A%E5%91%98.ipa?sign=UHpOXkcHpukXge7VAwI2VlDOdrgqsQnAqeqnPevQmSc=:0",
+          "size": 110100480
+        }
+      ]
+    },
+    {
+      "name": "无他相机",
+      "bundleIdentifier": "com.iospo.wz.appd544",
+      "developerName": "小王子iOS源",
+      "subtitle": "-增强功能 \r",
+      "localizedDescription": "-增强功能 \r\n-破解会员 \r\n-解锁高级会员权限",
+      "iconURL": "https://software.tsud.cn/uploads/20240324/48b814951be6f71a2d352cf659a163c5.jpeg",
+      "tintColor": "#ffc0cb",
+      "category": "utilities",
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "7.2.10",
+      "versionDate": "2025-07-22",
+      "versionDescription": "-增强功能 \r\n-破解会员 \r\n-解锁高级会员权限",
+      "downloadURL": "https://wp.tianshio.cn/d/%E4%BB%A3%E7%90%863/7.22%E5%BA%94%E7%94%A8/%E6%97%A0%E4%BB%96%E7%9B%B8%E6%9C%BA_7.2.1.ipa?sign=7R88rZ6ccY-Cm_8F944b7IauTv_dVH6K8LN7W-rP57s=:0",
+      "size": 136314880,
+      "versions": [
+        {
+          "version": "7.2.10",
+          "date": "2025-07-22",
+          "downloadURL": "https://wp.tianshio.cn/d/%E4%BB%A3%E7%90%863/7.22%E5%BA%94%E7%94%A8/%E6%97%A0%E4%BB%96%E7%9B%B8%E6%9C%BA_7.2.1.ipa?sign=7R88rZ6ccY-Cm_8F944b7IauTv_dVH6K8LN7W-rP57s=:0",
+          "size": 136314880
+        }
+      ]
+    },
+    {
+      "name": "B612",
+      "bundleIdentifier": "com.iospo.wz.b612791b",
+      "developerName": "小王子iOS源",
+      "subtitle": "-增强功能: \r",
+      "localizedDescription": "-增强功能: \r\n-解锁Vip",
+      "iconURL": "https://software.tsud.cn/uploads/20240324/1c5185c2e0c9091fb19a1b3d600dc703.jpeg",
+      "tintColor": "#ffc0cb",
+      "category": "utilities",
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "14.21.5",
+      "versionDate": "2025-07-22",
+      "versionDescription": "-增强功能: \r\n-解锁Vip",
+      "downloadURL": "https://wp.tianshio.cn/d/%E4%BB%A3%E7%90%863/7.22%E5%BA%94%E7%94%A8/B612%E5%92%94%E5%8F%BD_14.2.15.ipa?sign=VXlyvopvZ85rR8jGS6o0VRg_YcLk1TZAppyHDDsQN3g=:0",
+      "size": 125829120,
+      "versions": [
+        {
+          "version": "14.21.5",
+          "date": "2025-07-22",
+          "downloadURL": "https://wp.tianshio.cn/d/%E4%BB%A3%E7%90%863/7.22%E5%BA%94%E7%94%A8/B612%E5%92%94%E5%8F%BD_14.2.15.ipa?sign=VXlyvopvZ85rR8jGS6o0VRg_YcLk1TZAppyHDDsQN3g=:0",
+          "size": 125829120
+        }
+      ]
+    },
+    {
+      "name": "美颜相机",
+      "bundleIdentifier": "com.iospo.wz.app78fd",
+      "developerName": "小王子iOS源",
+      "subtitle": "-增强功能: \r",
+      "localizedDescription": "-增强功能: \r\n-解锁星钻权限 \r\n-去除所有广告",
+      "iconURL": "https://software.tsud.cn/uploads/20240324/6368d5a9853a914e952bd411ed3d3c60.jpeg",
+      "tintColor": "#ffc0cb",
+      "category": "utilities",
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "12.7.20",
+      "versionDate": "2026-01-08",
+      "versionDescription": "-增强功能: \r\n-解锁星钻权限 \r\n-去除所有广告",
+      "downloadURL": "https://wp.tianshio.cn/d/%E4%BB%A3%E7%90%863/1%E6%9C%888%E6%97%A5/%E7%BE%8E%E9%A2%9C%E7%9B%B8%E6%9C%BA_12.9.60_%E8%A7%A3%E9%94%81%E4%BC%9A%E5%91%98.ipa?sign=S_Cb5ISnAVkqg8WYzZ1y32YjrhMtgFHQVpGaSoaerHs=:0",
+      "size": 208666624,
+      "versions": [
+        {
+          "version": "12.7.20",
+          "date": "2026-01-08",
+          "downloadURL": "https://wp.tianshio.cn/d/%E4%BB%A3%E7%90%863/1%E6%9C%888%E6%97%A5/%E7%BE%8E%E9%A2%9C%E7%9B%B8%E6%9C%BA_12.9.60_%E8%A7%A3%E9%94%81%E4%BC%9A%E5%91%98.ipa?sign=S_Cb5ISnAVkqg8WYzZ1y32YjrhMtgFHQVpGaSoaerHs=:0",
+          "size": 208666624
+        }
+      ]
+    },
+    {
+      "name": "泼辣相机",
+      "bundleIdentifier": "com.iospo.wz.appaa55",
+      "developerName": "小王子iOS源",
+      "subtitle": "-增强功能：\r",
+      "localizedDescription": "-增强功能：\r\n-登录点击购买，弹出购买点取消\r\n-解锁高级会员，解锁内容和工具",
+      "iconURL": "https://software.tsud.cn/uploads/20240324/cb6774af7c91c569ac8352308ac8cf6d.jpeg",
+      "tintColor": "#ffc0cb",
+      "category": "utilities",
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "6.10.7",
+      "versionDate": "2025-06-18",
+      "versionDescription": "-增强功能：\r\n-登录点击购买，弹出购买点取消\r\n-解锁高级会员，解锁内容和工具",
+      "downloadURL": "https://wp.tianshio.cn/d/%E4%BB%A3%E7%90%863/6.10%E5%BA%94%E7%94%A8/%E6%B3%BC%E8%BE%A3%E4%BF%AE%E5%9B%BE_6.11.1_%E8%A7%A3%E9%94%81%E4%BC%9A%E5%91%98.ipa?sign=u9kmbr0wuP2Z70qaCZFi-FUd4LYfVIBnefCvnfudCQg=:0",
+      "size": 157286400,
+      "versions": [
+        {
+          "version": "6.10.7",
+          "date": "2025-06-18",
+          "downloadURL": "https://wp.tianshio.cn/d/%E4%BB%A3%E7%90%863/6.10%E5%BA%94%E7%94%A8/%E6%B3%BC%E8%BE%A3%E4%BF%AE%E5%9B%BE_6.11.1_%E8%A7%A3%E9%94%81%E4%BC%9A%E5%91%98.ipa?sign=u9kmbr0wuP2Z70qaCZFi-FUd4LYfVIBnefCvnfudCQg=:0",
+          "size": 157286400
+        }
+      ]
+    },
+    {
+      "name": "醒图-国际版",
+      "bundleIdentifier": "com.iospo.wz.appb7cf",
+      "developerName": "小王子iOS源",
+      "subtitle": "-应用说明：\r",
+      "localizedDescription": "-应用说明：\r\n-所有功能可用\r\n-跟国区的差不多，可能用不了",
+      "iconURL": "http://tyrjy.tianshio.cn/uploads/20251106/18e1c66c59001792746dc62d46573f07.png",
+      "tintColor": "#ffc0cb",
+      "category": "utilities",
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "7.4.0",
+      "versionDate": "2025-11-06",
+      "versionDescription": "-应用说明：\r\n-所有功能可用\r\n-跟国区的差不多，可能用不了",
+      "downloadURL": "https://wp.tianshio.cn/d/%E4%BB%A3%E7%90%863/11%E6%9C%885%E6%97%A5%E5%BA%94%E7%94%A8/%E9%86%92%E5%9B%BE_7.4.0_%E5%9B%BD%E9%99%85%E7%89%88.ipa?sign=5FhMhzFiR2fVshxl353E-uus1F1M6M8J6H4nzOgB1Nc=:0",
+      "size": 192937984,
+      "versions": [
+        {
+          "version": "7.4.0",
+          "date": "2025-11-06",
+          "downloadURL": "https://wp.tianshio.cn/d/%E4%BB%A3%E7%90%863/11%E6%9C%885%E6%97%A5%E5%BA%94%E7%94%A8/%E9%86%92%E5%9B%BE_7.4.0_%E5%9B%BD%E9%99%85%E7%89%88.ipa?sign=5FhMhzFiR2fVshxl353E-uus1F1M6M8J6H4nzOgB1Nc=:0",
+          "size": 192937984
+        }
+      ]
+    },
+    {
+      "name": "Wink",
+      "bundleIdentifier": "com.iospo.wz.wink39d7",
+      "developerName": "小王子iOS源",
+      "subtitle": "-增强功能:  \r",
+      "localizedDescription": "-增强功能:  \r\n-解锁VIP \r\n-部分功能使用不了，不要问为什么用不了\r\n-全局去广告 \r\n-美颜神器。修图一样修视频",
+      "iconURL": "https://software.tsud.cn/uploads/20240324/edddfb492638fbe32c9929f469fc9834.jpeg",
+      "tintColor": "#ffc0cb",
+      "category": "utilities",
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "2.10.0",
+      "versionDate": "2026-04-07",
+      "versionDescription": "-增强功能:  \r\n-解锁VIP \r\n-部分功能使用不了，不要问为什么用不了\r\n-全局去广告 \r\n-美颜神器。修图一样修视频",
+      "downloadURL": "https://wp.tianshio.cn/d/%E4%BB%A3%E7%90%863/202546/Wink_3.2.1_%E8%A7%A3%E9%94%81%E4%BC%9A%E5%91%98.ipa?sign=ErYr5-EXB-CHIBKDg4LoYXDuSg__fGy8PES-Zd8I3Ow=:0",
+      "size": 79691776,
+      "versions": [
+        {
+          "version": "2.10.0",
+          "date": "2026-04-07",
+          "downloadURL": "https://wp.tianshio.cn/d/%E4%BB%A3%E7%90%863/202546/Wink_3.2.1_%E8%A7%A3%E9%94%81%E4%BC%9A%E5%91%98.ipa?sign=ErYr5-EXB-CHIBKDg4LoYXDuSg__fGy8PES-Zd8I3Ow=:0",
+          "size": 79691776
+        }
+      ]
+    },
+    {
+      "name": "美图秀秀",
+      "bundleIdentifier": "com.iospo.wz.app293a",
+      "developerName": "小王子iOS源",
+      "subtitle": "-增强功能: \r",
+      "localizedDescription": "-增强功能: \r\n-解锁Vip\r\n-部分功能失效，不要问为什么还要vip\r\n-签名时开启：移除emdedded",
+      "iconURL": "https://software.tsud.cn/uploads/20240324/74b2a62dabc1c2d41019e266c3ba1d4b.jpeg",
+      "tintColor": "#ffc0cb",
+      "category": "utilities",
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "11.13.1",
+      "versionDate": "2026-04-07",
+      "versionDescription": "-增强功能: \r\n-解锁Vip\r\n-部分功能失效，不要问为什么还要vip\r\n-签名时开启：移除emdedded",
+      "downloadURL": "https://wp.tianshio.cn/d/%E4%BB%A3%E7%90%863/202546/%E7%BE%8E%E5%9B%BE%E7%A7%80%E7%A7%80_12.6.0_%E8%A7%A3%E9%94%81%E4%BC%9A%E5%91%98.ipa?sign=j2_6uXJTnsZ0g_nVGXCgVUZL5ho9_66uy2joF-1Jf3c=:0",
+      "size": 233832448,
+      "versions": [
+        {
+          "version": "11.13.1",
+          "date": "2026-04-07",
+          "downloadURL": "https://wp.tianshio.cn/d/%E4%BB%A3%E7%90%863/202546/%E7%BE%8E%E5%9B%BE%E7%A7%80%E7%A7%80_12.6.0_%E8%A7%A3%E9%94%81%E4%BC%9A%E5%91%98.ipa?sign=j2_6uXJTnsZ0g_nVGXCgVUZL5ho9_66uy2joF-1Jf3c=:0",
+          "size": 233832448
+        }
+      ]
+    },
+    {
+      "name": "番茄小说",
+      "bundleIdentifier": "com.iospo.wz.appbd6d",
+      "developerName": "小王子iOS源",
+      "subtitle": "-增强功能：\r",
+      "localizedDescription": "-增强功能：\r\n-解锁会员功能\r\n-去除所有广告",
+      "iconURL": "http://tyrjy.tianshio.cn/uploads/20250618/80089dbac9728ad6c8354a91e0426d1c.jpg",
+      "tintColor": "#ffc0cb",
+      "category": "utilities",
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "6.7.3",
+      "versionDate": "2025-06-18",
+      "versionDescription": "-增强功能：\r\n-解锁会员功能\r\n-去除所有广告",
+      "downloadURL": "https://wp.tianshio.cn/d/%E4%BB%A3%E7%90%863/6.10%E5%BA%94%E7%94%A8/%E7%95%AA%E8%8C%84%E5%B0%8F%E8%AF%B4_6.7.3_%E8%A7%A3%E9%94%81%E4%BC%9A%E5%91%98.ipa?sign=2fuBQ1R6d94fDwGwT6a0PsDsGWZ-DPQ99FsvOV6JHvc=:0",
+      "size": 202375168,
+      "versions": [
+        {
+          "version": "6.7.3",
+          "date": "2025-06-18",
+          "downloadURL": "https://wp.tianshio.cn/d/%E4%BB%A3%E7%90%863/6.10%E5%BA%94%E7%94%A8/%E7%95%AA%E8%8C%84%E5%B0%8F%E8%AF%B4_6.7.3_%E8%A7%A3%E9%94%81%E4%BC%9A%E5%91%98.ipa?sign=2fuBQ1R6d94fDwGwT6a0PsDsGWZ-DPQ99FsvOV6JHvc=:0",
+          "size": 202375168
+        }
+      ]
+    },
+    {
+      "name": "番茄畅听",
+      "bundleIdentifier": "com.iospo.wz.app16a3",
+      "developerName": "小王子iOS源",
+      "subtitle": "-增强功能: \r",
+      "localizedDescription": "-增强功能: \r\n-解锁会员功能\r\n-去除所有广告",
+      "iconURL": "http://tyrjy.tianshio.cn/uploads/20250618/ac9ff3999f77039ac6ad2d3c8d91c037.jpg",
+      "tintColor": "#ffc0cb",
+      "category": "entertainment",
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "5.92",
+      "versionDate": "2025-06-18",
+      "versionDescription": "-增强功能: \r\n-解锁会员功能\r\n-去除所有广告",
+      "downloadURL": "https://wp.tianshio.cn/d/%E4%BB%A3%E7%90%863/6.10%E5%BA%94%E7%94%A8/%E7%95%AA%E8%8C%84%E7%95%85%E5%90%AC_5.9.2_%E8%A7%A3%E9%94%81%E4%BC%9A%E5%91%98_20250612_090137.ipa?sign=Kg9C2WLXfwmAVjwgRQEIsAoscO6RLP2ue-kQ-gDoJyE=:0",
+      "size": 202375168,
+      "versions": [
+        {
+          "version": "5.92",
+          "date": "2025-06-18",
+          "downloadURL": "https://wp.tianshio.cn/d/%E4%BB%A3%E7%90%863/6.10%E5%BA%94%E7%94%A8/%E7%95%AA%E8%8C%84%E7%95%85%E5%90%AC_5.9.2_%E8%A7%A3%E9%94%81%E4%BC%9A%E5%91%98_20250612_090137.ipa?sign=Kg9C2WLXfwmAVjwgRQEIsAoscO6RLP2ue-kQ-gDoJyE=:0",
+          "size": 202375168
+        }
+      ]
+    },
+    {
+      "name": "红果短剧",
+      "bundleIdentifier": "com.iospo.wz.app8758",
+      "developerName": "小王子iOS源",
+      "subtitle": "-抖音短剧软件：\r",
+      "localizedDescription": "-抖音短剧软件：\r\n-小说听书一应俱全：\r\n-解锁会员功能",
+      "iconURL": "http://tyrjy.tianshio.cn/uploads/20250126/76aa35de0e92ef74b29070e790a0a0fe.jpg",
+      "tintColor": "#ffc0cb",
+      "category": "entertainment",
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "6.5.7",
+      "versionDate": "2025-01-26",
+      "versionDescription": "-抖音短剧软件：\r\n-小说听书一应俱全：\r\n-解锁会员功能",
+      "downloadURL": "https://wp.tianshio.cn/d/%E4%BB%A3%E7%90%863/%E6%88%91%E7%9A%84%E5%BA%94%E7%94%A8/%E7%BA%A2%E6%9E%9C%E7%9F%AD%E5%89%A7_6.5.7_%E8%A7%A3%E9%94%81%E4%BC%9A%E5%91%98.ipa?sign=WCF-nLCcny0jNmuaSJ199Wdjcl99vkwyYNof-y3G5Dw=:0",
+      "size": 0,
+      "versions": [
+        {
+          "version": "6.5.7",
+          "date": "2025-01-26",
+          "downloadURL": "https://wp.tianshio.cn/d/%E4%BB%A3%E7%90%863/%E6%88%91%E7%9A%84%E5%BA%94%E7%94%A8/%E7%BA%A2%E6%9E%9C%E7%9F%AD%E5%89%A7_6.5.7_%E8%A7%A3%E9%94%81%E4%BC%9A%E5%91%98.ipa?sign=WCF-nLCcny0jNmuaSJ199Wdjcl99vkwyYNof-y3G5Dw=:0",
+          "size": 0
+        }
+      ]
+    },
+    {
+      "name": "人人视频",
+      "bundleIdentifier": "com.iospo.wz.app13c8",
+      "developerName": "小王子iOS源",
+      "subtitle": "-无广告\r",
+      "localizedDescription": "-无广告\r\n-超高清",
+      "iconURL": "http://tyrjy.tianshio.cn/uploads/20250418/f542a3d3f03495550a843804988f125c.png",
+      "tintColor": "#ffc0cb",
+      "category": "entertainment",
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "1.2",
+      "versionDate": "2025-04-18",
+      "versionDescription": "-无广告\r\n-超高清",
+      "downloadURL": "https://wp.tianshio.cn/d/%E6%9D%82%E4%B9%B1/4.5%E5%BA%94%E7%94%A8/%E4%BA%BA%E4%BA%BA%E8%A7%86%E9%A2%91_1.2_1744990257.ipa?sign=mpsSW3t9gvKRwSbv5euIq_N9cCg53OVLdq-wbGkScuw=:0",
+      "size": 31457280,
+      "versions": [
+        {
+          "version": "1.2",
+          "date": "2025-04-18",
+          "downloadURL": "https://wp.tianshio.cn/d/%E6%9D%82%E4%B9%B1/4.5%E5%BA%94%E7%94%A8/%E4%BA%BA%E4%BA%BA%E8%A7%86%E9%A2%91_1.2_1744990257.ipa?sign=mpsSW3t9gvKRwSbv5euIq_N9cCg53OVLdq-wbGkScuw=:0",
+          "size": 31457280
+        }
+      ]
+    },
+    {
+      "name": "韩剧Tv",
+      "bundleIdentifier": "com.iospo.wz.tve274",
+      "developerName": "小王子iOS源",
+      "subtitle": "-广告加速秒过/n-可使用免费蓝光秒过广告",
+      "localizedDescription": "-广告加速秒过/n-可使用免费蓝光秒过广告",
+      "iconURL": "http://tyrjy.tianshio.cn/uploads/20250408/f4559705399f9bc8d23154e247d9705e.jpg",
+      "tintColor": "#ffc0cb",
+      "category": "entertainment",
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "1.3.10",
+      "versionDate": "2026-09-22",
+      "versionDescription": "-广告加速秒过/n-可使用免费蓝光秒过广告",
+      "downloadURL": "https://wp.tianshio.cn/d/%E4%BB%A3%E7%90%863/2026%E5%B9%B49%E6%9C%8820%E6%97%A5/%E9%9F%A9%E5%89%A7TV_1.4.3_%E5%B9%BF%E5%91%8A%E5%8A%A0%E9%80%9F.ipa?sign=2KhWWqcLnIdpU8YZTmHo6L9nc7FlYOyTaBbtMq-Az8I=:0",
+      "size": 47185920,
+      "versions": [
+        {
+          "version": "1.3.10",
+          "date": "2026-09-22",
+          "downloadURL": "https://wp.tianshio.cn/d/%E4%BB%A3%E7%90%863/2026%E5%B9%B49%E6%9C%8820%E6%97%A5/%E9%9F%A9%E5%89%A7TV_1.4.3_%E5%B9%BF%E5%91%8A%E5%8A%A0%E9%80%9F.ipa?sign=2KhWWqcLnIdpU8YZTmHo6L9nc7FlYOyTaBbtMq-Az8I=:0",
+          "size": 47185920
+        }
+      ]
+    },
+    {
+      "name": "大师兄影身",
+      "bundleIdentifier": "com.iospo.wz.app8006",
+      "developerName": "小王子iOS源",
+      "subtitle": "-增强功能：\r",
+      "localizedDescription": "-增强功能：\r\n-进入app后点【左上角 ！】>【输入：666】>【点击 提交】激活成功重启app即可\r\n-高清蓝光看剧神器-\r\n-请勿相信一切广告收费 \r\n-腾讯爱奇艺优化抖音网剧都高光免费看",
+      "iconURL": "http://tyrjy.tianshio.cn/uploads/20251106/c1e4352a46901ce713d937652782ba65.png",
+      "tintColor": "#ffc0cb",
+      "category": "entertainment",
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "5.2.0",
+      "versionDate": "2026-03-28",
+      "versionDescription": "-增强功能：\r\n-进入app后点【左上角 ！】>【输入：666】>【点击 提交】激活成功重启app即可\r\n-高清蓝光看剧神器-\r\n-请勿相信一切广告收费 \r\n-腾讯爱奇艺优化抖音网剧都高光免费看",
+      "downloadURL": "https://wp.tianshio.cn/d/%E4%BB%A3%E7%90%863/2026%E5%B9%B42%E6%9C%8814/%E5%A4%A7%E5%B8%88%E5%85%84%E5%BD%B1%E8%A7%86_1.2.0_%E5%8E%BB%E5%B9%BF%E5%91%8A.ipa?sign=gW0lRnMZIwYZGi3pVxbz-IH4XvHWojKImNQZMOxexgI=:0",
+      "size": 35651584,
+      "versions": [
+        {
+          "version": "5.2.0",
+          "date": "2026-03-28",
+          "downloadURL": "https://wp.tianshio.cn/d/%E4%BB%A3%E7%90%863/2026%E5%B9%B42%E6%9C%8814/%E5%A4%A7%E5%B8%88%E5%85%84%E5%BD%B1%E8%A7%86_1.2.0_%E5%8E%BB%E5%B9%BF%E5%91%8A.ipa?sign=gW0lRnMZIwYZGi3pVxbz-IH4XvHWojKImNQZMOxexgI=:0",
+          "size": 35651584
+        }
+      ]
+    },
+    {
+      "name": "橘子影视",
+      "bundleIdentifier": "com.iospo.wz.appad4b",
+      "developerName": "小王子iOS源",
+      "subtitle": "-增强功能：\r",
+      "localizedDescription": "-增强功能：\r\n-进入app后点【最上面搜索】>【输入：jz666666】>【确人】激活成功重启app即可\r\n-高清蓝光看剧神器-\r\n-请勿相信一切广告收费 \r\n-腾讯爱奇艺优化抖音网剧都高光免费看",
+      "iconURL": "http://tyrjy.tianshio.cn/uploads/20251106/ef1f1450868fa05545962c4c21860763.png",
+      "tintColor": "#ffc0cb",
+      "category": "entertainment",
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "6.2.0",
+      "versionDate": "2026-08-26",
+      "versionDescription": "-增强功能：\r\n-进入app后点【最上面搜索】>【输入：jz666666】>【确人】激活成功重启app即可\r\n-高清蓝光看剧神器-\r\n-请勿相信一切广告收费 \r\n-腾讯爱奇艺优化抖音网剧都高光免费看",
+      "downloadURL": "https://wp.tianshio.cn/d/%E4%BB%A3%E7%90%863/26.7.20/%E6%A9%98%E5%AD%90%E8%A7%86%E9%A2%91_1.0.6_%E5%8E%BB%E5%B9%BF%E5%91%8A_%E8%BF%9B%E5%85%A5APP%E5%90%8E%E7%82%B9%E5%87%BB%E6%90%9C%E7%B4%A2%E6%A1%86%E8%BE%93%E5%85%A5jz666666%E7%A1%AE%E5%AE%9A%E5%90%8E%E9%97%AA%E9%80%80%E9%87%8D%E5%90%AFApp%E8%BF%9B%E5%85%A5%E5%8D%B3%E5%8F%AF.ipa?sign=6PRGToCqyboJutaWXrQJHX0UDufrx6K3FxCZPxMF5YM=:0",
+      "size": 36700160,
+      "versions": [
+        {
+          "version": "6.2.0",
+          "date": "2026-08-26",
+          "downloadURL": "https://wp.tianshio.cn/d/%E4%BB%A3%E7%90%863/26.7.20/%E6%A9%98%E5%AD%90%E8%A7%86%E9%A2%91_1.0.6_%E5%8E%BB%E5%B9%BF%E5%91%8A_%E8%BF%9B%E5%85%A5APP%E5%90%8E%E7%82%B9%E5%87%BB%E6%90%9C%E7%B4%A2%E6%A1%86%E8%BE%93%E5%85%A5jz666666%E7%A1%AE%E5%AE%9A%E5%90%8E%E9%97%AA%E9%80%80%E9%87%8D%E5%90%AFApp%E8%BF%9B%E5%85%A5%E5%8D%B3%E5%8F%AF.ipa?sign=6PRGToCqyboJutaWXrQJHX0UDufrx6K3FxCZPxMF5YM=:0",
+          "size": 36700160
+        }
+      ]
+    },
+    {
+      "name": "抖音-多开",
+      "bundleIdentifier": "com.iospo.wz.app9017",
+      "developerName": "小王子iOS源",
+      "subtitle": "-增强功能：\r",
+      "localizedDescription": "-增强功能：\r\n-去除水印、跳过广告、火花等功能\\-单指长按或者三指长按开启功能或设置里打开",
+      "iconURL": "https://software.tsud.cn/uploads/20240516/6ca36d5c25e3d345b0e87e73d16fa557.jpg",
+      "tintColor": "#ffc0cb",
+      "category": "utilities",
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "34.5.0",
+      "versionDate": "2026-09-22",
+      "versionDescription": "-增强功能：\r\n-去除水印、跳过广告、火花等功能\\-单指长按或者三指长按开启功能或设置里打开",
+      "downloadURL": "https://wp.tianshio.cn/d/%E4%BB%A3%E7%90%863/2026%E5%B9%B49%E6%9C%8820%E6%97%A5/%E6%8A%96%E9%9F%B3_40.5.0_%E6%8A%96%E9%9F%B3%E5%8A%A9%E6%89%8B_%E6%B3%A8%E5%85%A5Yuki%E9%98%B2%E6%92%A4%E5%9B%9E%E6%8F%92%E4%BB%B6%E7%AD%89%EF%BC%8C%E8%AE%BE%E7%BD%AE%E6%89%93%E5%BC%80%E5%8D%B3%E5%8F%AF.ipa?sign=6tWq0Wc_5_XsY3JV76x4Z6nKBSo3FC2_gwYmfNzBBPo=:0",
+      "size": 318767104,
+      "versions": [
+        {
+          "version": "34.5.0",
+          "date": "2026-09-22",
+          "downloadURL": "https://wp.tianshio.cn/d/%E4%BB%A3%E7%90%863/2026%E5%B9%B49%E6%9C%8820%E6%97%A5/%E6%8A%96%E9%9F%B3_40.5.0_%E6%8A%96%E9%9F%B3%E5%8A%A9%E6%89%8B_%E6%B3%A8%E5%85%A5Yuki%E9%98%B2%E6%92%A4%E5%9B%9E%E6%8F%92%E4%BB%B6%E7%AD%89%EF%BC%8C%E8%AE%BE%E7%BD%AE%E6%89%93%E5%BC%80%E5%8D%B3%E5%8F%AF.ipa?sign=6tWq0Wc_5_XsY3JV76x4Z6nKBSo3FC2_gwYmfNzBBPo=:0",
+          "size": 318767104
+        }
+      ]
+    },
+    {
+      "name": "企业微信",
+      "bundleIdentifier": "com.iospo.wz.appff17",
+      "developerName": "小王子iOS源",
+      "subtitle": "-增强功能：\r",
+      "localizedDescription": "-增强功能：\r\n-添加了虚拟定位功能\r\n-双指长按或者三指双机=进入插件设置",
+      "iconURL": "https://software.tsud.cn/uploads/20240324/3a234075ae8fe57af248188d48605c7d.jpeg",
+      "tintColor": "#ffc0cb",
+      "category": "utilities",
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "5.0.2",
+      "versionDate": "2026-04-07",
+      "versionDescription": "-增强功能：\r\n-添加了虚拟定位功能\r\n-双指长按或者三指双机=进入插件设置",
+      "downloadURL": "https://wp.tianshio.cn/d/%E4%BB%A3%E7%90%863/202546/%E4%BC%81%E4%B8%9A%E5%BE%AE%E4%BF%A1_5.0.7_%E8%99%9A%E6%8B%9F%E5%8A%A9%E6%89%8B.ipa?sign=XOgn37J4xEGi1FsnjjtUa2_K1Q1ts0UMP_Cd0rQ2Gv8=:0",
+      "size": 106954752,
+      "versions": [
+        {
+          "version": "5.0.2",
+          "date": "2026-04-07",
+          "downloadURL": "https://wp.tianshio.cn/d/%E4%BB%A3%E7%90%863/202546/%E4%BC%81%E4%B8%9A%E5%BE%AE%E4%BF%A1_5.0.7_%E8%99%9A%E6%8B%9F%E5%8A%A9%E6%89%8B.ipa?sign=XOgn37J4xEGi1FsnjjtUa2_K1Q1ts0UMP_Cd0rQ2Gv8=:0",
+          "size": 106954752
+        }
+      ]
+    },
+    {
+      "name": "QQ-多开",
+      "bundleIdentifier": "com.iospo.wz.qqbdea",
+      "developerName": "小王子iOS源",
+      "subtitle": "-功能在设置里 自己找一下",
+      "localizedDescription": "-功能在设置里 自己找一下",
+      "iconURL": "https://software.tsud.cn/uploads/20240324/30b83a15ab318e2731d2ac83e230d825.jpeg",
+      "tintColor": "#ffc0cb",
+      "category": "utilities",
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "9.2.95",
+      "versionDate": "2026-05-28",
+      "versionDescription": "-功能在设置里 自己找一下",
+      "downloadURL": "https://wp.tianshio.cn/d/%E4%BB%A3%E7%90%863/202546/qq%E5%A4%9A%E5%BC%80.ipa?sign=Vlvb8nkZBF5CZQLWsMskU-lan3lvAZvAaTA-gPazKHU=:0",
+      "size": 351272960,
+      "versions": [
+        {
+          "version": "9.2.95",
+          "date": "2026-05-28",
+          "downloadURL": "https://wp.tianshio.cn/d/%E4%BB%A3%E7%90%863/202546/qq%E5%A4%9A%E5%BC%80.ipa?sign=Vlvb8nkZBF5CZQLWsMskU-lan3lvAZvAaTA-gPazKHU=:0",
+          "size": 351272960
+        }
+      ]
+    },
+    {
+      "name": "QQ-官替",
+      "bundleIdentifier": "com.iospo.wz.qq4acb",
+      "developerName": "小王子iOS源",
+      "subtitle": "-功能在设置里 自己找一下",
+      "localizedDescription": "-功能在设置里 自己找一下",
+      "iconURL": "https://software.tsud.cn/uploads/20240324/e6a4a8e07efbd89dd9f4d35123fcea0e.jpeg",
+      "tintColor": "#ffc0cb",
+      "category": "utilities",
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "9.1.20",
+      "versionDate": "2026-05-28",
+      "versionDescription": "-功能在设置里 自己找一下",
+      "downloadURL": "https://wp.tianshio.cn/d/%E4%BB%A3%E7%90%863/202546/QQ-9.2.95%20%E7%AE%A1%E6%9B%BF.ipa?sign=RcPQyihsSc1FJ6X575vjiaFu8Je7UrFb3Dy1A0gxgEE=:0",
+      "size": 291504128,
+      "versions": [
+        {
+          "version": "9.1.20",
+          "date": "2026-05-28",
+          "downloadURL": "https://wp.tianshio.cn/d/%E4%BB%A3%E7%90%863/202546/QQ-9.2.95%20%E7%AE%A1%E6%9B%BF.ipa?sign=RcPQyihsSc1FJ6X575vjiaFu8Je7UrFb3Dy1A0gxgEE=:0",
+          "size": 291504128
+        }
+      ]
+    },
+    {
+      "name": "Bazaart_百色特",
+      "bundleIdentifier": "com.iospo.wz.bazaartd5a7",
+      "developerName": "小王子iOS源",
+      "subtitle": "❶解锁高级版，解锁所有功能和内容\r",
+      "localizedDescription": "❶解锁高级版，解锁所有功能和内容\r\n❷️AI照片与视频编辑器，可AI生成图片和头像，满足所有设计需求的一站式应用程序\r\n❸安装方法：证书签名或巨魔安装",
+      "iconURL": "https://blxz.dl815.cn/uploads/1793675677168578406.png",
+      "tintColor": "#018084",
+      "category": "utilities",
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "27.0.2",
+      "versionDate": "2026-11-04",
+      "versionDescription": "❶解锁高级版，解锁所有功能和内容\r\n❷️AI照片与视频编辑器，可AI生成图片和头像，满足所有设计需求的一站式应用程序\r\n❸安装方法：证书签名或巨魔安装",
+      "downloadURL": "https://alist.htl123.com/d/182%E7%A7%BB%E5%8A%A8/26/9%E6%9C%88/24/Bazaart_27.0.2_%E7%81%B0%E5%A4%AA%E7%8B%BC.ipa",
+      "size": 105906176,
+      "versions": [
+        {
+          "version": "27.0.2",
+          "date": "2026-11-04",
+          "downloadURL": "https://alist.htl123.com/d/182%E7%A7%BB%E5%8A%A8/26/9%E6%9C%88/24/Bazaart_27.0.2_%E7%81%B0%E5%A4%AA%E7%8B%BC.ipa",
+          "size": 105906176
+        }
+      ]
+    },
+    {
+      "name": "Unzip解压缩",
+      "bundleIdentifier": "com.iospo.wz.unzip10ef",
+      "developerName": "小王子iOS源",
+      "subtitle": "❶解压缩神器,解锁永久VIP内购\r",
+      "localizedDescription": "❶解压缩神器,解锁永久VIP内购\r\n❷功能无限制\r\n❸安装方法：证书签名或巨魔安装",
+      "iconURL": "https://blxz.dl815.cn/uploads/1793675676982452934.jpg",
+      "tintColor": "#018084",
+      "category": "utilities",
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "5.15",
+      "versionDate": "2026-11-04",
+      "versionDescription": "❶解压缩神器,解锁永久VIP内购\r\n❷功能无限制\r\n❸安装方法：证书签名或巨魔安装",
+      "downloadURL": "https://alist.htl123.com/d/182%E7%A7%BB%E5%8A%A8/26/6%E6%9C%88/15/Unzip_5.15_%E7%81%B0%E5%A4%AA%E7%8B%BC.ipa",
+      "size": 47919923,
+      "versions": [
+        {
+          "version": "5.15",
+          "date": "2026-11-04",
+          "downloadURL": "https://alist.htl123.com/d/182%E7%A7%BB%E5%8A%A8/26/6%E6%9C%88/15/Unzip_5.15_%E7%81%B0%E5%A4%AA%E7%8B%BC.ipa",
+          "size": 47919923
+        }
+      ]
+    },
+    {
+      "name": "Melomi",
+      "bundleIdentifier": "com.iospo.wz.melomic15d",
+      "developerName": "小王子iOS源",
+      "subtitle": "melomi音乐播放器",
+      "localizedDescription": "melomi音乐播放器",
+      "iconURL": "https://iospo.cn/uploads/icons/f0677ebe9ffb7620bc60461520f45083.jpg",
+      "tintColor": "#018084",
+      "category": "entertainment",
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "1.3.0",
+      "versionDate": "2026-11-14",
+      "versionDescription": "melomi音乐播放器",
+      "downloadURL": "https://pan.iospo.cn/d/appstore/iospo.cn/wz/1794625832348701265_Melomi-1.3.0-iOS.ipa",
+      "size": 25899827,
+      "versions": [
+        {
+          "version": "1.3.0",
+          "date": "2026-11-14",
+          "downloadURL": "https://pan.iospo.cn/d/appstore/iospo.cn/wz/1794625832348701265_Melomi-1.3.0-iOS.ipa",
+          "size": 25899827
+        }
+      ]
+    },
+    {
+      "name": "海盗突袭：加勒比海战",
+      "bundleIdentifier": "com.iospo.wz.appfc00",
+      "developerName": "小王子iOS源",
+      "subtitle": "❶去除广告丨无敌模式丨移动速度调节滑块丨射击无冷却丨解锁全部舰船丨无限仓库容量丨货币冻结且消耗+9999数值丨无限货币丨解锁舰船分类界面丨所有舰船满星丨免费高级会员\r",
+      "localizedDescription": "❶去除广告丨无敌模式丨移动速度调节滑块丨射击无冷却丨解锁全部舰船丨无限仓库容量丨货币冻结且消耗+9999数值丨无限货币丨解锁舰船分类界面丨所有舰船满星丨免费高级会员\r\n❷进入游戏点击 Thank you! 即可使用\r\n❸账号群源文件获取，点击图标开启功能\r\n❹安装方法：证书签名或巨魔安装",
+      "iconURL": "https://blxz.dl815.cn/uploads/1793675677274556828.jpg",
+      "tintColor": "#018084",
+      "category": "games",
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "1.51.12",
+      "versionDate": "2026-11-04",
+      "versionDescription": "❶去除广告丨无敌模式丨移动速度调节滑块丨射击无冷却丨解锁全部舰船丨无限仓库容量丨货币冻结且消耗+9999数值丨无限货币丨解锁舰船分类界面丨所有舰船满星丨免费高级会员\r\n❷进入游戏点击 Thank you! 即可使用\r\n❸账号群源文件获取，点击图标开启功能\r\n❹安装方法：证书签名或巨魔安装",
+      "downloadURL": "https://alist.htl123.com/d/182%E7%A7%BB%E5%8A%A8/26/6%E6%9C%88/15/%E6%B5%B7%E7%9B%97%E7%AA%81%E8%A2%AD%EF%BC%9A%E5%8A%A0%E5%8B%92%E6%AF%94%E6%B5%B7%E6%88%98_Pirate%20Raid_%20Caribbean%20Battle_1.51.12_%E7%81%B0%E5%A4%AA%E7%8B%BC.ipa",
+      "size": 134217728,
+      "versions": [
+        {
+          "version": "1.51.12",
+          "date": "2026-11-04",
+          "downloadURL": "https://alist.htl123.com/d/182%E7%A7%BB%E5%8A%A8/26/6%E6%9C%88/15/%E6%B5%B7%E7%9B%97%E7%AA%81%E8%A2%AD%EF%BC%9A%E5%8A%A0%E5%8B%92%E6%AF%94%E6%B5%B7%E6%88%98_Pirate%20Raid_%20Caribbean%20Battle_1.51.12_%E7%81%B0%E5%A4%AA%E7%8B%BC.ipa",
+          "size": 134217728
+        }
+      ]
+    },
+    {
+      "name": "精英汽车_巴西",
+      "bundleIdentifier": "com.iospo.wz.app1f23",
+      "developerName": "小王子iOS源",
+      "subtitle": "❶一键添加千万金币丨点击后打开商店金币刷新变动\r",
+      "localizedDescription": "❶一键添加千万金币丨点击后打开商店金币刷新变动\r\n❷进入游戏点击 Thank you! 即可使用\r\n❸账号群源文件获取，点击图标开启功能\r\n❹安装方法：证书签名或巨魔安装",
+      "iconURL": "https://blxz.dl815.cn/uploads/1793675676109984584.jpg",
+      "tintColor": "#018084",
+      "category": "games",
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "8.1",
+      "versionDate": "2026-11-04",
+      "versionDescription": "❶一键添加千万金币丨点击后打开商店金币刷新变动\r\n❷进入游戏点击 Thank you! 即可使用\r\n❸账号群源文件获取，点击图标开启功能\r\n❹安装方法：证书签名或巨魔安装",
+      "downloadURL": "https://alist.htl123.com/d/182%E7%A7%BB%E5%8A%A8/26/10%E6%9C%88/6/%E7%B2%BE%E8%8B%B1%E6%B1%BD%E8%BD%A6_%E5%B7%B4%E8%A5%BF_Elite%20Auto%20Brasil%20_%20Moto%20Grau_8.1_%E7%81%B0%E5%A4%AA%E7%8B%BC.ipa",
+      "size": 403701760,
+      "versions": [
+        {
+          "version": "8.1",
+          "date": "2026-11-04",
+          "downloadURL": "https://alist.htl123.com/d/182%E7%A7%BB%E5%8A%A8/26/10%E6%9C%88/6/%E7%B2%BE%E8%8B%B1%E6%B1%BD%E8%BD%A6_%E5%B7%B4%E8%A5%BF_Elite%20Auto%20Brasil%20_%20Moto%20Grau_8.1_%E7%81%B0%E5%A4%AA%E7%8B%BC.ipa",
+          "size": 403701760
+        }
+      ]
+    },
+    {
+      "name": "三国英雄传奇",
+      "bundleIdentifier": "com.iospo.wz.app990a",
+      "developerName": "小王子iOS源",
+      "subtitle": "❶AppStore付费软件砸壳\r",
+      "localizedDescription": "❶AppStore付费软件砸壳\r\n❷安装方法：证书签名或巨魔安装",
+      "iconURL": "https://blxz.dl815.cn/uploads/1793675676002308296.jpg",
+      "tintColor": "#018084",
+      "category": "games",
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "1.1.0",
+      "versionDate": "2026-11-04",
+      "versionDescription": "❶AppStore付费软件砸壳\r\n❷安装方法：证书签名或巨魔安装",
+      "downloadURL": "https://alist.htl123.com/d/182%E7%A7%BB%E5%8A%A8/26/6%E6%9C%88/15/%E4%B8%89%E5%9B%BD%E8%8B%B1%E9%9B%84%E4%BC%A0%E5%A5%87_1.1.0_%E7%81%B0%E5%A4%AA%E7%8B%BC.ipa",
+      "size": 625999872,
+      "versions": [
+        {
+          "version": "1.1.0",
+          "date": "2026-11-04",
+          "downloadURL": "https://alist.htl123.com/d/182%E7%A7%BB%E5%8A%A8/26/6%E6%9C%88/15/%E4%B8%89%E5%9B%BD%E8%8B%B1%E9%9B%84%E4%BC%A0%E5%A5%87_1.1.0_%E7%81%B0%E5%A4%AA%E7%8B%BC.ipa",
+          "size": 625999872
+        }
+      ]
+    },
+    {
+      "name": "西部大逃亡",
+      "bundleIdentifier": "com.iospo.wz.appc4b6",
+      "developerName": "小王子iOS源",
+      "subtitle": "❶全资源无限丨人物无敌模式丨坐骑无敌模式丨一击必杀丨工具一击秒杀丨工具无等级使用限制丨去除广告\r",
+      "localizedDescription": "❶全资源无限丨人物无敌模式丨坐骑无敌模式丨一击必杀丨工具一击秒杀丨工具无等级使用限制丨去除广告\r\n❷进入游戏点击 Thank you! 即可使用\r\n❸账号群源文件获取，点击图标开启功能\r\n❹安装方法：证书签名或巨魔安装",
+      "iconURL": "https://blxz.dl815.cn/uploads/1793675675853935831.jpg",
+      "tintColor": "#018084",
+      "category": "games",
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "1.0.30",
+      "versionDate": "2026-11-04",
+      "versionDescription": "❶全资源无限丨人物无敌模式丨坐骑无敌模式丨一击必杀丨工具一击秒杀丨工具无等级使用限制丨去除广告\r\n❷进入游戏点击 Thank you! 即可使用\r\n❸账号群源文件获取，点击图标开启功能\r\n❹安装方法：证书签名或巨魔安装",
+      "downloadURL": "https://alist.htl123.com/d/182%E7%A7%BB%E5%8A%A8/26/6%E6%9C%88/14/%E8%A5%BF%E9%83%A8%E5%A4%A7%E9%80%83%E4%BA%A1_West%20Escape_1.0.30_%E7%81%B0%E5%A4%AA%E7%8B%BC.ipa",
+      "size": 236978176,
+      "versions": [
+        {
+          "version": "1.0.30",
+          "date": "2026-11-04",
+          "downloadURL": "https://alist.htl123.com/d/182%E7%A7%BB%E5%8A%A8/26/6%E6%9C%88/14/%E8%A5%BF%E9%83%A8%E5%A4%A7%E9%80%83%E4%BA%A1_West%20Escape_1.0.30_%E7%81%B0%E5%A4%AA%E7%8B%BC.ipa",
+          "size": 236978176
+        }
+      ]
+    },
+    {
+      "name": "虚空收割者：放置 RPG",
+      "bundleIdentifier": "com.iospo.wz.rpg4c59",
+      "developerName": "小王子iOS源",
+      "subtitle": "❶无限钻石丨无限血液丨无限灵魂\r",
+      "localizedDescription": "❶无限钻石丨无限血液丨无限灵魂\r\n❷进入游戏点击 Thank you! 即可使用\r\n❸账号群源文件获取，点击图标开启功能\r\n❹安装方法：证书签名或巨魔安装",
+      "iconURL": "https://blxz.dl815.cn/uploads/1793675675783093241.jpg",
+      "tintColor": "#018084",
+      "category": "games",
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "1.4.1",
+      "versionDate": "2026-11-04",
+      "versionDescription": "❶无限钻石丨无限血液丨无限灵魂\r\n❷进入游戏点击 Thank you! 即可使用\r\n❸账号群源文件获取，点击图标开启功能\r\n❹安装方法：证书签名或巨魔安装",
+      "downloadURL": "https://alist.htl123.com/d/182%E7%A7%BB%E5%8A%A8/26/7%E6%9C%88/27/%E8%99%9A%E7%A9%BA%E6%94%B6%E5%89%B2%E8%80%85%EF%BC%9A%E6%94%BE%E7%BD%AE%20RPG_Void%20Reaper%20-%20Idle%20RPG_1.4.1_%E7%81%B0%E5%A4%AA%E7%8B%BC.ipa",
+      "size": 158334976,
+      "versions": [
+        {
+          "version": "1.4.1",
+          "date": "2026-11-04",
+          "downloadURL": "https://alist.htl123.com/d/182%E7%A7%BB%E5%8A%A8/26/7%E6%9C%88/27/%E8%99%9A%E7%A9%BA%E6%94%B6%E5%89%B2%E8%80%85%EF%BC%9A%E6%94%BE%E7%BD%AE%20RPG_Void%20Reaper%20-%20Idle%20RPG_1.4.1_%E7%81%B0%E5%A4%AA%E7%8B%BC.ipa",
+          "size": 158334976
+        }
+      ]
+    },
+    {
+      "name": "英雄先生",
+      "bundleIdentifier": "com.iospo.wz.app961b",
+      "developerName": "小王子iOS源",
+      "subtitle": "❶PVE攻击加倍丨PVP无敌模式丨特定场景货币冻结\r",
+      "localizedDescription": "❶PVE攻击加倍丨PVP无敌模式丨特定场景货币冻结\r\n❷进入游戏点击 Thank you! 即可使用\r\n❸账号群源文件获取，点击图标开启功能\r\n❹安装方法：证书签名或巨魔安装",
+      "iconURL": "https://blxz.dl815.cn/uploads/1793675675666757918.jpg",
+      "tintColor": "#018084",
+      "category": "games",
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "2.36.0",
+      "versionDate": "2026-11-04",
+      "versionDescription": "❶PVE攻击加倍丨PVP无敌模式丨特定场景货币冻结\r\n❷进入游戏点击 Thank you! 即可使用\r\n❸账号群源文件获取，点击图标开启功能\r\n❹安装方法：证书签名或巨魔安装",
+      "downloadURL": "https://alist.htl123.com/d/182%E7%A7%BB%E5%8A%A8/26/7%E6%9C%88/10/%E8%8B%B1%E9%9B%84%E5%85%88%E7%94%9F_Mr%20Hero%20-%20Idle%20RPG_2.36.0_%E7%81%B0%E5%A4%AA%E7%8B%BC.ipa",
+      "size": 119537664,
+      "versions": [
+        {
+          "version": "2.36.0",
+          "date": "2026-11-04",
+          "downloadURL": "https://alist.htl123.com/d/182%E7%A7%BB%E5%8A%A8/26/7%E6%9C%88/10/%E8%8B%B1%E9%9B%84%E5%85%88%E7%94%9F_Mr%20Hero%20-%20Idle%20RPG_2.36.0_%E7%81%B0%E5%A4%AA%E7%8B%BC.ipa",
+          "size": 119537664
+        }
+      ]
+    },
+    {
+      "name": "足球超级英雄",
+      "bundleIdentifier": "com.iospo.wz.appffa9",
+      "developerName": "小王子iOS源",
+      "subtitle": "❶无广告丨无限宝石丨无限金币丨市场价值/轻松解锁全部等级与段位\r",
+      "localizedDescription": "❶无广告丨无限宝石丨无限金币丨市场价值/轻松解锁全部等级与段位\r\n❷进入游戏点击 Thank you! 即可使用\r\n❸账号群源文件获取，点击图标开启功能\r\n❹安装方法：证书签名或巨魔安装",
+      "iconURL": "https://blxz.dl815.cn/uploads/1793675675541191266.jpg",
+      "tintColor": "#018084",
+      "category": "games",
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "0.42",
+      "versionDate": "2026-11-04",
+      "versionDescription": "❶无广告丨无限宝石丨无限金币丨市场价值/轻松解锁全部等级与段位\r\n❷进入游戏点击 Thank you! 即可使用\r\n❸账号群源文件获取，点击图标开启功能\r\n❹安装方法：证书签名或巨魔安装",
+      "downloadURL": "https://alist.htl123.com/d/182%E7%A7%BB%E5%8A%A8/26/8%E6%9C%88/22/%E8%B6%B3%E7%90%83%E8%B6%85%E7%BA%A7%E8%8B%B1%E9%9B%84_Soccer%20Super%20Hero_0.42_%E7%81%B0%E5%A4%AA%E7%8B%BC.ipa",
+      "size": 214958080,
+      "versions": [
+        {
+          "version": "0.42",
+          "date": "2026-11-04",
+          "downloadURL": "https://alist.htl123.com/d/182%E7%A7%BB%E5%8A%A8/26/8%E6%9C%88/22/%E8%B6%B3%E7%90%83%E8%B6%85%E7%BA%A7%E8%8B%B1%E9%9B%84_Soccer%20Super%20Hero_0.42_%E7%81%B0%E5%A4%AA%E7%8B%BC.ipa",
+          "size": 214958080
+        }
+      ]
+    },
+    {
+      "name": "越野之路 2",
+      "bundleIdentifier": "com.iospo.wz.26af0",
+      "developerName": "小王子iOS源",
+      "subtitle": "❶999999999金币丨999999999钻石（VIP专属）丨全货币与材料999999999（VIP专属）包含黄金、芯片、铜、铁、塑料丨无限氮气丨无限燃料\r",
+      "localizedDescription": "❶999999999金币丨999999999钻石（VIP专属）丨全货币与材料999999999（VIP专属）包含黄金、芯片、铜、铁、塑料丨无限氮气丨无限燃料\r\n❷进入游戏点击 Thank you! 即可使用\r\n❸账号群源文件获取，点击图标开启功能\r\n❹安装方法：证书签名或巨魔安装",
+      "iconURL": "https://blxz.dl815.cn/uploads/1793675675370265722.jpg",
+      "tintColor": "#018084",
+      "category": "games",
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "1.3.2",
+      "versionDate": "2026-11-04",
+      "versionDescription": "❶999999999金币丨999999999钻石（VIP专属）丨全货币与材料999999999（VIP专属）包含黄金、芯片、铜、铁、塑料丨无限氮气丨无限燃料\r\n❷进入游戏点击 Thank you! 即可使用\r\n❸账号群源文件获取，点击图标开启功能\r\n❹安装方法：证书签名或巨魔安装",
+      "downloadURL": "https://alist.htl123.com/d/182%E7%A7%BB%E5%8A%A8/26/10%E6%9C%88/4/%E8%B6%8A%E9%87%8E%E4%B9%8B%E8%B7%AF%202_OTR%202%20-%20Off%20The%20Road_1.3.2_%E7%81%B0%E5%A4%AA%E7%8B%BC.ipa",
+      "size": 898629632,
+      "versions": [
+        {
+          "version": "1.3.2",
+          "date": "2026-11-04",
+          "downloadURL": "https://alist.htl123.com/d/182%E7%A7%BB%E5%8A%A8/26/10%E6%9C%88/4/%E8%B6%8A%E9%87%8E%E4%B9%8B%E8%B7%AF%202_OTR%202%20-%20Off%20The%20Road_1.3.2_%E7%81%B0%E5%A4%AA%E7%8B%BC.ipa",
+          "size": 898629632
+        }
+      ]
+    },
+    {
+      "name": "手动挡停车场 2",
+      "bundleIdentifier": "com.iospo.wz.2e1a3",
+      "developerName": "小王子iOS源",
+      "subtitle": "❶牵引在线车辆玩家至身边、在线车辆改警车空气悬挂、金币仅显示修改、资金设5000万、转账单人、全员转50万、自动同意车辆交易、解锁在线车辆、强制驾驶位、全套包围/警车配件/车漆/轮毂刹车/旗帜/引擎套件/空气悬挂解锁、维修冷却清零、全房产/角色服饰表情解锁；引擎解锁有概率闪退，功能需在对应改装/多人界面加载后使用\r",
+      "localizedDescription": "❶牵引在线车辆玩家至身边、在线车辆改警车空气悬挂、金币仅显示修改、资金设5000万、转账单人、全员转50万、自动同意车辆交易、解锁在线车辆、强制驾驶位、全套包围/警车配件/车漆/轮毂刹车/旗帜/引擎套件/空气悬挂解锁、维修冷却清零、全房产/角色服饰表情解锁；引擎解锁有概率闪退，功能需在对应改装/多人界面加载后使用\r\n❷进入游戏点击 Thank you! 即可使用\r\n❸账号群源文件获取，点击图标开启功能\r\n❹安装方法：证书签名或巨魔安装",
+      "iconURL": "https://blxz.dl815.cn/uploads/1793675675221112082.jpg",
+      "tintColor": "#018084",
+      "category": "games",
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "1.0",
+      "versionDate": "2026-11-04",
+      "versionDescription": "❶牵引在线车辆玩家至身边、在线车辆改警车空气悬挂、金币仅显示修改、资金设5000万、转账单人、全员转50万、自动同意车辆交易、解锁在线车辆、强制驾驶位、全套包围/警车配件/车漆/轮毂刹车/旗帜/引擎套件/空气悬挂解锁、维修冷却清零、全房产/角色服饰表情解锁；引擎解锁有概率闪退，功能需在对应改装/多人界面加载后使用\r\n❷进入游戏点击 Thank you! 即可使用\r\n❸账号群源文件获取，点击图标开启功能\r\n❹安装方法：证书签名或巨魔安装",
+      "downloadURL": "https://alist.htl123.com/d/182%E7%A7%BB%E5%8A%A8/26/6%E6%9C%88/14/%E6%89%8B%E5%8A%A8%E6%8C%A1%E5%81%9C%E8%BD%A6%E5%9C%BA%202_Car%20Parking%20Multiplayer%202_%E7%81%B0%E5%A4%AA%E7%8B%BC.ipa",
+      "size": 3030384640,
+      "versions": [
+        {
+          "version": "1.0",
+          "date": "2026-11-04",
+          "downloadURL": "https://alist.htl123.com/d/182%E7%A7%BB%E5%8A%A8/26/6%E6%9C%88/14/%E6%89%8B%E5%8A%A8%E6%8C%A1%E5%81%9C%E8%BD%A6%E5%9C%BA%202_Car%20Parking%20Multiplayer%202_%E7%81%B0%E5%A4%AA%E7%8B%BC.ipa",
+          "size": 3030384640
+        }
+      ]
+    },
+    {
+      "name": "足坛超级巨星",
+      "bundleIdentifier": "com.iospo.wz.appa961",
+      "developerName": "小王子iOS源",
+      "subtitle": "❶免费内购\r",
+      "localizedDescription": "❶免费内购\r\n❷进入游戏点击 Thank you! 即可使用\r\n❸账号群源文件获取，点击图标开启功能\r\n❹安装方法：证书签名或巨魔安装",
+      "iconURL": "https://blxz.dl815.cn/uploads/1793675675034548669.jpg",
+      "tintColor": "#018084",
+      "category": "games",
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "1.4.20",
+      "versionDate": "2026-11-04",
+      "versionDescription": "❶免费内购\r\n❷进入游戏点击 Thank you! 即可使用\r\n❸账号群源文件获取，点击图标开启功能\r\n❹安装方法：证书签名或巨魔安装",
+      "downloadURL": "https://alist.htl123.com/d/182%E7%A7%BB%E5%8A%A8/26/6%E6%9C%88/15/%E8%B6%B3%E5%9D%9B%E8%B6%85%E7%BA%A7%E5%B7%A8%E6%98%9F_Football%20Superstar_1.4.20_%E7%81%B0%E5%A4%AA%E7%8B%BC.ipa",
+      "size": 62809702,
+      "versions": [
+        {
+          "version": "1.4.20",
+          "date": "2026-11-04",
+          "downloadURL": "https://alist.htl123.com/d/182%E7%A7%BB%E5%8A%A8/26/6%E6%9C%88/15/%E8%B6%B3%E5%9D%9B%E8%B6%85%E7%BA%A7%E5%B7%A8%E6%98%9F_Football%20Superstar_1.4.20_%E7%81%B0%E5%A4%AA%E7%8B%BC.ipa",
+          "size": 62809702
+        }
+      ]
+    },
+    {
+      "name": "培养噬魂者_韩服",
+      "bundleIdentifier": "com.iospo.wz.appf2e4",
+      "developerName": "小王子iOS源",
+      "subtitle": "❶伤害加倍（需配合敌人呆滞功能使用）丨敌人呆滞丨技能无冷却\r",
+      "localizedDescription": "❶伤害加倍（需配合敌人呆滞功能使用）丨敌人呆滞丨技能无冷却\r\n❷进入游戏点击Thank you!即可使用\r\n❸账号群源文件获取，点击图标开启功能\r\n❹安装方法：证书签名或巨魔安装",
+      "iconURL": "https://blxz.dl815.cn/uploads/1793675674921453711.jpg",
+      "tintColor": "#018084",
+      "category": "games",
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "1.18.0",
+      "versionDate": "2026-11-04",
+      "versionDescription": "❶伤害加倍（需配合敌人呆滞功能使用）丨敌人呆滞丨技能无冷却\r\n❷进入游戏点击Thank you!即可使用\r\n❸账号群源文件获取，点击图标开启功能\r\n❹安装方法：证书签名或巨魔安装",
+      "downloadURL": "https://alist.htl123.com/d/182%E7%A7%BB%E5%8A%A8/26/7%E6%9C%88/23/%E5%9F%B9%E5%85%BB%E5%99%AC%E9%AD%82%E8%80%85_%E9%9F%A9%E6%9C%8D_Raising%20Soul%20Eater_1.18.0_%E7%81%B0%E5%A4%AA%E7%8B%BC.ipa",
+      "size": 81998643,
+      "versions": [
+        {
+          "version": "1.18.0",
+          "date": "2026-11-04",
+          "downloadURL": "https://alist.htl123.com/d/182%E7%A7%BB%E5%8A%A8/26/7%E6%9C%88/23/%E5%9F%B9%E5%85%BB%E5%99%AC%E9%AD%82%E8%80%85_%E9%9F%A9%E6%9C%8D_Raising%20Soul%20Eater_1.18.0_%E7%81%B0%E5%A4%AA%E7%8B%BC.ipa",
+          "size": 81998643
+        }
+      ]
+    },
+    {
+      "name": "黎明之刃：RPG地牢猎人",
+      "bundleIdentifier": "com.iospo.wz.rpgbf54",
+      "developerName": "小王子iOS源",
+      "subtitle": "❶联机模式使用风险自负丨玩家复活拥有十万生命值丨解锁全部套装装备加成丨经验倍率可调丨金币倍率可调丨自定义等级设置丨无限金币丨无限水晶丨生命石丨生命石上限拉满丨无限体力丨体力上限拉满丨背包容量拉满丨背包扩容道具丨每秒生命持续恢复丨无限魔力丨防御属性拉满丨攻击伤害拉满丨背包永久不会满格丨怪物不会发起攻击\r",
+      "localizedDescription": "❶联机模式使用风险自负丨玩家复活拥有十万生命值丨解锁全部套装装备加成丨经验倍率可调丨金币倍率可调丨自定义等级设置丨无限金币丨无限水晶丨生命石丨生命石上限拉满丨无限体力丨体力上限拉满丨背包容量拉满丨背包扩容道具丨每秒生命持续恢复丨无限魔力丨防御属性拉满丨攻击伤害拉满丨背包永久不会满格丨怪物不会发起攻击\r\n❷进入游戏点击 Thank you! 即可使用\r\n❸账号群源文件获取，点击图标开启功能\r\n❹安装方法：证书签名或巨魔安装",
+      "iconURL": "https://blxz.dl815.cn/uploads/1793675674166564011.jpg",
+      "tintColor": "#018084",
+      "category": "games",
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "1.0",
+      "versionDate": "2026-11-04",
+      "versionDescription": "❶联机模式使用风险自负丨玩家复活拥有十万生命值丨解锁全部套装装备加成丨经验倍率可调丨金币倍率可调丨自定义等级设置丨无限金币丨无限水晶丨生命石丨生命石上限拉满丨无限体力丨体力上限拉满丨背包容量拉满丨背包扩容道具丨每秒生命持续恢复丨无限魔力丨防御属性拉满丨攻击伤害拉满丨背包永久不会满格丨怪物不会发起攻击\r\n❷进入游戏点击 Thank you! 即可使用\r\n❸账号群源文件获取，点击图标开启功能\r\n❹安装方法：证书签名或巨魔安装",
+      "downloadURL": "https://alist.htl123.com/d/182%E7%A7%BB%E5%8A%A8/26/6%E6%9C%88/14/%E9%BB%8E%E6%98%8E%E4%B9%8B%E5%88%83%EF%BC%9ARPG%E5%9C%B0%E7%89%A2%E7%8C%8E%E4%BA%BA_Dawnblade_%20RPG%20Dungeon_1956_%E7%81%B0%E5%A4%AA%E7%8B%BC.ipa",
+      "size": 449839104,
+      "versions": [
+        {
+          "version": "1.0",
+          "date": "2026-11-04",
+          "downloadURL": "https://alist.htl123.com/d/182%E7%A7%BB%E5%8A%A8/26/6%E6%9C%88/14/%E9%BB%8E%E6%98%8E%E4%B9%8B%E5%88%83%EF%BC%9ARPG%E5%9C%B0%E7%89%A2%E7%8C%8E%E4%BA%BA_Dawnblade_%20RPG%20Dungeon_1956_%E7%81%B0%E5%A4%AA%E7%8B%BC.ipa",
+          "size": 449839104
+        }
+      ]
+    },
+    {
+      "name": "死神：灵魂谜题",
+      "bundleIdentifier": "com.iospo.wz.app59d3",
+      "developerName": "小王子iOS源",
+      "subtitle": "❶步数冻结\r",
+      "localizedDescription": "❶步数冻结\r\n❷进入游戏点击 Thank you! 即可使用\r\n❸账号群源文件获取，点击图标开启功能\r\n❹安装方法：证书签名或巨魔安装",
+      "iconURL": "https://blxz.dl815.cn/uploads/1793675674042429022.jpg",
+      "tintColor": "#018084",
+      "category": "games",
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "1.4.5",
+      "versionDate": "2026-11-04",
+      "versionDescription": "❶步数冻结\r\n❷进入游戏点击 Thank you! 即可使用\r\n❸账号群源文件获取，点击图标开启功能\r\n❹安装方法：证书签名或巨魔安装",
+      "downloadURL": "https://alist.htl123.com/d/182%E7%A7%BB%E5%8A%A8/26/6%E6%9C%88/14/%E6%AD%BB%E7%A5%9E%EF%BC%9A%E7%81%B5%E9%AD%82%E8%B0%9C%E9%A2%98_BLEACH%20Soul%20Puzzle_1.4.5_%E7%81%B0%E5%A4%AA%E7%8B%BC.ipa",
+      "size": 118489088,
+      "versions": [
+        {
+          "version": "1.4.5",
+          "date": "2026-11-04",
+          "downloadURL": "https://alist.htl123.com/d/182%E7%A7%BB%E5%8A%A8/26/6%E6%9C%88/14/%E6%AD%BB%E7%A5%9E%EF%BC%9A%E7%81%B5%E9%AD%82%E8%B0%9C%E9%A2%98_BLEACH%20Soul%20Puzzle_1.4.5_%E7%81%B0%E5%A4%AA%E7%8B%BC.ipa",
+          "size": 118489088
+        }
+      ]
+    },
+    {
+      "name": "体育明星：放置球队经理",
+      "bundleIdentifier": "com.iospo.wz.app57ba",
+      "developerName": "小王子iOS源",
+      "subtitle": "❶关闭广告/免费领取奖励丨货币充足丨货币冻结丨宝石拉满丨现金增加\r",
+      "localizedDescription": "❶关闭广告/免费领取奖励丨货币充足丨货币冻结丨宝石拉满丨现金增加\r\n❷进入游戏点击 Thank you! 即可使用\r\n❸账号群源文件获取，点击图标开启功能\r\n❹安装方法：证书签名或巨魔安装",
+      "iconURL": "https://blxz.dl815.cn/uploads/1793675673822294531.jpg",
+      "tintColor": "#018084",
+      "category": "games",
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "1.0.2",
+      "versionDate": "2026-11-04",
+      "versionDescription": "❶关闭广告/免费领取奖励丨货币充足丨货币冻结丨宝石拉满丨现金增加\r\n❷进入游戏点击 Thank you! 即可使用\r\n❸账号群源文件获取，点击图标开启功能\r\n❹安装方法：证书签名或巨魔安装",
+      "downloadURL": "https://alist.htl123.com/d/182%E7%A7%BB%E5%8A%A8/26/7%E6%9C%88/24/%E4%BD%93%E8%82%B2%E6%98%8E%E6%98%9F%EF%BC%9A%E6%94%BE%E7%BD%AE%E7%90%83%E9%98%9F%E7%BB%8F%E7%90%86_Sport%20Star%20-%20Team%20Manager%20Idle_1.0.2_%E7%81%B0%E5%A4%AA%E7%8B%BC.ipa",
+      "size": 138412032,
+      "versions": [
+        {
+          "version": "1.0.2",
+          "date": "2026-11-04",
+          "downloadURL": "https://alist.htl123.com/d/182%E7%A7%BB%E5%8A%A8/26/7%E6%9C%88/24/%E4%BD%93%E8%82%B2%E6%98%8E%E6%98%9F%EF%BC%9A%E6%94%BE%E7%BD%AE%E7%90%83%E9%98%9F%E7%BB%8F%E7%90%86_Sport%20Star%20-%20Team%20Manager%20Idle_1.0.2_%E7%81%B0%E5%A4%AA%E7%8B%BC.ipa",
+          "size": 138412032
+        }
+      ]
+    },
+    {
+      "name": "糖果粉碎纸牌",
+      "bundleIdentifier": "com.iospo.wz.app0f73",
+      "developerName": "小王子iOS源",
+      "subtitle": "❶无限免费礼包丨已解锁赛季通行证\r",
+      "localizedDescription": "❶无限免费礼包丨已解锁赛季通行证\r\n❷进入游戏点击 Thank you! 即可使用\r\n❸账号群源文件获取，点击图标开启功能\r\n❹安装方法：证书签名或巨魔安装",
+      "iconURL": "https://blxz.dl815.cn/uploads/1793675673716041897.jpg",
+      "tintColor": "#018084",
+      "category": "games",
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "1.31.85",
+      "versionDate": "2026-11-04",
+      "versionDescription": "❶无限免费礼包丨已解锁赛季通行证\r\n❷进入游戏点击 Thank you! 即可使用\r\n❸账号群源文件获取，点击图标开启功能\r\n❹安装方法：证书签名或巨魔安装",
+      "downloadURL": "https://alist.htl123.com/d/182%E7%A7%BB%E5%8A%A8/26/7%E6%9C%88/2/%E7%B3%96%E6%9E%9C%E7%B2%89%E7%A2%8E%E7%BA%B8%E7%89%8C_Candy%20Crush%20Solitaire_1.31.85_%E7%81%B0%E5%A4%AA%E7%8B%BC.ipa",
+      "size": 217055232,
+      "versions": [
+        {
+          "version": "1.31.85",
+          "date": "2026-11-04",
+          "downloadURL": "https://alist.htl123.com/d/182%E7%A7%BB%E5%8A%A8/26/7%E6%9C%88/2/%E7%B3%96%E6%9E%9C%E7%B2%89%E7%A2%8E%E7%BA%B8%E7%89%8C_Candy%20Crush%20Solitaire_1.31.85_%E7%81%B0%E5%A4%AA%E7%8B%BC.ipa",
+          "size": 217055232
+        }
+      ]
+    },
+    {
+      "name": "田园之地：农场生活",
+      "bundleIdentifier": "com.iospo.wz.app1d49",
+      "developerName": "小王子iOS源",
+      "subtitle": "❶解锁会员特权丨去除广告丨货币冻结\r",
+      "localizedDescription": "❶解锁会员特权丨去除广告丨货币冻结\r\n❷进入游戏点击 Thank you! 即可使用\r\n❸账号群源文件获取，点击图标开启功能\r\n❹安装方法：证书签名或巨魔安装",
+      "iconURL": "https://blxz.dl815.cn/uploads/1793675673572143132.jpg",
+      "tintColor": "#018084",
+      "category": "games",
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "3.28.13",
+      "versionDate": "2026-11-04",
+      "versionDescription": "❶解锁会员特权丨去除广告丨货币冻结\r\n❷进入游戏点击 Thank you! 即可使用\r\n❸账号群源文件获取，点击图标开启功能\r\n❹安装方法：证书签名或巨魔安装",
+      "downloadURL": "https://alist.htl123.com/d/182%E7%A7%BB%E5%8A%A8/26/10%E6%9C%88/3/%E7%94%B0%E5%9B%AD%E4%B9%8B%E5%9C%B0%EF%BC%9A%E5%86%9C%E5%9C%BA%E7%94%9F%E6%B4%BB_Farm%20Land_%20Farming%20Life%20Game_3.28.13_%E7%81%B0%E5%A4%AA%E7%8B%BC.ipa",
+      "size": 148897792,
+      "versions": [
+        {
+          "version": "3.28.13",
+          "date": "2026-11-04",
+          "downloadURL": "https://alist.htl123.com/d/182%E7%A7%BB%E5%8A%A8/26/10%E6%9C%88/3/%E7%94%B0%E5%9B%AD%E4%B9%8B%E5%9C%B0%EF%BC%9A%E5%86%9C%E5%9C%BA%E7%94%9F%E6%B4%BB_Farm%20Land_%20Farming%20Life%20Game_3.28.13_%E7%81%B0%E5%A4%AA%E7%8B%BC.ipa",
+          "size": 148897792
+        }
+      ]
+    },
+    {
+      "name": "帮派乱斗派对：趣味竞技场",
+      "bundleIdentifier": "com.iospo.wz.app88d9",
+      "developerName": "小王子iOS源",
+      "subtitle": "❶无限货币丨无敌模式丨一击必杀丨移除全部广告\r",
+      "localizedDescription": "❶无限货币丨无敌模式丨一击必杀丨移除全部广告\r\n❷进入游戏点击 Thank you! 即可使用\r\n❸账号群源文件获取，点击图标开启功能\r\n❹安装方法：证书签名或巨魔安装",
+      "iconURL": "https://blxz.dl815.cn/uploads/1793675673400346421.jpg",
+      "tintColor": "#018084",
+      "category": "games",
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "2.0.15",
+      "versionDate": "2026-11-04",
+      "versionDescription": "❶无限货币丨无敌模式丨一击必杀丨移除全部广告\r\n❷进入游戏点击 Thank you! 即可使用\r\n❸账号群源文件获取，点击图标开启功能\r\n❹安装方法：证书签名或巨魔安装",
+      "downloadURL": "https://alist.htl123.com/d/182%E7%A7%BB%E5%8A%A8/26/6%E6%9C%88/14/%E5%B8%AE%E6%B4%BE%E4%B9%B1%E6%96%97%E6%B4%BE%E5%AF%B9%EF%BC%9A%E8%B6%A3%E5%91%B3%E7%AB%9E%E6%8A%80%E5%9C%BA_Gang%20Battle%20Party_%20Playground_2.0.15_%E7%81%B0%E5%A4%AA%E7%8B%BC.ipa",
+      "size": 159383552,
+      "versions": [
+        {
+          "version": "2.0.15",
+          "date": "2026-11-04",
+          "downloadURL": "https://alist.htl123.com/d/182%E7%A7%BB%E5%8A%A8/26/6%E6%9C%88/14/%E5%B8%AE%E6%B4%BE%E4%B9%B1%E6%96%97%E6%B4%BE%E5%AF%B9%EF%BC%9A%E8%B6%A3%E5%91%B3%E7%AB%9E%E6%8A%80%E5%9C%BA_Gang%20Battle%20Party_%20Playground_2.0.15_%E7%81%B0%E5%A4%AA%E7%8B%BC.ipa",
+          "size": 159383552
+        }
+      ]
+    },
+    {
+      "name": "宠物拯救传奇",
+      "bundleIdentifier": "com.iospo.wz.appb297",
+      "developerName": "小王子iOS源",
+      "subtitle": "❶步数冻结丨道具冻结丨无限分数丨自动获胜\r",
+      "localizedDescription": "❶步数冻结丨道具冻结丨无限分数丨自动获胜\r\n❷进入游戏点击 Thank you! 即可使用\r\n❸账号群源文件获取，点击图标开启功能\r\n❹安装方法：证书签名或巨魔安装",
+      "iconURL": "https://blxz.dl815.cn/uploads/1793675673286392609.jpg",
+      "tintColor": "#018084",
+      "category": "games",
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "4.17.4.0",
+      "versionDate": "2026-11-04",
+      "versionDescription": "❶步数冻结丨道具冻结丨无限分数丨自动获胜\r\n❷进入游戏点击 Thank you! 即可使用\r\n❸账号群源文件获取，点击图标开启功能\r\n❹安装方法：证书签名或巨魔安装",
+      "downloadURL": "https://alist.htl123.com/d/182%E7%A7%BB%E5%8A%A8/26/7%E6%9C%88/2/%E5%AE%A0%E7%89%A9%E6%8B%AF%E6%95%91%E4%BC%A0%E5%A5%87_Pet%20Rescue%20Saga_4.17.4.0_%E7%81%B0%E5%A4%AA%E7%8B%BC.ipa",
+      "size": 190840832,
+      "versions": [
+        {
+          "version": "4.17.4.0",
+          "date": "2026-11-04",
+          "downloadURL": "https://alist.htl123.com/d/182%E7%A7%BB%E5%8A%A8/26/7%E6%9C%88/2/%E5%AE%A0%E7%89%A9%E6%8B%AF%E6%95%91%E4%BC%A0%E5%A5%87_Pet%20Rescue%20Saga_4.17.4.0_%E7%81%B0%E5%A4%AA%E7%8B%BC.ipa",
+          "size": 190840832
+        }
+      ]
+    },
+    {
+      "name": "3D商店经理模拟器",
+      "bundleIdentifier": "com.iospo.wz.3d86c5",
+      "developerName": "小王子iOS源",
+      "subtitle": "❶无限现金丨无限体力丨无广告\r",
+      "localizedDescription": "❶无限现金丨无限体力丨无广告\r\n❷进入游戏点击 Thank you! 即可使用\r\n❸账号群源文件获取，点击图标开启功能\r\n❹安装方法：证书签名或巨魔安装",
+      "iconURL": "https://blxz.dl815.cn/uploads/1793675672643147107.jpg",
+      "tintColor": "#018084",
+      "category": "games",
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "1.2.26",
+      "versionDate": "2026-11-04",
+      "versionDescription": "❶无限现金丨无限体力丨无广告\r\n❷进入游戏点击 Thank you! 即可使用\r\n❸账号群源文件获取，点击图标开启功能\r\n❹安装方法：证书签名或巨魔安装",
+      "downloadURL": "https://alist.htl123.com/d/182%E7%A7%BB%E5%8A%A8/26/6%E6%9C%88/27/3D%E5%95%86%E5%BA%97%E7%BB%8F%E7%90%86%E6%A8%A1%E6%8B%9F%E5%99%A8_Store%20Manager%20Simulator%203D_1.2.26_%E7%81%B0%E5%A4%AA%E7%8B%BC.ipa",
+      "size": 200278016,
+      "versions": [
+        {
+          "version": "1.2.26",
+          "date": "2026-11-04",
+          "downloadURL": "https://alist.htl123.com/d/182%E7%A7%BB%E5%8A%A8/26/6%E6%9C%88/27/3D%E5%95%86%E5%BA%97%E7%BB%8F%E7%90%86%E6%A8%A1%E6%8B%9F%E5%99%A8_Store%20Manager%20Simulator%203D_1.2.26_%E7%81%B0%E5%A4%AA%E7%8B%BC.ipa",
+          "size": 200278016
+        }
+      ]
+    },
+    {
+      "name": "合成时代：石器庇护所",
+      "bundleIdentifier": "com.iospo.wz.app6d3c",
+      "developerName": "小王子iOS源",
+      "subtitle": "❶无限宝石丨无限金币丨无限体力\r",
+      "localizedDescription": "❶无限宝石丨无限金币丨无限体力\r\n❷进入游戏点击Thank you!即可使用\r\n❸账号群源文件获取，点击图标开启功能\r\n❹安装方法：证书签名或巨魔安装",
+      "iconURL": "https://blxz.dl815.cn/uploads/1793675671535086851.jpg",
+      "tintColor": "#018084",
+      "category": "games",
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "2635.0.1",
+      "versionDate": "2026-11-04",
+      "versionDescription": "❶无限宝石丨无限金币丨无限体力\r\n❷进入游戏点击Thank you!即可使用\r\n❸账号群源文件获取，点击图标开启功能\r\n❹安装方法：证书签名或巨魔安装",
+      "downloadURL": "https://alist.htl123.com/d/182%E7%A7%BB%E5%8A%A8/26/10%E6%9C%88/6/%E5%90%88%E6%88%90%E6%97%B6%E4%BB%A3%EF%BC%9A%E7%9F%B3%E5%99%A8%E5%BA%87%E6%8A%A4%E6%89%80_Merge%20Age_%20Stone%20Haven_2635.0.1_%E7%81%B0%E5%A4%AA%E7%8B%BC.ipa",
+      "size": 700448768,
+      "versions": [
+        {
+          "version": "2635.0.1",
+          "date": "2026-11-04",
+          "downloadURL": "https://alist.htl123.com/d/182%E7%A7%BB%E5%8A%A8/26/10%E6%9C%88/6/%E5%90%88%E6%88%90%E6%97%B6%E4%BB%A3%EF%BC%9A%E7%9F%B3%E5%99%A8%E5%BA%87%E6%8A%A4%E6%89%80_Merge%20Age_%20Stone%20Haven_2635.0.1_%E7%81%B0%E5%A4%AA%E7%8B%BC.ipa",
+          "size": 700448768
+        }
+      ]
+    },
+    {
+      "name": "最后希望：丧尸战争",
+      "bundleIdentifier": "com.iospo.wz.appf465",
+      "developerName": "小王子iOS源",
+      "subtitle": "❶无限硬币丨无限水晶丨无限消耗品丨无限弹药/无需换弹\r",
+      "localizedDescription": "❶无限硬币丨无限水晶丨无限消耗品丨无限弹药/无需换弹\r\n❷进入游戏点击 Thank you! 即可使用\r\n❸账号群源文件获取，点击图标开启功能\r\n❹安装方法：证书签名或巨魔安装",
+      "iconURL": "https://blxz.dl815.cn/uploads/1793675671666334189.jpg",
+      "tintColor": "#018084",
+      "category": "games",
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "4.21",
+      "versionDate": "2026-11-04",
+      "versionDescription": "❶无限硬币丨无限水晶丨无限消耗品丨无限弹药/无需换弹\r\n❷进入游戏点击 Thank you! 即可使用\r\n❸账号群源文件获取，点击图标开启功能\r\n❹安装方法：证书签名或巨魔安装",
+      "downloadURL": "https://alist.htl123.com/d/182%E7%A7%BB%E5%8A%A8/26/6%E6%9C%88/14/%E6%9C%80%E5%90%8E%E5%B8%8C%E6%9C%9B%EF%BC%9A%E4%B8%A7%E5%B0%B8%E6%88%98%E4%BA%89_Last%20Hope%20Sniper%20-%20Zombie%20War_4.21_%E7%81%B0%E5%A4%AA%E7%8B%BC.ipa",
+      "size": 462422016,
+      "versions": [
+        {
+          "version": "4.21",
+          "date": "2026-11-04",
+          "downloadURL": "https://alist.htl123.com/d/182%E7%A7%BB%E5%8A%A8/26/6%E6%9C%88/14/%E6%9C%80%E5%90%8E%E5%B8%8C%E6%9C%9B%EF%BC%9A%E4%B8%A7%E5%B0%B8%E6%88%98%E4%BA%89_Last%20Hope%20Sniper%20-%20Zombie%20War_4.21_%E7%81%B0%E5%A4%AA%E7%8B%BC.ipa",
+          "size": 462422016
+        }
+      ]
+    }
+  ]
+}
