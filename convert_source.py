@@ -25,6 +25,7 @@ SOURCES = [
     {"url": "https://repo.apptesters.org/", "type": "altstore", "prefix": "at", "label": "AppTesters"},
     {"url": "https://ittza7aa.com/repo.json", "type": "altstore", "prefix": "ittza", "label": "IttzA7aa"},
     {"url": "https://community-apps.sidestore.io/sidecommunity.json", "type": "altstore", "prefix": "ss", "label": "SideStore精选"},
+    {"url": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/all-apps.json", "type": "altstore", "prefix": "altg", "label": "AltGallery"},
     {"url": "https://ccxhuan.top/appstore", "type": "esign", "prefix": "ccx", "label": "ccxhuan源"},
     {"url": "https://yxy.ioswg.com/appstore", "type": "esign", "prefix": "yxy", "label": "yxy源"},
     {"url": "https://qnq.ioswg.com/appstore", "type": "esign", "prefix": "qnq", "label": "qnq源"},
