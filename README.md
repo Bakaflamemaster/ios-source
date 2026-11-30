@@ -20,10 +20,13 @@ https://raw.githubusercontent.com/Bakaflamemaster/ios-source/main/apps.json
 
 ## 收录应用
 
-共 **84** 个应用，来自以下软件源（爱签 / ESign 格式，已转换为 AltStore 格式）：
+共 **1502** 个应用，聚合自以下软件源（已转换为 AltStore 格式并去重）：
 
-- 小王子源（wz.iospo.cn/appstore）：60 个
-- 酷卡源（app.ioskuka.com/appstore）：25 个
+- 小王子源（wz.iospo.cn/appstore）
+- 酷卡源（app.ioskuka.com/appstore）
+- ZZS IPA Store（repo.zrh.jp）
+- AppTesters IPA Repo（repo.apptesters.org）
+- Ittz_A7aa（ittza7aa.com）
 
 完整清单见 [apps_list.md](./apps_list.md) 或 [apps_list.csv](./apps_list.csv)。
 
