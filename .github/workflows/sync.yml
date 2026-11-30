@@ -1,0 +1,37 @@
+name: Sync iOS Source
+
+on:
+  schedule:
+    - cron: '0 * * * *'   # 每小时整点 (UTC)
+  workflow_dispatch:        # 支持手动触发
+
+permissions:
+  contents: write
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Download input source
+        run: curl -sL "https://wz.iospo.cn/appstore" -o appstore_raw.txt
+
+      - name: Convert to AltStore format
+        run: python3 convert_source.py
+
+      - name: Copy to apps.json
+        run: cp xiaowangzi_altstore.json apps.json
+
+      - name: Commit and push if changed
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add apps.json
+          if git diff --cached --quiet; then
+            echo "No changes detected, skip commit."
+          else
+            git commit -m "chore: sync apps.json"
+            git push
+          fi
