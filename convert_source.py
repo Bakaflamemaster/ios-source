@@ -206,6 +206,19 @@ def normalize_version(version, download_url):
     return "1.0"
 
 
+def clean_url(u):
+    """只保留合法 http(s) URL；占位符如 'img'/'ipa' 或非 ASCII/含空格的返回空串，
+    避免 SideStore 解码时报 'Invalid URL string at path: iconURL'。"""
+    s = str(u or "").strip()
+    if not s.startswith(("http://", "https://")):
+        return ""
+    if any(ord(c) > 127 or c in r' <>{}\"|^\`' for c in s):
+        return ""
+    if re.search(r"[\x00-\x1f]", s):
+        return ""
+    return s
+
+
 def parse_size(s):
     try:
         return int(float(s))
@@ -249,7 +262,7 @@ def process_esign(src, prefix, label):
             "developerName": label,
             "subtitle": subtitle,
             "localizedDescription": desc or name,
-            "iconURL": a.get("iconURL", ""),
+            "iconURL": clean_url(a.get("iconURL", "")),
             "tintColor": tint,
             "category": normalize_category(TYPE_CATEGORY.get(a.get("type")), name),
             "version": ver,
@@ -280,8 +293,17 @@ def process_altstore(src, prefix, label):
         if not bundle:
             bundle = make_bundle(name, prefix)
 
+        # 过滤占位垃圾数据：如 IttzA7aa 源里 name="name" / icon="img" / downloadURL="ipa" 的条目
+        if name.lower() in ("name", "app", "unknown", "null") and prefix != "wz":
+            skipped += 1
+            continue
+
         version = a.get("version") or v0.get("version")
         dl = (a.get("downloadURL") or a.get("down") or v0.get("downloadURL") or "").strip()
+        if not dl:
+            skipped += 1
+            continue
+        dl = clean_url(dl)
         if not dl:
             skipped += 1
             continue
@@ -290,7 +312,7 @@ def process_altstore(src, prefix, label):
         date = parse_date(a.get("versionDate") or v0.get("date"))
         desc = trim_desc(a.get("localizedDescription"))
         subtitle = (a.get("subtitle") or (desc.split("\n")[0] if desc else name) or "").strip()
-        icon = a.get("iconURL") or a.get("icon") or ""
+        icon = clean_url(a.get("iconURL") or a.get("icon") or "")
         raw_cat = a.get("category")
         cat = normalize_category(raw_cat or TYPE_CATEGORY.get(a.get("type")), name)
         dev = (a.get("developerName") or label or "").strip() or label
@@ -335,7 +357,7 @@ def build_source(name, identifier, apps):
         "identifier": identifier,
         "subtitle": "IPA及插件均来自互联网收集",
         "description": "聚合多个 iOS 软件源（AltStore 格式），仅供学习测试，请在 24 小时内卸载。",
-        "iconURL": "",
+        "iconURL": "https://github.com/Bakaflamemaster.png",
         "website": "https://github.com/Bakaflamemaster/ios-source",
         "apps": apps,
     }
