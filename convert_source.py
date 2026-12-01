@@ -222,6 +222,21 @@ def clean_url(u):
     return quote(s, safe=safe)
 
 
+DEFAULT_TINT = "#0A84FF"
+
+
+def clean_tint(t):
+    """规范化 tintColor 为合法 hex（#RRGGBB / #RRGGBBAA）。
+    SideStore 解码时 tintColor 必须是合法 hex，空串会报 'Hex code is invalid'。
+    """
+    s = str(t or "").strip()
+    if not s.startswith("#"):
+        s = "#" + s
+    if re.fullmatch(r"#[0-9a-fA-F]{6}", s) or re.fullmatch(r"#[0-9a-fA-F]{8}", s):
+        return s
+    return DEFAULT_TINT
+
+
 def parse_size(s):
     try:
         return int(float(s))
@@ -256,9 +271,7 @@ def process_esign(src, prefix, label):
         date = parse_date(a.get("versionDate"))
         desc = trim_desc(a.get("versionDescription"))
         subtitle = desc.split("\n")[0] if desc else name
-        tint = (a.get("tintColor") or "").strip()
-        if tint and not tint.startswith("#"):
-            tint = "#" + tint
+        tint = clean_tint(a.get("tintColor"))
         out.append({
             "name": name,
             "bundleIdentifier": make_bundle(name, prefix),
@@ -327,7 +340,7 @@ def process_altstore(src, prefix, label):
             "subtitle": subtitle,
             "localizedDescription": desc or name,
             "iconURL": icon,
-            "tintColor": "",
+            "tintColor": clean_tint(a.get("tintColor")),
             "category": cat,
             "version": ver,
             "versionDate": date,
