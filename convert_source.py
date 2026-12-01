@@ -104,7 +104,7 @@ CN_CATEGORY_FINE = {
 # esign 源 type 字段 -> 细分标签
 TYPE_FINE = {2: "游戏", 3: "影音", 0: "其他"}
 
-MAX_DESC = 300
+MAX_DESC = 120
 
 GAME_KW = ["游戏", "game", "斗地主", "麻将", "消消乐", "赛车", "rpg", "模拟器", "minecraft", "我的世界", "酷跑", "棋牌", "捕鱼", "传奇", "三国", "西游", "五子棋", "象棋", "围棋", "泡泡龙", "街机", "射击", "冒险", "解谜", "休闲"]
 MEDIA_KW = ["影视", "视频", "音乐", "music", "video", "短剧", "直播", "电视", "影院", "听书", "小说", "漫画", "阅读", "电台", "追剧", "电影", "播放器", "mv", "ktv", "点歌", "动漫", "综艺", "壁纸", "铃声", "tv"]
@@ -279,11 +279,11 @@ def process_esign(src, prefix, label):
             "subtitle": subtitle,
             "localizedDescription": desc or name,
             "iconURL": clean_url(a.get("iconURL", "")),
+            # versionDescription 与 localizedDescription 内容重复，不输出以减小源文件体积
             "tintColor": tint,
             "category": normalize_category(TYPE_CATEGORY.get(a.get("type")), name),
             "version": ver,
             "versionDate": date,
-            "versionDescription": desc,
             "downloadURL": dl,
             "size": parse_size(a.get("size")),
             "_fine": TYPE_FINE.get(a.get("type")),
@@ -341,10 +341,10 @@ def process_altstore(src, prefix, label):
             "localizedDescription": desc or name,
             "iconURL": icon,
             "tintColor": clean_tint(a.get("tintColor")),
+            # versionDescription 与 localizedDescription 内容重复，不输出以减小源文件体积
             "category": cat,
             "version": ver,
             "versionDate": date,
-            "versionDescription": desc,
             "downloadURL": dl,
             "size": parse_size(a.get("size") or v0.get("size")),
             "_fine": source_fine_label(raw_cat, name),
