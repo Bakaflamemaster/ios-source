@@ -207,16 +207,19 @@ def normalize_version(version, download_url):
 
 
 def clean_url(u):
-    """只保留合法 http(s) URL；占位符如 'img'/'ipa' 或非 ASCII/含空格的返回空串，
-    避免 SideStore 解码时报 'Invalid URL string at path: iconURL'。"""
+    """规范化 URL，避免 SideStore 解码报 'Invalid URL string'。
+    - 占位符（img/ipa 等非 http(s) 字符串）返回空串
+    - 含中文/空格的 URL 做百分号编码（保留链接可用性）
+    """
+    from urllib.parse import quote
     s = str(u or "").strip()
     if not s.startswith(("http://", "https://")):
         return ""
-    if any(ord(c) > 127 or c in r' <>{}\"|^\`' for c in s):
-        return ""
     if re.search(r"[\x00-\x1f]", s):
         return ""
-    return s
+    # 对非 ASCII 与空格等做百分号编码；quote 的 safe 保留 URL 结构符号
+    safe = ":/?&=+$,;@%!~*'()[]#-._"
+    return quote(s, safe=safe)
 
 
 def parse_size(s):
@@ -245,7 +248,7 @@ def process_esign(src, prefix, label):
     skipped = 0
     for a in src.get("apps", []):
         name = (a.get("name") or "").strip()
-        dl = (a.get("downloadURL") or "").strip()
+        dl = clean_url(a.get("downloadURL") or "")
         if not name or not dl:
             skipped += 1
             continue
