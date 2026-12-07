@@ -1,9 +1,9 @@
 # 小王的ipa资源聚合 - 应用清单
 
-- 应用总数：3847
-- 生成时间：2026-12-06
+- 应用总数：3846
+- 生成时间：2026-12-07
 
-## 工具（3044 个）
+## 工具（3045 个）
 
 | # | 应用名 | 版本 | 开发者 | 大小 |
 |---|--------|------|--------|------|
@@ -259,941 +259,941 @@
 | 250 | [其他] Compress | 3.5 | AppTesters | 5.5 MB |
 | 251 | [其他] ControlConfig_0.1.0修改控制中心 | 0.1.0 | 情海网盘 | 7.3 MB |
 | 252 | [其他] Converse | 1.6.38 | IttzA7aa | 32.7 MB |
-| 253 | [其他] Copy Text On Screen | 1.2.4 | Karbin-Store | 24.3 MB |
-| 254 | [其他] Copy_1.2.3 | 1.2.3 | 情海网盘 | 24.7 MB |
-| 255 | [其他] Countdown | 1.6 | neoarz | 703.1 KB |
-| 256 | [其他] Cowabunga | 10.3.2 | Leminlimez | 15.5 MB |
-| 257 | [其他] Cowabunga_奶牛_10.3.2 | 10.3.2 | 情海网盘 | 15.8 MB |
-| 258 | [其他] CPU Dasher | 1.0.0 | 情海网盘 | 15.0 MB |
-| 259 | [其他] CPU Dasher 2.6.2 解锁VIP | 2.6.2 | 情海网盘 | 4.3 MB |
-| 260 | [其他] CPU Dasher Pro_2.7.1 | 2.7.1 | 情海网盘 | 19.8 MB |
-| 261 | [其他] CPU Dasher_2.5.6 | 2.5.6 | 情海网盘 | 12.1 MB |
-| 262 | [其他] CPU Dasher_2.7.5_内购破解 | 2.7.5 | 情海网盘 | 13.4 MB |
-| 263 | [其他] CPU Max_1.1.110 | 1.1.110 | 情海网盘 | 7.1 MB |
-| 264 | [其他] CPU-X1.6.1解锁专业版跑分软件 | 1.6.1 | 情海网盘 | 778.8 KB |
-| 265 | [其他] CPU-X_1.6.4 | 1.6.4 | 情海网盘 | 17.7 MB |
-| 266 | [其他] Cross DJ Pro_4.0.2 | 4.0.2 | 情海网盘 | 33.0 MB |
-| 267 | [其他] Crsel | 1.6.8 | AppTesters | 111.3 MB |
-| 268 | [其他] Cubasis3 | 3.8.2 | AppTesters | 824.2 MB |
-| 269 | [其他] Cure | 2.2 | AppTesters | 158.4 MB |
-| 270 | [其他] Cute Cut Pro | 1.0 | IttzA7aa | 0 B |
-| 271 | [其他] CuteCut Pro | 2.3 | Karbin-Store | 154.8 MB |
-| 272 | [其他] CuteWeather | 6.0.1 | AppTesters | 749.2 MB |
-| 273 | [其他] CUTPro | 2.3.17 | Karbin-Store | 139.9 MB |
-| 274 | [其他] daisy_1.0.0_砸壳 | 1.0.0 | 情海网盘 | 17.3 MB |
-| 275 | [其他] Dancebit | 2.78 | AppTesters | 182.8 MB |
-| 276 | [其他] Darkroom | 7.1.7 | AppTesters | 303.5 MB |
-| 277 | [其他] DarkSurvival | 2.5.0 | Karbin-Store | 180.4 MB |
-| 278 | [其他] DaVinci | 5.0.12 | AppTesters | 101.0 MB |
-| 279 | [其他] Daygram | 5.4.4 | AppTesters | 27.9 MB |
-| 280 | [其他] DayOne | 2026.8 | AppTesters | 80.4 MB |
-| 281 | [其他] Dazz | 2.18 | AppTesters | 117.6 MB |
-| 282 | [其他] DBLEGENDS | 6.16.0 | AppTesters | 152.5 MB |
-| 283 | [其他] Dead Raid Zombie | 1.18.0 | Karbin-Store | 185.1 MB |
-| 284 | [其他] Dehancer | 7.3 | AppTesters | 188.9 MB |
-| 285 | [其他] Delta Roblox | 2.654.464 | Karbin-Store | 168.9 MB |
-| 286 | [其他] delta.1.4rc_Feng汉化版 | 1.4.0 | 情海网盘 | 44.2 MB |
-| 287 | [其他] DesignLab | 5.57.6 | AppTesters | 110.6 MB |
-| 288 | [其他] Detail | 6.1.2 | AppTesters | 211.6 MB |
-| 289 | [其他] DeviceMonitor | 27.0.1 | AppTesters | 93.6 MB |
-| 290 | [其他] DiamondFinder | 9.2.7 | AppTesters | 60.8 MB |
-| 291 | [其他] Dict Plus | 5.8.17 | Karbin-Store | 64.3 MB |
-| 292 | [其他] Dictionary | 16.8.1 | AppTesters | 52.0 MB |
-| 293 | [其他] DictionaryAir | 2026.11.6 | AppTesters | 64.6 MB |
-| 294 | [其他] djay | 5.6.4 | AppTesters | 177.0 MB |
-| 295 | [其他] Djay Pro | 1.0 | IttzA7aa | 0 B |
-| 296 | [其他] djay_5.0.3 | 5.0.3 | 情海网盘 | 150.7 MB |
-| 297 | [其他] DJDrumPad | 1.0 | AppTesters | 44.2 MB |
-| 298 | [其他] DJ多多_3.8.0 | 3.8.0 | 情海网盘 | 17.7 MB |
-| 299 | [其他] DJ多多_3.8.6_破解版 | 3.8.6 | 情海网盘 | 20.9 MB |
-| 300 | [其他] DJ多多_3.9.0_破解版 | 3.9.0 | 情海网盘 | 19.9 MB |
-| 301 | [其他] DJ多多_4.0.0_破解版 | 4.0.0 | 情海网盘 | 21.8 MB |
-| 302 | [其他] DJ多多_4.0.2_破解版 | 4.0.2 | 情海网盘 | 22.1 MB |
-| 303 | [其他] DJ多多_4.0.4_破解版 | 4.0.4 | 情海网盘 | 22.8 MB |
-| 304 | [其他] DJ多多_4.0.6_破解版 | 4.0.6 | 情海网盘 | 23.5 MB |
-| 305 | [其他] DLS24 | 11.250 | Karbin-Store | 533.4 MB |
-| 306 | [其他] DoCast | 5.7 | AppTesters | 20.4 MB |
-| 307 | [其他] Docktransparent_0.2_透明Dock栏 | 0.2.0 | 情海网盘 | 608.6 KB |
-| 308 | [其他] Documents | 8.23.2 | AppTesters | 333.8 MB |
-| 309 | [其他] Documents Pro破解版 | 1.0.0 | 情海网盘 | 17.8 MB |
-| 310 | [其他] Documents-FileManager | 8.14.6 | Karbin-Store | 125.0 MB |
-| 311 | [其他] Documents_8.10.2 | 8.10.2 | 情海网盘 | 138.5 MB |
-| 312 | [其他] Dopamine | 3.0.13 | opa334 | 52.9 MB |
-| 313 | [其他] Doppler | 3.2 | AppTesters | 15.4 MB |
-| 314 | [其他] DoubleTake | 3.1.2 | AppTesters | 35.2 MB |
-| 315 | [其他] DouDuo | 2.1.1 | 81199000 | 21.1 MB |
-| 316 | [其他] dp | 1.11.1 | AppTesters | 275.4 MB |
-| 317 | [其他] Dr.Kegel | 2.53.1 | IttzA7aa | 182.6 MB |
-| 318 | [其他] Drafts | 55.0.2 | AppTesters | 49.3 MB |
-| 319 | [其他] DrawGesturesFigureDrawing | 7.3.3 | AppTesters | 47.6 MB |
-| 320 | [其他] DreamLeague | 6.13 | Karbin-Store | 349.2 MB |
-| 321 | [其他] Driving Zone | 40.1 | Karbin-Store | 173.7 MB |
-| 322 | [其他] Drops | 39.9 | AppTesters | 102.6 MB |
-| 323 | [其他] Dropshare | 3.69 | AppTesters | 71.1 MB |
-| 324 | [其他] DtdSounds | 2.6 | AppTesters | 179.7 MB |
-| 325 | [其他] Du Recorder | 1.7.5 | Karbin-Store | 70.3 MB |
-| 326 | [其他] duet | 3.3.1 | AppTesters | 41.3 MB |
-| 327 | [其他] Duolingo | 7.150.1 | AppTesters | 203.9 MB |
-| 328 | [其他] Dylix | 1.1.4 | yangokok886 | 99.0 MB |
-| 329 | [其他] Dynamic Notch | 2.9.13 | Karbin-Store | 164.1 MB |
-| 330 | [其他] Dynamic Wallpapers | 2.3 | Karbin-Store | 8.7 MB |
-| 331 | [其他] DynamicLyrics | 2.0.9 | AppTesters | 28.0 MB |
-| 332 | [其他] Earthquake Network | 5.8.2 | Karbin-Store | 4.9 MB |
-| 333 | [其他] EasyAnatomy3D | 5.40.0 | AppTesters | 1.3 GB |
-| 334 | [其他] Eavtenture | 1.26.1 | Karbin-Store | 106.2 MB |
-| 335 | [其他] Eden | 5.1.8 | AppTesters | 135.4 MB |
-| 336 | [其他] Edith | 2.4.21 | AppTesters | 447.8 MB |
-| 337 | [其他] edjingMix | 9.4.10 | AppTesters | 206.9 MB |
-| 338 | [其他] ELFKS_1.1.2 | 1.1.2 | 情海网盘 | 5.2 MB |
-| 339 | [其他] Emby Pro_2.0.2 | 2.0.2 | 情海网盘 | 40.2 MB |
-| 340 | [其他] emo_2.2.3-1 | 2.2.3 | 情海网盘 | 23.1 MB |
-| 341 | [其他] Encode | 6.23.0 | AppTesters | 44.4 MB |
-| 342 | [其他] Endel | 4.49.343 | AppTesters | 174.4 MB |
-| 343 | [其他] Enki | 2.40.18 | AppTesters | 22.2 MB |
-| 344 | [其他] Enki: Learn Coding/Programming | 2.36.10 | Karbin-Store | 9.7 MB |
-| 345 | [其他] EPIK | 7.5.20 | AppTesters | 174.4 MB |
-| 346 | [其他] Erosion | 1.0.8 | jailbreakdotparty | 6.8 MB |
-| 347 | [其他] EscapeOS | 0.3.2 | pwnapplehat | 7.3 MB |
-| 348 | [其他] ESign | 5.0.2 | esign.yyyue.xyz | 7.2 MB |
-| 349 | [其他] Euforia | 1.2.16 | AppTesters | 58.2 MB |
-| 350 | [其他] EverMerge | 1.57.1 | Karbin-Store | 146.0 MB |
-| 351 | [其他] Everpix_4.4.1 | 4.4.1 | 情海网盘 | 28.2 MB |
-| 352 | [其他] Evertag | 4.4 | AppTesters | 64.3 MB |
-| 353 | [其他] Evoday | 2025.19 | AppTesters | 24.2 MB |
-| 354 | [其他] ExtensionFix | 1.0 | IttzA7aa | 2.9 MB |
-| 355 | [其他] FaceApp Pro | 11.4.0 | Karbin-Store | 17.9 MB |
-| 356 | [其他] Facelab | 2.96 | AppTesters | 372.6 MB |
-| 357 | [其他] Facer | 6.2.46 | AppTesters | 158.4 MB |
-| 358 | [其他] Facetune | 26.41 | AppTesters | 407.4 MB |
-| 359 | [其他] Faceu激萌_6.6.0 | 6.6.0 | 情海网盘 | 85.4 MB |
-| 360 | [其他] Fade It_6.0.1 | 6.0.1 | 情海网盘 | 190.9 MB |
-| 361 | [其他] Fake Notifications | 2.3 | Karbin-Store | 66.2 MB |
-| 362 | [其他] Faker2 | 1.6 | AppTesters | 46.7 MB |
-| 363 | [其他] Falou | 0.0.390 | AppTesters | 105.6 MB |
-| 364 | [其他] Family Farm Tycoon | 3.1 | Karbin-Store | 155.1 MB |
-| 365 | [其他] Faraway Galactic Escape | 1.0.5868 | Karbin-Store | 90.5 MB |
-| 366 | [其他] Fasting Tracker | 1.8.9 | Karbin-Store | 156.4 MB |
-| 367 | [其他] FB | 1.11.0 | AppTesters | 21.9 MB |
-| 368 | [其他] FCM25 | 1.1.1 | Karbin-Store | 211.2 MB |
-| 369 | [其他] FELFishEyeLens | 2.1.8 | AppTesters | 72.3 MB |
-| 370 | [其他] fGet | 1.7.4 | AppTesters | 18.9 MB |
-| 371 | [其他] fGet - File Manager & Browser | 1.5.19 | Karbin-Store | 11.4 MB |
-| 372 | [其他] FileConverter | 24.2.4 | AppTesters | 34.6 MB |
-| 373 | [其他] FileGet_1.0.2 | 1.0.2 | 情海网盘 | 42.5 MB |
-| 374 | [其他] FileSwitcherPro_2.4_多功能 | 2.4.0 | 情海网盘 | 3.0 MB |
-| 375 | [其他] FilmCamPublic | 1.0.8 | AppTesters | 66.9 MB |
-| 376 | [其他] FilmicPro | 7.5.35 | AppTesters | 140.5 MB |
-| 377 | [其他] Filmigo | 3.0.20 | Karbin-Store | 126.3 MB |
-| 378 | [其他] Filmly_99.0.0 | 99.0.0 | 情海网盘 | 90.5 MB |
-| 379 | [其他] Filtru | 4.5.1 | AppTesters | 77.9 MB |
-| 380 | [其他] Filza-wq | 4.0 | MchinaMd57764 | 12.8 MB |
-| 381 | [其他] Filza_3.9 破解版 | 3.9.0 | 情海网盘 | 15.3 MB |
-| 382 | [其他] Filza_4.0_完整版_16.1.2 | 4.0.0 | 情海网盘 | 8.9 MB |
-| 383 | [其他] Filza_NoURLScheme_4.0.0 | 4.0.0 | 情海网盘 | 13.3 MB |
-| 384 | [其他] FindAir | 2026.11.11 | AppTesters | 65.1 MB |
-| 385 | [其他] Fineyo | 3.8.8 | AppTesters | 20.1 MB |
-| 386 | [其他] Fing | 12.13.6 | AppTesters | 194.8 MB |
-| 387 | [其他] Fishbrain | 9.54.0 | AppTesters | 89.4 MB |
-| 388 | [其他] Fishdom | 8.6.4 | Karbin-Store | 147.0 MB |
-| 389 | [其他] FishingPoints | 3.0.2 | AppTesters | 101.1 MB |
-| 390 | [其他] FitbittoAppleHealth | 3.3.0 | AppTesters | 42.8 MB |
-| 391 | [其他] Fitbod | 8.18.0 | AppTesters | 78.3 MB |
-| 392 | [其他] Fitia | 25.4.3 | AppTesters | 117.7 MB |
-| 393 | [其他] FitnessAI | 26.1 | AppTesters | 102.9 MB |
-| 394 | [其他] FitnessCoach | 2.13.4 | AppTesters | 158.2 MB |
-| 395 | [其他] FitNotes | 19 | AppTesters | 12.3 MB |
-| 396 | [其他] FiveCents | 8.4 | AppTesters | 4.6 MB |
-| 397 | [其他] Flacbox | 7.8 | AppTesters | 83.5 MB |
-| 398 | [其他] Flappy Bird | 4.3 | Brandon Plank | 2.0 MB |
-| 399 | [其他] Flashtex | 2.1.1 | AppTesters | 34.8 MB |
-| 400 | [其他] Flightradar24 | 11.16.0 | AppTesters | 228.0 MB |
-| 401 | [其他] Flightradar24_9.15.0 | 9.15.0 | 情海网盘 | 141.1 MB |
-| 402 | [其他] FlightTracker | 8.8.7 | AppTesters | 117.3 MB |
-| 403 | [其他] flipclock | 6.21 | AppTesters | 34.9 MB |
-| 404 | [其他] Flitsmeister | 14.14 | AppTesters | 102.8 MB |
-| 405 | [其他] FLMC | 2.0.1 | AppTesters | 186.4 MB |
-| 406 | [其他] Flo | 9.106.0 | AppTesters | 137.2 MB |
-| 407 | [其他] Float | 3.6.6 | AppTesters | 51.8 MB |
-| 408 | [其他] Flow | 4.8.0 | AppTesters | 18.5 MB |
-| 409 | [其他] FLStudioMobile | 4.10.1 | AppTesters | 354.5 MB |
-| 410 | [其他] FLTR | 4.22.1 | AppTesters | 108.7 MB |
-| 411 | [其他] Focos | 2.11.38 | AppTesters | 314.0 MB |
-| 412 | [其他] FocosLive | 1.6.3 | IttzA7aa | 143.0 MB |
-| 413 | [其他] Focos破解_2.5.5 | 2.5.5 | 情海网盘 | 230.6 MB |
-| 414 | [其他] FocusKeeper | 4.1.4 | AppTesters | 374.2 MB |
-| 415 | [其他] FocusTomato | 6.0.6 | AppTesters | 92.4 MB |
-| 416 | [其他] Focus游览器 | 1.0.0 | 情海网盘 | 10.8 MB |
-| 417 | [其他] Font For iPhone | 1.4.15 | Karbin-Store | 46.2 MB |
-| 418 | [其他] Fonts | 8.4.57 | AppTesters | 64.7 MB |
-| 419 | [其他] Foodie | 8.5.11 | AppTesters | 128.1 MB |
-| 420 | [其他] Foodie_5.4.3 | 5.4.3 | 情海网盘 | 73.9 MB |
-| 421 | [其他] ForeFlight | 17.7.4 | AppTesters | 175.0 MB |
-| 422 | [其他] Forest_4.68.3 | 4.68.3 | 情海网盘 | 123.3 MB |
-| 423 | [其他] Forest_4.72.0_摆脱低头族 | 4.72.0 | 情海网盘 | 166.7 MB |
-| 424 | [其他] foriOS | 13.4 | AppTesters | 41.6 MB |
-| 425 | [其他] Fortnite | 33.10 | IttzA7aa | 217.2 MB |
-| 426 | [其他] FotMob | 1237.0 | AppTesters | 56.4 MB |
-| 427 | [其他] FRAG | 4.4.1 | Karbin-Store | 177.5 MB |
-| 428 | [其他] FrameGrabber | 1.6.3 | IttzA7aa | 32.2 MB |
-| 429 | [其他] FreeFire | 1.108.1 | Karbin-Store | 511.9 MB |
-| 430 | [其他] FRZYSPORT | 1.5 | AppTesters | 15.9 MB |
-| 431 | [其他] FujiXWeekly | 1.18.0 | AppTesters | 21.9 MB |
-| 432 | [其他] FunChat_1.0.2 | 1.0.2 | 情海网盘 | 17.9 MB |
-| 433 | [其他] GALATEA | 14.13.1 | AppTesters | 79.2 MB |
-| 434 | [其他] Galaxiga | 25.20 | Karbin-Store | 203.1 MB |
-| 435 | [其他] GBox_4.5.2 | 4.5.2 | 情海网盘 | 3.6 MB |
-| 436 | [其他] Gear Browser | 6.15.2 | Karbin-Store | 18.2 MB |
-| 437 | [其他] GemAI Chat Assistant | 2.0.2 | Karbin-Store | 34.4 MB |
-| 438 | [其他] Genie | 7.7.1 | IttzA7aa | 63.0 MB |
-| 439 | [其他] Genie_6.0.0 | 6.0.0 | 情海网盘 | 55.2 MB |
-| 440 | [其他] Genie_6.1.0 | 6.1.0 | 情海网盘 | 54.3 MB |
-| 441 | [其他] GeniusScan | 8.6.2 | AppTesters | 50.8 MB |
-| 442 | [其他] GentlerStreak | 6.0.2 | AppTesters | 235.5 MB |
-| 443 | [其他] Geranium | 1.1.3 | 酷卡源 | 5.8 MB |
-| 444 | [其他] Getting Over it | 1.93 | Karbin-Store | 130.9 MB |
-| 445 | [其他] Ghost Remote | 1.6.43 | OwnGoal Studio | 7.0 MB |
-| 446 | [其他] GIF Maker | 1.1.260 | Karbin-Store | 11.8 MB |
-| 447 | [其他] GigaBody | 0.86.1 | AppTesters | 72.6 MB |
-| 448 | [其他] Glitch | 2.75 | AppTesters | 130.4 MB |
-| 449 | [其他] GlobalRefresh | 1.1.2 | Yoroin | 7.5 MB |
-| 450 | [其他] GlowUp | 4.3.0 | AppTesters | 183.0 MB |
-| 451 | [其他] GoBa Pro | 1.9.5 | 酷卡源 | 1.8 MB |
-| 452 | [其他] Going Balls | 1.2.4 | Karbin-Store | 179.9 MB |
-| 453 | [其他] Good Pizza | 5.13.1 | Karbin-Store | 211.3 MB |
-| 454 | [其他] Gopeed_1.5.3_纯净无弹窗 | 1.5.3 | 情海网盘 | 82.3 MB |
-| 455 | [其他] GOWOD | 5.12.1 | AppTesters | 63.5 MB |
-| 456 | [其他] GPTalk | 1.9.3 | AppTesters | 91.7 MB |
-| 457 | [其他] Grand Theft Auto: San Andreas | 2.2.18 | Karbin-Store | 1.8 GB |
-| 458 | [其他] Grand Truck Simulator 2 | 1.0.34 | Karbin-Store | 140.7 MB |
-| 459 | [其他] Gratitude | 5.3.2 | AppTesters | 42.5 MB |
-| 460 | [其他] GREC | 4.7.6 | AppTesters | 25.3 MB |
-| 461 | [其他] Grit | 5.2.0 | AppTesters | 80.3 MB |
-| 462 | [其他] Gronda | 8.2.3 | AppTesters | 48.4 MB |
-| 463 | [其他] Gronk | 3.5 | AppTesters | 39.4 MB |
-| 464 | [其他] GrowIt | 1.36 | AppTesters | 51.0 MB |
-| 465 | [其他] GrowMe | 1.5.0 | AppTesters | 159.9 MB |
-| 466 | [其他] GTA III | 1.72.429 | Karbin-Store | 1.4 GB |
-| 467 | [其他] GTA Kurdish | 2.2.17 | KaraStore | 286.3 MB |
-| 468 | [其他] GTA San Andreas | 2.2.20 | Karbin-Store | 175.5 MB |
-| 469 | [其他] GTA Vic City | 1.5.6 | Karbin-Store | 1.4 GB |
-| 470 | [其他] GTA: III | 1.0 | IttzA7aa | 0 B |
-| 471 | [其他] GTA: Kurdish | 1.0 | IttzA7aa | 0 B |
-| 472 | [其他] GTA: SA | 2.2.18 | Karbin-Store | 1.7 GB |
-| 473 | [其他] GTA: San Andreas | 1.0 | IttzA7aa | 0 B |
-| 474 | [其他] GTA: Vice City | 1.0 | IttzA7aa | 0 B |
-| 475 | [其他] Guardian War - Thinhkk | 0.2.532 | Karbin-Store | 142.2 MB |
-| 476 | [其他] Guns Up | 1.13.0 | Karbin-Store | 286.3 MB |
-| 477 | [其他] Guru Maps Pro | 5.7.0 | Karbin-Store | 56.6 MB |
-| 478 | [其他] Guru Maps Pro_5.4.6 | 5.4.6 | 情海网盘 | 54.0 MB |
-| 479 | [其他] Guru Maps Pro_5.5.0 | 5.5.0 | 情海网盘 | 51.4 MB |
-| 480 | [其他] GymStreak | 6.2.4 | AppTesters | 85.6 MB |
-| 481 | [其他] GymWorkout | 1.3.7 | AppTesters | 58.9 MB |
-| 482 | [其他] H3C Memory_3.4.1 | 3.4.1 | 情海网盘 | 42.2 MB |
-| 483 | [其他] H3C魔术家_5.3.2 | 5.3.2 | 情海网盘 | 20.4 MB |
-| 484 | [其他] HabitKit | 1.19.4 | AppTesters | 102.3 MB |
-| 485 | [其他] Habits | 3.38 | AppTesters | 237.3 MB |
-| 486 | [其他] Hajwala Drifter | 1.2.49 | Karbin-Store | 577.3 MB |
-| 487 | [其他] Halide | 3.4.1 | AppTesters | 83.9 MB |
-| 488 | [其他] HappyScale | 2026.9.2 | AppTesters | 41.2 MB |
-| 489 | [其他] HdoPlay-1-0-2-JKCrack | 1.0.0 | 情海网盘 | 8.2 MB |
-| 490 | [其他] Headway | 380.5 | AppTesters | 264.5 MB |
-| 491 | [其他] HearBoost | 3.0 | IttzA7aa | 28.4 MB |
-| 492 | [其他] Heartify | 2.4.9 | AppTesters | 196.0 MB |
-| 493 | [其他] HeavyBagPro | 2.6.8 | AppTesters | 28.6 MB |
-| 494 | [其他] HelloAI | 2026.11.9 | AppTesters | 63.4 MB |
-| 495 | [其他] Henge | 0.3.0 | Leviidev | 8.6 MB |
-| 496 | [其他] HermesEnabler | 1.0 | pookjw | 942.4 KB |
-| 497 | [其他] Hero Adventure | 0.66.0 | Karbin-Store | 300.9 MB |
-| 498 | [其他] HeroesVsHordes | 1.51.0 | Karbin-Store | 445.0 MB |
-| 499 | [其他] Hevy | 3.4.0 | AppTesters | 145.7 MB |
-| 500 | [其他] HeyJapan | 2.3.11 | AppTesters | 162.1 MB |
-| 501 | [其他] Hiddify Next_0.13.6 | 0.13.6 | 情海网盘 | 46.3 MB |
-| 502 | [其他] Hiii | 2.3.1 | AppTesters | 125.3 MB |
-| 503 | [其他] HiiKER | 26.1.16 | AppTesters | 108.6 MB |
-| 504 | [其他] Homeworkouts | 1.55.0 | AppTesters | 183.9 MB |
-| 505 | [其他] HTTP Catcher_2.8.0网球破解VIP版 | 2.8.0 | 情海网盘 | 8.4 MB |
-| 506 | [其他] Huckleberry | 0.9.283 | AppTesters | 55.7 MB |
-| 507 | [其他] Human Anatomy Atlas 2025 | 0.05 | Karbin-Store | 703.6 MB |
-| 508 | [其他] iAWriter | 7.3.4 | AppTesters | 28.0 MB |
-| 509 | [其他] ibis Paint X | 12.1.2 | Karbin-Store | 37.4 MB |
-| 510 | [其他] ibisPaint X_爱笔思画 | 1.0.0 | 情海网盘 | 37.8 MB |
-| 511 | [其他] IbispaintX | 12.1.7 | Karbin-Store | 36.5 MB |
-| 512 | [其他] iBox_1.0.2 | 1.0.2 | 情海网盘 | 40.4 MB |
-| 513 | [其他] iBox_2.0.0 | 2.0.0 | 情海网盘 | 57.4 MB |
-| 514 | [其他] iBox_2.0.5 | 2.0.5 | 情海网盘 | 60.5 MB |
-| 515 | [其他] iBox_2.0.8 | 2.0.8 | 情海网盘 | 67.7 MB |
-| 516 | [其他] iBox_2.0.9 | 2.0.9 | 情海网盘 | 64.5 MB |
-| 517 | [其他] iBox_2.1.1 | 2.1.1 | 情海网盘 | 71.4 MB |
-| 518 | [其他] iBox_2.1.2 | 2.1.2 | 情海网盘 | 70.7 MB |
-| 519 | [其他] iBox_2.1.3 | 2.1.3 | 情海网盘 | 66.2 MB |
-| 520 | [其他] iBox_2.1.4 | 2.1.4 | 情海网盘 | 66.8 MB |
-| 521 | [其他] iBox_2.1.5 | 2.1.5 | 情海网盘 | 66.7 MB |
-| 522 | [其他] iBox_2.1.7 | 2.1.7 | 情海网盘 | 67.3 MB |
-| 523 | [其他] iBox_2.1.8 | 2.1.8 | 情海网盘 | 67.2 MB |
-| 524 | [其他] ID Photo Maker | 1.0.126 | Karbin-Store | 6.1 MB |
-| 525 | [其他] iFonts | 1.4 | Karbin-Store | 31.1 MB |
-| 526 | [其他] iHour | 7.6.1 | 酷卡源 | 142.3 MB |
-| 527 | [其他] Illustrator | 3.0.10 | AppTesters | 456.3 MB |
-| 528 | [其他] iLovePDF | 4.4.0 | AppTesters | 132.1 MB |
-| 529 | [其他] ImageSearch | 8.2 | Karbin-Store | 9.1 MB |
-| 530 | [其他] ImageSize | 14.9 | Karbin-Store | 154.5 MB |
-| 531 | [其他] Imagine Ai Art Generato | 2.2.1 | Karbin-Store | 55.0 MB |
-| 532 | [其他] ImagineArt | 3.2.0 | AppTesters | 90.1 MB |
-| 533 | [其他] iMe Ai | 11.0 | Karbin-Store | 110.3 MB |
-| 534 | [其他] imgplay_6.3.2 | 6.3.2 | 情海网盘 | 95.2 MB |
-| 535 | [其他] iMovie Old | 1.0 | IttzA7aa | 0 B |
-| 536 | [其他] Imprint | 5.0.7 | AppTesters | 101.7 MB |
-| 537 | [其他] Impulse | 1.48.2 | AppTesters | 116.9 MB |
-| 538 | [其他] InCollage | 2.2.81 | AppTesters | 98.1 MB |
-| 539 | [其他] Infantry Attack | 28.4 | Karbin-Store | 230.7 MB |
-| 540 | [其他] Infinitr Tanks | 1.0.9 | Karbin-Store | 1.1 GB |
-| 541 | [其他] Infuse | 8.5.11 | AppTesters | 97.7 MB |
-| 542 | [其他] Infuse Pro 7.5.6 砸壳破解版 | 7.5.6 | 情海网盘 | 40.0 MB |
-| 543 | [其他] Infuse7.6.2会员破解 | 7.6.2 | 情海网盘 | 39.3 MB |
-| 544 | [其他] Infuse7.6.4Pro解锁会员 | 7.6.4 | 情海网盘 | 39.4 MB |
-| 545 | [其他] Infuse7.6.6解锁会员 | 7.6.6 | 情海网盘 | 39.5 MB |
-| 546 | [其他] Infuse7.7.2解锁Pro | 7.7.2 | 情海网盘 | 39.8 MB |
-| 547 | [其他] Infuse_7.4.10_破解 | 7.4.10 | 情海网盘 | 39.4 MB |
-| 548 | [其他] Infuse_7.4.5 Pro | 7.4.5 | 情海网盘 | 38.8 MB |
-| 549 | [其他] Infuse_7.4.5_砸壳 | 7.4.5 | 情海网盘 | 38.8 MB |
-| 550 | [其他] Infuse_7.5.5_Plus增强 | 7.5.5 | 情海网盘 | 39.0 MB |
-| 551 | [其他] Infuse_7.6 | 7.6.0 | 情海网盘 | 43.4 MB |
-| 552 | [其他] Infuse_7.7 | 7.7.0 | 情海网盘 | 42.1 MB |
-| 553 | [其他] Infuse_7.7.7_解锁会员 | 7.7.7 | 情海网盘 | 42.5 MB |
-| 554 | [其他] Infuse_TF_7.6 | 7.6.0 | 情海网盘 | 37.5 MB |
-| 555 | [其他] infusePro7.7解锁会员 | 7.7.0 | 情海网盘 | 39.7 MB |
-| 556 | [其他] Inktica | 1.50.133 | AppTesters | 17.3 MB |
-| 557 | [其他] InOut | 4.2 | AppTesters | 7.0 MB |
-| 558 | [其他] Inpreview | 7.1.0 | AppTesters | 128.7 MB |
-| 559 | [其他] InShot | 2.1.0 | AppTesters | 165.4 MB |
-| 560 | [其他] INSIDE | 1.1.10 | Karbin-Store | 598.6 MB |
-| 561 | [其他] Instant | 1.7.217 | Karbin-Store | 12.4 MB |
-| 562 | [其他] Instories | 5.110.0 | AppTesters | 162.1 MB |
-| 563 | [其他] Instories_5.41.0平面设计 | 5.41.0 | 情海网盘 | 191.5 MB |
-| 564 | [其他] Instories_5.47.1 | 5.47.1 | 情海网盘 | 196.3 MB |
-| 565 | [其他] intoLive | 4.3.5 | AppTesters | 129.4 MB |
-| 566 | [其他] Investing.com | 6.50.0 | IttzA7aa | 132.8 MB |
-| 567 | [其他] InvoiceSimple | 5.9.4 | AppTesters | 65.4 MB |
-| 568 | [其他] ios逆向教程 | 1.0.0 | 情海网盘 | 226.7 MB |
-| 569 | [其他] IPA多开器 | 1.0.0 | 情海网盘 | 2.3 MB |
-| 570 | [其他] IPA提取器 | 1.0.0 | 情海网盘 | 880.7 KB |
-| 571 | [其他] IPA提取器_1.0 | 1.0.0 | 情海网盘 | 1.6 MB |
-| 572 | [其他] IPA提取器_2.0.1 | 2.0.1 | 情海网盘 | 1.3 MB |
-| 573 | [其他] iPogo | 1.0 | IttzA7aa | 0 B |
-| 574 | [其他] iRAM+ | 1.3.1 | NexSideloading | 4.4 MB |
-| 575 | [其他] iRetouch | 2.15 | AppTesters | 228.9 MB |
-| 576 | [其他] Iridium_1.2_全权限砸壳 | 1.2.0 | 情海网盘 | 6.8 MB |
-| 577 | [其他] Ironotes | 1.181 | AppTesters | 61.6 MB |
-| 578 | [其他] iScreen | 5.1.40 | AppTesters | 350.1 MB |
-| 579 | [其他] iSH-1.3.2 | 1.3.2 | 情海网盘 | 3.6 MB |
-| 580 | [其他] iSilo_6.20_去广告 | 6.20.0 | 情海网盘 | 3.0 MB |
-| 581 | [其他] island + Charging | 3.7.7 | Karbin-Store | 66.9 MB |
-| 582 | [其他] ism | 7.53.0 | AppTesters | 138.2 MB |
-| 583 | [其他] iSpooer Pro | 1.0 | IttzA7aa | 0 B |
-| 584 | [其他] iSTB | 1.29.3 | AppTesters | 38.9 MB |
-| 585 | [其他] iSTB_1.25.2 | 1.25.2 | 情海网盘 | 27.9 MB |
-| 586 | [其他] iTranslate | 17.4.77 | AppTesters | 98.4 MB |
-| 587 | [其他] iTranslatePro | 17.4.2 | Karbin-Store | 91.1 MB |
-| 588 | [其他] iVatar | 1.1.9 | Karbin-Store | 68.9 MB |
-| 589 | [其他] i茅台_1.2.11 | 1.2.11 | 情海网盘 | 24.3 MB |
-| 590 | [其他] i茅台_1.6.0 | 1.6.0 | 情海网盘 | 35.8 MB |
-| 591 | [其他] i茅台_1.6.2_内置连点器 | 1.6.2 | 情海网盘 | 36.5 MB |
-| 592 | [其他] i茅台_1.7.1_内置连点器 | 1.7.1 | 情海网盘 | 29.7 MB |
-| 593 | [其他] Jawaker | 27.8.7 | Karbin-Store | 179.5 MB |
-| 594 | [其他] JournalCircle | 3.1.1 | AppTesters | 11.9 MB |
-| 595 | [其他] JSBox_2.31.0破解vip版 | 2.31.0 | 情海网盘 | 73.1 MB |
-| 596 | [其他] JSCodePad | 1.11.3 | AppTesters | 56.5 MB |
-| 597 | [其他] JunoPublic | 3.7.0 | AppTesters | 189.4 MB |
-| 598 | [其他] kalumad_3.0.7 | 3.0.7 | 情海网盘 | 35.3 MB |
-| 599 | [其他] Kanji | 1.5.20 | AppTesters | 48.1 MB |
-| 600 | [其他] Karteto | 0.7.0 | AppTesters | 37.9 MB |
-| 601 | [其他] Keep-VIP_9.9.9破解版 | 9.9.9 | 情海网盘 | 422.5 MB |
-| 602 | [其他] KegelExercises | 1.0.13 | AppTesters | 133.9 MB |
-| 603 | [其他] Ketoapp | 10.1 | AppTesters | 74.6 MB |
-| 604 | [其他] Keyboard GPT | 1.22 | Karbin-Store | 85.6 MB |
-| 605 | [其他] KeyLifts | 5.19.6 | AppTesters | 28.9 MB |
-| 606 | [其他] KFDFilza_1.0(16.2-16.5自签) | 1.0.0 | 情海网盘 | 171.5 KB |
-| 607 | [其他] KFD字体修改_1.10.8(支持16.2-16.6beta) | 1.10.8 | 情海网盘 | 5.6 MB |
-| 608 | [其他] KFD字体修改_1.7-A12-A16 | 1.7.0 | 情海网盘 | 242.2 MB |
-| 609 | [其他] KFD字体修改_1.7_iPhone14专用 | 1.7.0 | 情海网盘 | 242.2 MB |
-| 610 | [其他] KFD字体修改_1.8_A12-A16 | 1.8.0 | 情海网盘 | 242.3 MB |
-| 611 | [其他] KFD字体修改_1.8_iPhone14专用 | 1.8.0 | 情海网盘 | 242.3 MB |
-| 612 | [其他] KFD自定义字体-支持A15_16.6 | 16.6.0 | 情海网盘 | 1.3 MB |
-| 613 | [其他] KFD自定义字体_1.11.0(原版) | 1.11.0 | 情海网盘 | 5.1 MB |
-| 614 | [其他] KineMaster | 8.2.9 | AppTesters | 150.2 MB |
-| 615 | [其他] Kino | 1.4.2 | AppTesters | 29.4 MB |
-| 616 | [其他] KitchenStories | 26.0.5 | AppTesters | 59.1 MB |
-| 617 | [其他] KKPhoto | 2.4.1 | AppTesters | 16.9 MB |
-| 618 | [其他] koala | 1.4156 | AppTesters | 40.1 MB |
-| 619 | [其他] Koloro | 4.5.0 | AppTesters | 95.0 MB |
-| 620 | [其他] Komoot | 2026.28.3 | AppTesters | 103.2 MB |
-| 621 | [其他] Kwai_12.1.10-2 | 12.1.10 | 情海网盘 | 155.2 MB |
-| 622 | [其他] Kwit | 4.30.0 | AppTesters | 96.9 MB |
-| 623 | [其他] Labbet | 2.70 | AppTesters | 81.8 MB |
-| 624 | [其他] Ladder | 4.6.1 | AppTesters | 115.5 MB |
-| 625 | [其他] Lampa | 2.2.1 | AppTesters | 80.2 MB |
-| 626 | [其他] LanceX_2.3.12 | 2.3.12 | 情海网盘 | 18.6 MB |
-| 627 | [其他] LanceX_2.3.17 | 2.3.17 | 情海网盘 | 23.9 MB |
-| 628 | [其他] LanceX_2.3.21_仅砸壳 | 2.3.21 | 情海网盘 | 23.4 MB |
-| 629 | [其他] Lark_7.24.11 | 7.24.11 | 情海网盘 | 287.9 MB |
-| 630 | [其他] Last Day On Earth | 1.31.0 | Karbin-Store | 780.0 MB |
-| 631 | [其他] Launcher全权限砸壳 | 1.0.0 | 情海网盘 | 13.9 MB |
-| 632 | [其他] Layers | 1.0.7 | MikeBuilds | 3.9 MB |
-| 633 | [其他] LeafSnap | 2.73 | AppTesters | 65.1 MB |
-| 634 | [其他] Leap of Fate | 2.2 | Karbin-Store | 543.6 MB |
-| 635 | [其他] Learn Coding / Programming | 7.7.0 | Karbin-Store | 58.8 MB |
-| 636 | [其他] LearnArt | 1.2.49 | AppTesters | 27.4 MB |
-| 637 | [其他] LeicaLUX | 1.8.5 | AppTesters | 126.3 MB |
-| 638 | [其他] LEMOFM | 2.6.0 | AppTesters | 111.1 MB |
-| 639 | [其他] Leto | 8.6 | AppTesters | 209.2 MB |
-| 640 | [其他] Letterboxd | 4.12.1 | AppTesters | 46.1 MB |
-| 641 | [其他] Life | 6.7.0 | AppTesters | 38.6 MB |
-| 642 | [其他] Life360 | 25.8.0 | IttzA7aa | 128.3 MB |
-| 643 | [其他] Lifesum | 24.1.4 | AppTesters | 127.6 MB |
-| 644 | [其他] Liftoff | 2.5.3 | AppTesters | 92.9 MB |
-| 645 | [其他] Lightleap | 1.22.0 | AppTesters | 230.7 MB |
-| 646 | [其他] Lightroom | 12.0.11 | AppTesters | 215.2 MB |
-| 647 | [其他] LightX | 1.8.9 | Karbin-Store | 154.3 MB |
-| 648 | [其他] Liit | 1.5.5 | AppTesters | 40.9 MB |
-| 649 | [其他] LIMBO+ | 1.0.1 | Karbin-Store | 122.7 MB |
-| 650 | [其他] Ling | 6.6.3 | IttzA7aa | 44.2 MB |
-| 651 | [其他] Linga | 3.5.1 | AppTesters | 40.9 MB |
-| 652 | [其他] LingoDeer | 3.1.13 | AppTesters | 122.5 MB |
-| 653 | [其他] Lingokids | 26.24.0 | AppTesters | 120.4 MB |
-| 654 | [其他] Lingvist | 2.65.5 | AppTesters | 40.2 MB |
-| 655 | [其他] LinkHome_7.1.0 | 7.1.0 | 情海网盘 | 103.0 MB |
-| 656 | [其他] Linkjar | 1.9 | AppTesters | 2.7 MB |
-| 657 | [其他] LiveContainer+SideStore | 3.8.15 | LiveContainer Team | 21.0 MB |
-| 658 | [其他] Livensa | 5.7.3 | Karbin-Store | 57.3 MB |
-| 659 | [其他] LivePix-2.1.3 | 2.1.3 | 情海网盘 | 4.1 MB |
-| 660 | [其他] LiveTranscribe | 2.45 | AppTesters | 74.7 MB |
-| 661 | [其他] LiveWallpapersFree | 2.42.22 | IttzA7aa | 138.4 MB |
-| 662 | [其他] Locket | 2.76.0 | AppTesters | 96.3 MB |
-| 663 | [其他] LoFiCam | 3.15.3 | AppTesters | 421.0 MB |
-| 664 | [其他] LogoMaker | 11.2.8 | IttzA7aa | 242.9 MB |
-| 665 | [其他] LookUp | 13.1.1 | AppTesters | 134.2 MB |
-| 666 | [其他] Loopsie_8.0.2 | 8.0.2 | 情海网盘 | 189.6 MB |
-| 667 | [其他] LoseWeightforMen | 1.8.3 | AppTesters | 151.7 MB |
-| 668 | [其他] Lullaby_2.7.4 | 2.7.4 | 情海网盘 | 61.8 MB |
-| 669 | [其他] LumaFusion | 5.4.3 | AppTesters | 161.6 MB |
-| 670 | [其他] LumaFusion_3.0.9 | 3.0.9 | 情海网盘 | 133.3 MB |
-| 671 | [其他] Luminar | 4.7 | AppTesters | 389.4 MB |
-| 672 | [其他] Lumins | 2.6.2 | AppTesters | 151.1 MB |
-| 673 | [其他] Lunatask | 2.1.18 | AppTesters | 14.1 MB |
-| 674 | [其他] Lungy | 2.9.26 | AppTesters | 204.4 MB |
-| 675 | [其他] LUTStudio | 4.1.5 | AppTesters | 147.9 MB |
-| 676 | [其他] Lyfta | 1.171 | AppTesters | 62.8 MB |
-| 677 | [其他] MacroFactor | 5.8.2 | AppTesters | 74.4 MB |
-| 678 | [其他] MagicEraser | 3.15.0 | AppTesters | 245.7 MB |
-| 679 | [其他] MagicTiles | 11.113 | Karbin-Store | 135.5 MB |
-| 680 | [其他] Mainspring | 1.12.0 | AppTesters | 35.0 MB |
-| 681 | [其他] Manlook | 1.4 | Karbin-Store | 72.1 MB |
-| 682 | [其他] MapleReadCX | 7.2 | AppTesters | 21.7 MB |
-| 683 | [其他] Marketplace_25.0-1 | 25.0.0 | 情海网盘 | 38.5 MB |
-| 684 | [其他] MAXPhotoArt_1.3.1 | 1.3.1 | 情海网盘 | 35.8 MB |
-| 685 | [其他] MDClock | 2.78 | AppTesters | 330.5 MB |
-| 686 | [其他] MealPrepPro | 3.131 | AppTesters | 117.6 MB |
-| 687 | [其他] MediaCenter | 1.7.15 | Karbin-Store | 77.2 MB |
-| 688 | [其他] MediaConvert | 4.17 | AppTesters | 62.3 MB |
-| 689 | [其他] Melodia | 3.1.1 | AppTesters | 72.2 MB |
-| 690 | [其他] MemorizeByHeart | 5.5.5 | AppTesters | 26.7 MB |
-| 691 | [其他] Memrise | 10.28 | Karbin-Store | 129.2 MB |
-| 692 | [其他] Mercury | 3.8.3 | AppTesters | 76.4 MB |
-| 693 | [其他] Merl Movie | 9.8.3 | Karbin-Store | 26.3 MB |
-| 694 | [其他] MetadataEditor | 4.0.0 | AppTesters | 49.8 MB |
-| 695 | [其他] Mimo | 12.38.0 | AppTesters | 154.6 MB |
-| 696 | [其他] Mindllama | 2.5.20 | AppTesters | 178.8 MB |
-| 697 | [其他] MiniWatts | 1.7.1 | ResistanceTo | 3.2 MB |
-| 698 | [其他] Minutes | 1.12.10 | AppTesters | 31.7 MB |
-| 699 | [其他] MirrorPlay | 1.3.0 | Karbin-Store | 20.0 MB |
-| 700 | [其他] misaka-v8.2.4 | 8.2.4 | 情海网盘 | 29.3 MB |
-| 701 | [其他] Misaka_3.2.1 | 3.2.1 | 情海网盘 | 21.5 MB |
-| 702 | [其他] Misaka_3.2.4 | 3.2.4 | 情海网盘 | 21.2 MB |
-| 703 | [其他] Misaka_3.2.7 | 3.2.7 | 情海网盘 | 21.6 MB |
-| 704 | [其他] Misaka_3.2.8 | 3.2.8 | 情海网盘 | 22.9 MB |
-| 705 | [其他] Misaka_3.2.9 | 3.2.9 | 情海网盘 | 22.9 MB |
-| 706 | [其他] Misaka_3.3.0 | 3.3.0 | 情海网盘 | 23.0 MB |
-| 707 | [其他] Misaka_3.3.1 | 3.3.1 | 情海网盘 | 24.1 MB |
-| 708 | [其他] Misaka_3.3.2 | 3.3.2 | 情海网盘 | 23.0 MB |
-| 709 | [其他] Misaka_3.3.3 | 3.3.3 | 情海网盘 | 22.9 MB |
-| 710 | [其他] Misaka_3.3.4 | 3.3.4 | 情海网盘 | 27.2 MB |
-| 711 | [其他] Misaka_3.3.5 | 3.3.5 | 情海网盘 | 27.2 MB |
-| 712 | [其他] Misaka_3.3.6 | 3.3.6 | 情海网盘 | 27.3 MB |
-| 713 | [其他] Misaka_3.3.7 | 3.3.7 | 情海网盘 | 28.7 MB |
-| 714 | [其他] Misaka_3.3.8 | 3.3.8 | 情海网盘 | 28.7 MB |
-| 715 | [其他] Misaka_3.4.1 | 3.4.1 | 情海网盘 | 28.8 MB |
-| 716 | [其他] Misaka_8.0.0 | 8.0.0 | 情海网盘 | 29.0 MB |
-| 717 | [其他] Misaka_8.0.1 | 8.0.1 | 情海网盘 | 29.0 MB |
-| 718 | [其他] Misaka_8.0.2 | 8.0.2 | 情海网盘 | 29.0 MB |
-| 719 | [其他] Misaka_8.0.4 | 8.0.4 | 情海网盘 | 29.0 MB |
-| 720 | [其他] Misaka_8.0.5 | 8.0.5 | 情海网盘 | 29.0 MB |
-| 721 | [其他] Misaka_8.0.6 | 8.0.6 | 情海网盘 | 29.0 MB |
-| 722 | [其他] Misaka_8.0.7 | 8.0.7 | 情海网盘 | 29.0 MB |
-| 723 | [其他] Misaka_8.0.8 | 8.0.8 | 情海网盘 | 29.0 MB |
-| 724 | [其他] Misaka_8.0.9 | 8.0.9 | 情海网盘 | 29.0 MB |
-| 725 | [其他] Misaka_8.1.1 | 8.1.1 | 情海网盘 | 29.0 MB |
-| 726 | [其他] Misaka_8.2.0 | 8.2.0 | 情海网盘 | 29.2 MB |
-| 727 | [其他] Misaka_8.2.1 | 8.2.1 | 情海网盘 | 29.2 MB |
-| 728 | [其他] Misaka_8.2.2 | 8.2.2 | 情海网盘 | 29.2 MB |
-| 729 | [其他] Misaka_8.2.3 | 8.2.3 | 情海网盘 | 28.6 MB |
-| 730 | [其他] Misaka_8.2.4 | 8.2.4 | 情海网盘 | 29.3 MB |
-| 731 | [其他] Mist | 1.5.1 | Karbin-Store | 281.2 MB |
-| 732 | [其他] MistLens | 2.3 | AppTesters | 9.9 MB |
-| 733 | [其他] MIX_5.2.24_破解版 | 5.2.24 | 情海网盘 | 150.0 MB |
-| 734 | [其他] MIX_5.2.25_破解版 | 5.2.25 | 情海网盘 | 161.9 MB |
-| 735 | [其他] MkIIIPublic | 2.5.0 | AppTesters | 22.1 MB |
-| 736 | [其他] Mob Control | 2.81.3 | Karbin-Store | 175.5 MB |
-| 737 | [其他] MobileScanner | 2.27.0 | AppTesters | 121.1 MB |
-| 738 | [其他] Mockup | 4.6.3 | AppTesters | 49.9 MB |
-| 739 | [其他] Mockview | 5.0.5 | AppTesters | 107.0 MB |
-| 740 | [其他] ModMyIPA-1.0.2-克隆应用程序 | 1.0.2 | 情海网盘 | 2.3 MB |
-| 741 | [其他] Moefun_4.0.8 | 4.0.8 | 情海网盘 | 48.7 MB |
-| 742 | [其他] Moises Pro | 2.65.0 | Karbin-Store | 57.4 MB |
-| 743 | [其他] Mojo | 1.285.0 | AppTesters | 173.2 MB |
-| 744 | [其他] Moment | 1.4.2 | AppTesters | 44.2 MB |
-| 745 | [其他] Momento | 7.5.2 | AppTesters | 83.0 MB |
-| 746 | [其他] Mondly | 10.66.0 | AppTesters | 188.3 MB |
-| 747 | [其他] Mondly_10.15.0 | 10.15.0 | 情海网盘 | 146.3 MB |
-| 748 | [其他] Monet | 3.6.0 | AppTesters | 67.7 MB |
-| 749 | [其他] MoneyCircle | 2.8.6 | AppTesters | 13.2 MB |
-| 750 | [其他] MoneyCoach | 10.5.2 | AppTesters | 111.1 MB |
-| 751 | [其他] moneycontrol | 11.1.2 | AppTesters | 94.8 MB |
-| 752 | [其他] MoneyManagerExpenseBudget | 2.13.1 | AppTesters | 26.2 MB |
-| 753 | [其他] MonokaiToolkitPro | 18.0.0 | AppTesters | 29.3 MB |
-| 754 | [其他] Moodshot | 3.0.12 | AppTesters | 61.1 MB |
-| 755 | [其他] Moonlight_9.0.2 | 9.0.2 | 情海网盘 | 1.6 MB |
-| 756 | [其他] Moonly | 2.9.6 | AppTesters | 128.5 MB |
-| 757 | [其他] Moovit | 5.206.1 | AppTesters | 119.7 MB |
-| 758 | [其他] Mori | 4.8.0 | coflyn | 2.2 MB |
-| 759 | [其他] Moshi | 2.8.2 | AppTesters | 25.6 MB |
-| 760 | [其他] Most | 3.6.0 | AppTesters | 228.9 MB |
-| 761 | [其他] Motionleap | 1.9.39 | AppTesters | 180.7 MB |
-| 762 | [其他] Motionleap_1.9.23_破解版 | 1.9.23 | 情海网盘 | 170.7 MB |
-| 763 | [其他] Motobit | 1.0.66 | AppTesters | 38.1 MB |
-| 764 | [其他] MovieSpirit | 9.39 | Karbin-Store | 138.5 MB |
-| 765 | [其他] MuffinStore | 1.1 | 酷卡源 | 1.0 MB |
-| 766 | [其他] Musify | 1.4 | AppTesters | 6.3 MB |
-| 767 | [其他] Muslim Pro | 15.6.1 | Karbin-Store | 138.4 MB |
-| 768 | [其他] MuslimPro | 17.5 | AppTesters | 125.9 MB |
-| 769 | [其他] My Cafe | 20225.01 | Karbin-Store | 534.7 MB |
-| 770 | [其他] My FileManager | 5.3 | Karbin-Store | 20.0 MB |
-| 771 | [其他] My Hotel | 1.17.3 | Karbin-Store | 174.6 MB |
-| 772 | [其他] MyCalendar | 2.106.9 | AppTesters | 67.9 MB |
-| 773 | [其他] MyDexTCG | 1.7.3 | AppTesters | 19.5 MB |
-| 774 | [其他] Mydietcoach | 10.2.1 | IttzA7aa | 79.0 MB |
-| 775 | [其他] MyFitCoach | 1.21.3 | AppTesters | 174.9 MB |
-| 776 | [其他] MyFitnessPal | 26.47.0 | AppTesters | 210.2 MB |
-| 777 | [其他] MyFitnessPal_24.1.0 | 24.1.0 | 情海网盘 | 79.9 MB |
-| 778 | [其他] Myfxbook | 2.41 | AppTesters | 11.7 MB |
-| 779 | [其他] MyScriptNotes | 7.4.2 | AppTesters | 133.8 MB |
-| 780 | [其他] MySwimPro | 8.34.4 | AppTesters | 45.2 MB |
-| 781 | [其他] myTunerRadio | 10.0.4 | AppTesters | 84.5 MB |
-| 782 | [其他] Napper | 6.28.0 | AppTesters | 29.8 MB |
-| 783 | [其他] Narwhal | 2026.5 | AppTesters | 16.2 MB |
-| 784 | [其他] NathanLR | 1.1.2 | 酷卡源 | 43.2 MB |
-| 785 | [其他] NBS | 5.3 | Karbin-Store | 410.1 MB |
-| 786 | [其他] NBv68279 | 68.279 | AppTesters | 1.0 GB |
-| 787 | [其他] NCv184007 | 18.400.7 | AppTesters | 439.9 MB |
-| 788 | [其他] Nebo:Al note Taking | 6.2.2 | Karbin-Store | 117.2 MB |
-| 789 | [其他] NeoServer | 9.0.1 | AppTesters | 33.3 MB |
-| 790 | [其他] Nerva | 52.0 | AppTesters | 77.9 MB |
-| 791 | [其他] NetLive_1.0 | 1.0.0 | 情海网盘 | 799.5 KB |
-| 792 | [其他] Network | 9.10.3 | IttzA7aa | 5.4 MB |
-| 793 | [其他] NeuralCam _94_5.0.5 | 5.0.5 | 情海网盘 | 31.8 MB |
-| 794 | [其他] News_9.6.4 | 9.6.4 | 情海网盘 | 136.3 MB |
-| 795 | [其他] Neón Punk - AI Arte Theme | 14.0 | Karbin-Store | 55.3 MB |
-| 796 | [其他] NFCTools | 3.6 | AppTesters | 8.2 MB |
-| 797 | [其他] NGA玩家社区_7.3.1 | 7.3.1 | 情海网盘 | 50.4 MB |
-| 798 | [其他] NightSky | 27.3 | AppTesters | 296.1 MB |
-| 799 | [其他] No Crop | 1.51.0 | Karbin-Store | 52.5 MB |
-| 800 | [其他] Nobitex | 3.3.0 | Karbin-Store | 23.4 MB |
-| 801 | [其他] NoFusion | 2.5.63 | AppTesters | 113.0 MB |
-| 802 | [其他] NoHomeBar_0.5_隐藏底部主页横条 | 0.5.0 | 情海网盘 | 752.1 KB |
-| 803 | [其他] Noir | 2025.2.8 | AppTesters | 11.3 MB |
-| 804 | [其他] NOMO RAW_3.0.2_破解版 | 3.0.2 | 情海网盘 | 18.4 MB |
-| 805 | [其他] Notability | 16.15.1 | AppTesters | 295.0 MB |
-| 806 | [其他] NoteAI | 1.2.0 | AppTesters | 41.4 MB |
-| 807 | [其他] NoteCircle | 4.49 | AppTesters | 14.8 MB |
-| 808 | [其他] Noteful | 1.4.37 | AppTesters | 84.8 MB |
-| 809 | [其他] NotePlan | 3.22.1 | AppTesters | 126.7 MB |
-| 810 | [其他] Notes Writer | 18.2.7 | Karbin-Store | 179.4 MB |
-| 811 | [其他] Noteshelf3 | 7.2 | AppTesters | 227.8 MB |
-| 812 | [其他] NRv1553513 | 15.535.13 | AppTesters | 726.2 MB |
-| 813 | [其他] Nufa_3.6.0 | 3.6.0 | 情海网盘 | 51.5 MB |
-| 814 | [其他] NutriCoach | 2.9.0 | AppTesters | 83.3 MB |
-| 815 | [其他] Obscura | 2025.9 | AppTesters | 75.0 MB |
-| 816 | [其他] Odyssey | 1.4.3 | Odyssey Team | 25.9 MB |
-| 817 | [其他] OldRoll | 8.5.3 | AppTesters | 183.0 MB |
-| 818 | [其他] OldRoll_5.4.1 | 5.4.1 | 情海网盘 | 132.0 MB |
-| 819 | [其他] One4Wall | 4.1.9 | AppTesters | 73.0 MB |
-| 820 | [其他] one去广告 | 1.0.0 | 情海网盘 | 16.2 MB |
-| 821 | [其他] OnTheWay | 2.5.5 | AppTesters | 42.1 MB |
-| 822 | [其他] Opal | 3.145 | AppTesters | 158.2 MB |
-| 823 | [其他] Open | 25.51 | AppTesters | 98.6 MB |
-| 824 | [其他] OpenCam | 1.1.1 | AppTesters | 21.5 MB |
-| 825 | [其他] OrangePhone | 7.2.0 | AppTesters | 33.0 MB |
-| 826 | [其他] OraWeather | 6.4.4 | AppTesters | 127.5 MB |
-| 827 | [其他] Orca | 0.1.8 | huami1314 | 14.6 MB |
-| 828 | [其他] ORG 24 | 1.0 | IttzA7aa | 0 B |
-| 829 | [其他] Origami | 5.6 | AppTesters | 206.8 MB |
-| 830 | [其他] Ornament | 4.0.4 | AppTesters | 49.1 MB |
-| 831 | [其他] OrNETBrowser | 4.0.6 | AppTesters | 123.1 MB |
-| 832 | [其他] OSMaps | 5.5.4 | AppTesters | 135.9 MB |
-| 833 | [其他] Osmosis | 6.0.10 | AppTesters | 33.8 MB |
-| 834 | [其他] OurPact | 9.16.0 | AppTesters | 15.8 MB |
-| 835 | [其他] Outlook_4.2334.1_iOS15 | 4.2334.1 | 情海网盘 | 102.3 MB |
-| 836 | [其他] Overcast | 2025.10 | AppTesters | 12.1 MB |
-| 837 | [其他] Overdrop | 2.5.0 | AppTesters | 226.6 MB |
-| 838 | [其他] OVFEditor | 6.1.2 | AppTesters | 19.1 MB |
-| 839 | [其他] Package INC | 3.0.5 | Karbin-Store | 43.2 MB |
-| 840 | [其他] PackRepeat | 2.1.1 | AppTesters | 11.4 MB |
-| 841 | [其他] Paired | 2.85.0 | AppTesters | 51.1 MB |
-| 842 | [其他] PanSearch_1.0.9 | 1.0.9 | 情海网盘 | 11.9 MB |
-| 843 | [其他] Paper | 5.4.8 | Karbin-Store | 0 B |
-| 844 | [其他] Paraphrase | 1.5.7 | AppTesters | 34.1 MB |
-| 845 | [其他] ParrotPal | 175 | AppTesters | 103.0 MB |
-| 846 | [其他] Passbook | 3.11 | AppTesters | 87.8 MB |
-| 847 | [其他] Paste | 7.1.0 | AppTesters | 122.4 MB |
-| 848 | [其他] PDF | 1.0.0 | 情海网盘 | 63.5 MB |
-| 849 | [其他] PDF Expert | 7.22.12 | Karbin-Store | 129.9 MB |
-| 850 | [其他] PDF Factory Plus | 1.0 | Karbin-Store | 37.7 MB |
-| 851 | [其他] PdfEdit | 2.14.22 | AppTesters | 367.7 MB |
-| 852 | [其他] PDFExpert | 7.26.4 | AppTesters | 197.4 MB |
-| 853 | [其他] Peachy | 2.16.0 | AppTesters | 195.3 MB |
-| 854 | [其他] PeakVisor | 5.128 | AppTesters | 160.1 MB |
-| 855 | [其他] PeakWatch | 2.6.1 | AppTesters | 299.0 MB |
-| 856 | [其他] Peanote | 1.4.4 | AppTesters | 30.1 MB |
-| 857 | [其他] Pearla | 3.1.0 | AppTesters | 278.7 MB |
-| 858 | [其他] Pedometer | 8.0.3 | AppTesters | 84.6 MB |
-| 859 | [其他] Pennies | 6.4.12 | AppTesters | 40.9 MB |
-| 860 | [其他] Perfect Piano | 7.0 | Karbin-Store | 129.8 MB |
-| 861 | [其他] PerfectAIPublic | 1.1.8 | AppTesters | 149.9 MB |
-| 862 | [其他] Persona | 1.15.42 | AppTesters | 192.5 MB |
-| 863 | [其他] PFD Maker | 2.6.208 | Karbin-Store | 19.4 MB |
-| 864 | [其他] Phlow | 2.1.5 | AppTesters | 180.6 MB |
-| 865 | [其他] Phocus | 3.6.2 | AppTesters | 238.7 MB |
-| 866 | [其他] Phoenix | 2.1.23 | AppTesters | 23.7 MB |
-| 867 | [其他] PhoneDiagnostics | 4.1.7 | AppTesters | 12.3 MB |
-| 868 | [其他] PhotifyAi | 2.3.4 | IttzA7aa | 71.3 MB |
-| 869 | [其他] Photo Blend | 4.6 | Karbin-Store | 55.1 MB |
-| 870 | [其他] Photo Blur | 1.0.59 | Karbin-Store | 30.2 MB |
-| 871 | [其他] Photo Lab | 3.12.45 | Karbin-Store | 126.2 MB |
-| 872 | [其他] Photo Lab_3.11.64 | 3.11.64 | 情海网盘 | 73.2 MB |
-| 873 | [其他] Photo Lab_3.11.67 | 3.11.67 | 情海网盘 | 61.7 MB |
-| 874 | [其他] Photo Lab_3.11.69 | 3.11.69 | 情海网盘 | 64.1 MB |
-| 875 | [其他] Photo Recovery | 5.2.5 | Karbin-Store | 73.5 MB |
-| 876 | [其他] Photo Splash_3.21.38 | 3.21.38 | 情海网盘 | 77.6 MB |
-| 877 | [其他] Photo Translation | 4.0.7 | Karbin-Store | 55.8 MB |
-| 878 | [其他] PhotoApp | 2.7.9 | AppTesters | 469.2 MB |
-| 879 | [其他] PhotoCollagePublic | 2.2 | AppTesters | 102.7 MB |
-| 880 | [其他] PhotoEditorPublic | 1.22.0 | AppTesters | 147.8 MB |
-| 881 | [其他] PhotoEraser | 3.5.1 | IttzA7aa | 99.6 MB |
-| 882 | [其他] PhotoGrid | 8.9.61 | Karbin-Store | 138.8 MB |
-| 883 | [其他] PhotoGrid_8.7.03 | 8.7.03 | 情海网盘 | 157.4 MB |
-| 884 | [其他] Photoleap | 2.125 | AppTesters | 395.8 MB |
-| 885 | [其他] Photoleap_2.63 | 2.63.0 | 情海网盘 | 348.5 MB |
-| 886 | [其他] Photoleap_2.63_破解版 | 2.63.0 | 情海网盘 | 349.2 MB |
-| 887 | [其他] Photoleap_2.71_破解版 | 2.71.0 | 情海网盘 | 345.9 MB |
-| 888 | [其他] Photomath | 8.47.0 | AppTesters | 18.9 MB |
-| 889 | [其他] Photomyne | 34.0 | AppTesters | 183.2 MB |
-| 890 | [其他] Photomyne_28.6 | 28.6.0 | 情海网盘 | 118.9 MB |
-| 891 | [其他] Photoroom | 2026.28.01 | AppTesters | 173.6 MB |
-| 892 | [其他] PhotoRoom_5.7.0 | 5.7.0 | 情海网盘 | 65.1 MB |
-| 893 | [其他] Photos Backup | 0.4.1 | g8row | 2.8 MB |
-| 894 | [其他] PhotoSplash | 3.21.45 | AppTesters | 76.4 MB |
-| 895 | [其他] PhotoSync | 4.10 | AppTesters | 35.6 MB |
-| 896 | [其他] Piano | 3.66.00 | AppTesters | 153.3 MB |
-| 897 | [其他] Picak_2.4 | 2.4.0 | 情海网盘 | 71.9 MB |
-| 898 | [其他] PicSeed_1.1.8 | 1.1.8 | 情海网盘 | 12.4 MB |
-| 899 | [其他] Picsew | 3.20.2 | AppTesters | 50.1 MB |
-| 900 | [其他] Picsew_3.9.4 | 3.9.4 | 情海网盘 | 29.7 MB |
-| 901 | [其他] PictAI | 1.2 | Karbin-Store | 65.8 MB |
-| 902 | [其他] PicTrace | 5.5.20260403 | AppTesters | 167.1 MB |
-| 903 | [其他] PictureThis | 5.46.0 | AppTesters | 131.8 MB |
-| 904 | [其他] Pigment | 3.16 | AppTesters | 140.8 MB |
-| 905 | [其他] PikPak_1.13.0多开 | 1.13.0 | 情海网盘 | 47.3 MB |
-| 906 | [其他] PiliPala_1.0.16 | 1.0.16 | 情海网盘 | 20.6 MB |
-| 907 | [其他] Pillow | 6.7.5 | AppTesters | 550.3 MB |
-| 908 | [其他] PilotPro | 5.52.0 | AppTesters | 27.1 MB |
-| 909 | [其他] Pinterest | 14.46 | AppTesters | 179.9 MB |
-| 910 | [其他] PitWall | 1.2.2 | AppTesters | 12.7 MB |
-| 911 | [其他] Pixelance | 1.13.1 | Karbin-Store | 75.4 MB |
-| 912 | [其他] PixelColor | 6.05.00 | AppTesters | 52.9 MB |
-| 913 | [其他] Pixelcut | 0.36.6 | Karbin-Store | 48.7 MB |
-| 914 | [其他] Pixelmator_3.1.5_图像编辑器 | 3.1.5 | 情海网盘 | 512.5 MB |
-| 915 | [其他] PixelMe | 4.15.15 | AppTesters | 32.5 MB |
-| 916 | [其他] Pixomatic | 2.55.37 | AppTesters | 170.5 MB |
-| 917 | [其他] PlaneFinder | 2026.4.1 | AppTesters | 91.9 MB |
-| 918 | [其他] PlanesLiveFree | 3.10.60 | AppTesters | 119.7 MB |
-| 919 | [其他] Planta | 3.103.0 | AppTesters | 105.5 MB |
-| 920 | [其他] PlantApp | 3.2.5 | AppTesters | 86.6 MB |
-| 921 | [其他] PlantSnap | 7.6.5 | AppTesters | 54.7 MB |
-| 922 | [其他] Play! | 0.58 | Jean-Philip Desjardins | 31.7 MB |
-| 923 | [其他] PlayHome Plus | 1.13.5 | Karbin-Store | 134.5 MB |
-| 924 | [其他] Pngo | 1.6 | Karbin-Store | 68.6 MB |
-| 925 | [其他] Pocket | 4.0.15 | AppTesters | 285.6 MB |
-| 926 | [其他] Pocket_0.8.1 | 0.8.1 | 情海网盘 | 5.9 MB |
-| 927 | [其他] PodcastApp | 6.133.0 | AppTesters | 43.9 MB |
-| 928 | [其他] Pokémon GO | 3.5.2 | Karbin-Store | 133.7 MB |
-| 929 | [其他] Polarr | 6.12.1 | AppTesters | 186.2 MB |
-| 930 | [其他] Polish | 2.10.0 | AppTesters | 147.5 MB |
-| 931 | [其他] PolyGun Arena | 0.9343 | Karbin-Store | 323.6 MB |
-| 932 | [其他] POLYWAR | 2.4.0 | Karbin-Store | 532.3 MB |
-| 933 | [其他] posi0nKFD1.3控制中心 | 1.3.0 | 情海网盘 | 1.8 MB |
-| 934 | [其他] PostBox | 0.8.1 | PostBox Team | 8.1 MB |
-| 935 | [其他] PostBox-Beta-8.1-汉化版 | 8.1.0 | 情海网盘 | 8.1 MB |
-| 936 | [其他] PostBox-Pocket_0.8.1 | 0.8.1 | 情海网盘 | 14.3 MB |
-| 937 | [其他] PostBox中文版 | 1.0.0 | 情海网盘 | 8.1 MB |
-| 938 | [其他] PowerThesaurus | 2.15.2 | AppTesters | 28.5 MB |
-| 939 | [其他] PPSSPP Gold | 1.0 | IttzA7aa | 0 B |
-| 940 | [其他] Precious | 3.53.0 | AppTesters | 186.5 MB |
-| 941 | [其他] Premiere | 26.25.0 | AppTesters | 116.2 MB |
-| 942 | [其他] PREQUEL | 2.106.0 | AppTesters | 295.9 MB |
-| 943 | [其他] Prettyup | 8.2.20 | IttzA7aa | 259.0 MB |
-| 944 | [其他] Price Tag | 2.6.9 | 酷卡源 | 10.6 MB |
-| 945 | [其他] Price Tag 2.6.9 | 2.6.9 | 情海网盘 | 10.6 MB |
-| 946 | [其他] Price Tag_2.6.9 | 2.6.9 | 情海网盘 | 10.4 MB |
-| 947 | [其他] Printer App-1.5 | 1.5.0 | 情海网盘 | 14.4 MB |
-| 948 | [其他] ProCam_1.0.3 | 1.0.3 | 情海网盘 | 45.4 MB |
-| 949 | [其他] ProCam_14.0.6(砸壳版) | 14.0.6 | 情海网盘 | 12.3 MB |
-| 950 | [其他] ProCam_14.0.6_砸壳 | 14.0.6 | 情海网盘 | 12.3 MB |
-| 951 | [其他] ProCam_14.1.8解锁Pro | 14.1.8 | 情海网盘 | 18.6 MB |
-| 952 | [其他] ProCam_14.2.6 | 14.2.6 | 情海网盘 | 18.9 MB |
-| 953 | [其他] ProCam_14.3.2 | 14.3.2 | 情海网盘 | 15.9 MB |
-| 954 | [其他] ProCCD | 7.3 | AppTesters | 258.6 MB |
-| 955 | [其他] Productive | 3.26.39 | AppTesters | 179.5 MB |
-| 956 | [其他] ProFit | 8.9.3 | AppTesters | 52.7 MB |
-| 957 | [其他] ProShot | 9.4.3 | Karbin-Store | 13.4 MB |
-| 958 | [其他] ProShot_9.1 免登录解锁 vip | 9.1.0 | 情海网盘 | 8.5 MB |
-| 959 | [其他] Protake_4.0 | 4.0.0 | 情海网盘 | 30.6 MB |
-| 960 | [其他] ProxyPin 1.0.0 | 1.0.0 | 情海网盘 | 20.0 MB |
-| 961 | [其他] PS Express | 1.0.0 | 情海网盘 | 142.0 MB |
-| 962 | [其他] PSExpress | 26.47.1 | AppTesters | 168.1 MB |
-| 963 | [其他] PUBG Mobile | 1.0 | IttzA7aa | 0 B |
-| 964 | [其他] PUBG MOBILE GL FULL V3 | 3.4.0 | Karbin-Store | 3.0 GB |
-| 965 | [其他] PunchClock | 2026.5 | AppTesters | 7.8 MB |
-| 966 | [其他] Pure Tube Pro_1.2 | 1.2.0 | 情海网盘 | 17.3 MB |
-| 967 | [其他] PureKFD-5.0_a12 | 5.0.0 | 情海网盘 | 22.0 MB |
-| 968 | [其他] PureKFD-A12z 16.3_ | 16.3.0 | 情海网盘 | 22.0 MB |
-| 969 | [其他] Purekfd_iOS16.6.1系列 | 16.6.1 | 情海网盘 | 41.1 MB |
-| 970 | [其他] Purekfd_多设备支持 | 1.0.0 | 情海网盘 | 41.1 MB |
-| 971 | [其他] PureStatus | 2026.13 | AppTesters | 76.0 MB |
-| 972 | [其他] Purgo | 1.4.0 | AppTesters | 9.1 MB |
-| 973 | [其他] Puru Cloud | 1.2.0 | Karbin-Store | 37.8 MB |
-| 974 | [其他] PUSH | 4.3.4 | AppTesters | 84.1 MB |
-| 975 | [其他] Pyto_18.0.12 | 18.0.12 | 情海网盘 | 268.9 MB |
-| 976 | [其他] Pyxis | 3.1 | AppTesters | 47.0 MB |
-| 977 | [其他] Qrafter Pro二维码生成器 | 1.0.0 | 情海网盘 | 11.3 MB |
-| 978 | [其他] QRbot_2.5.4 | 2.5.4 | 情海网盘 | 13.8 MB |
-| 979 | [其他] QrCode | 2026.11.13 | AppTesters | 59.1 MB |
-| 980 | [其他] Question.ai | 3.2.0 | IttzA7aa | 61.4 MB |
-| 981 | [其他] QuicheBrowser | 1.68.3 | AppTesters | 82.6 MB |
-| 982 | [其他] Quike小组件_8.5 | 8.5.0 | 情海网盘 | 116.8 MB |
-| 983 | [其他] Quizlet | 10.2 | AppTesters | 60.1 MB |
-| 984 | [其他] QuoteUp | 1.5.0 | AppTesters | 84.3 MB |
-| 985 | [其他] QuranMajeed-10.4.1 | 10.4.1 | 情海网盘 | 79.3 MB |
-| 986 | [其他] Radarbot | 9.42 | AppTesters | 133.6 MB |
-| 987 | [其他] Radiance | 3.0.1 | AppTesters | 71.7 MB |
-| 988 | [其他] RainViewer_3.6.2 | 3.6.2 | 情海网盘 | 56.7 MB |
-| 989 | [其他] ReelMaker | 1.4.14 | AppTesters | 53.2 MB |
-| 990 | [其他] Reels | 3.10.3 | AppTesters | 142.1 MB |
-| 991 | [其他] ReelsApp | 8.2 | AppTesters | 115.6 MB |
-| 992 | [其他] Reface | 6.9.1 | AppTesters | 105.1 MB |
-| 993 | [其他] Reface crack_3.50.0 | 3.50.0 | 情海网盘 | 67.4 MB |
-| 994 | [其他] Reface_4.1.0 | 4.1.0 | 情海网盘 | 55.6 MB |
-| 995 | [其他] Reface_4.5.0 | 4.5.0 | 情海网盘 | 68.6 MB |
-| 996 | [其他] ReFrame | 1.0.12 | AppTesters | 5.4 MB |
-| 997 | [其他] Relive | 6.15.0 | AppTesters | 58.6 MB |
-| 998 | [其他] Remini | 2.10.206 | AppTesters | 114.3 MB |
-| 999 | [其他] Remini_2.9.107 | 2.9.107 | 情海网盘 | 172.5 MB |
-| 1000 | [其他] RenovateAI | 5.1.8 | AppTesters | 55.9 MB |
-| 1001 | [其他] Replit_2.17.0砸壳 | 2.17.0 | 情海网盘 | 8.8 MB |
-| 1002 | [其他] Resident Evil 4 | 1.0.0 | Karbin-Store | 445.1 MB |
-| 1003 | [其他] RespringCC_1.0控制中心注销按钮 | 1.0.0 | 情海网盘 | 258.6 KB |
-| 1004 | [其他] ResSet16_1.1.3_修改分辨率 | 1.1.3 | 情海网盘 | 740.7 KB |
-| 1005 | [其他] Rest | 3.213.1 | AppTesters | 128.4 MB |
-| 1006 | [其他] Restaurant Simulator 3D BAr | 1.2 | Karbin-Store | 93.8 MB |
-| 1007 | [其他] Retouch | 5.3.0 | Karbin-Store | 488.1 MB |
-| 1008 | [其他] Retouch_5.1.17 | 5.1.17 | 情海网盘 | 165.4 MB |
-| 1009 | [其他] Retouch_5.2.0 | 5.2.0 | 情海网盘 | 239.0 MB |
-| 1010 | [其他] RetroFix | 1.0.34 | AppTesters | 56.8 MB |
-| 1011 | [其他] Retrx | 0.0.14 | AppTesters | 48.1 MB |
-| 1012 | [其他] ReversoContext | 16.9 | AppTesters | 156.5 MB |
-| 1013 | [其他] Revive | 4.3.1 | Karbin-Store | 115.2 MB |
-| 1014 | [其他] Ridiculous Fishing EX | 1.0.0 | 情海网盘 | 238.7 MB |
-| 1015 | [其他] Rilways | 2.4.3 | Karbin-Store | 73.1 MB |
-| 1016 | [其他] RiseSleep | 0.1.658 | AppTesters | 130.3 MB |
-| 1017 | [其他] Riveo | 3.88 | AppTesters | 138.8 MB |
-| 1018 | [其他] Riverside | 4.5.5 | AppTesters | 99.7 MB |
-| 1019 | [其他] Roblox | 2.686.866 | AppTesters | 114.4 MB |
-| 1020 | [其他] Roblox Delta | 1.0 | IttzA7aa | 0 B |
-| 1021 | [其他] Rolls | 2.0.1 | AppTesters | 84.0 MB |
-| 1022 | [其他] Ronin: The Last Samurai | 2.13.702 | Karbin-Store | 362.9 MB |
-| 1023 | [其他] Rosiecord | 262.2 | Karbin-Store | 92.2 MB |
-| 1024 | [其他] Royal Match | 26.19 | Karbin-Store | 145.8 MB |
-| 1025 | [其他] Runestone | 1.6.2 | AppTesters | 26.8 MB |
-| 1026 | [其他] RunGo | 7.4.2 | AppTesters | 52.3 MB |
-| 1027 | [其他] Rush Knights | 1.2.61 | Karbin-Store | 125.9 MB |
-| 1028 | [其他] RyukSign | 4.3.0 | faroukbmiled | 21.4 MB |
-| 1029 | [其他] Sabway Surfers | 1.0 | IttzA7aa | 0 B |
-| 1030 | [其他] Safety Photo+ | 7.14.7 | Karbin-Store | 51.9 MB |
-| 1031 | [其他] SatellaJailed | 1.0 | IttzA7aa | 323.3 KB |
-| 1032 | [其他] Scanbot PRO | 9.3.0 | Karbin-Store | 143.9 MB |
-| 1033 | [其他] Scanner | 2.12.13 | AppTesters | 121.2 MB |
-| 1034 | [其他] ScannerAir | 2026.11.7 | AppTesters | 140.2 MB |
-| 1035 | [其他] ScannerPro | 9.0.7 | AppTesters | 155.9 MB |
-| 1036 | [其他] schemeshare_1.0 | 1.0.0 | 情海网盘 | 19.2 MB |
-| 1037 | [其他] Scoreboard | 1.8.5 | AppTesters | 14.7 MB |
-| 1038 | [其他] Screen Recorder | 1.0.83 | Karbin-Store | 14.9 MB |
-| 1039 | [其他] Scriptable_1.6.12 | 1.6.12 | 情海网盘 | 8.1 MB |
-| 1040 | [其他] SCRL | 9.67 | AppTesters | 106.4 MB |
-| 1041 | [其他] Send Anywhere | 23.5.1 | Karbin-Store | 42.5 MB |
-| 1042 | [其他] Send Snap | 1.2 | Karbin-Store | 9.1 MB |
-| 1043 | [其他] SeniorsWorkout | 6.4.4 | AppTesters | 337.1 MB |
-| 1044 | [其他] ServerCat 1.7.2解锁订阅 | 1.7.2 | 情海网盘 | 15.5 MB |
-| 1045 | [其他] Shadow Fight 2 | 2.40.5 | Karbin-Store | 125.5 MB |
-| 1046 | [其他] Shadow Fight 3 | 1.40.2 | Karbin-Store | 179.7 MB |
-| 1047 | [其他] Shadow Fight4 | 1.9.32 | Karbin-Store | 151.7 MB |
-| 1048 | [其他] Shadow of the Depth | 1.0.16 | Karbin-Store | 416.6 MB |
-| 1049 | [其他] Shadow Rocket | 2.2.61 | Karbin-Store | 16.9 MB |
-| 1050 | [其他] Shadow War | 1.0.40 | Karbin-Store | 133.5 MB |
-| 1051 | [其他] SHADOWGUN | 1.7.0 | Karbin-Store | 268.1 MB |
-| 1052 | [其他] ShadowLink_4.3.8_仅砸壳 | 4.3.8 | 情海网盘 | 17.4 MB |
-| 1053 | [其他] Shape | 3.34 | AppTesters | 8.7 MB |
-| 1054 | [其他] Shapeyard | 5.35.2 | AppTesters | 94.3 MB |
-| 1055 | [其他] Shapr3D | 26.200.0 | AppTesters | 1.2 GB |
-| 1056 | [其他] Shapy | 10.5.0 | AppTesters | 39.2 MB |
-| 1057 | [其他] SHAREit Pro | 2.8.76 | Karbin-Store | 33.6 MB |
-| 1058 | [其他] ShiftWorkCal | 2025.3.0 | AppTesters | 18.3 MB |
-| 1059 | [其他] Shinobi | 1.2.6 | AppTesters | 63.6 MB |
-| 1060 | [其他] Shoof | 2.0.12 | Karbin-Store | 20.0 MB |
-| 1061 | [其他] ShowMania | 1.0.0 | 情海网盘 | 13.1 MB |
-| 1062 | [其他] SHRED | 6.0.2 | AppTesters | 100.1 MB |
-| 1063 | [其他] SHScan_64_3.8.56 | 3.8.56 | 情海网盘 | 39.8 MB |
-| 1064 | [其他] ShutEye | 3.6.5 | AppTesters | 613.3 MB |
-| 1065 | [其他] Sid Meier's Civilization® VI | 1.4.7 | 酷卡源 | 2.9 GB |
-| 1066 | [其他] SideloadKeychainFix | 1.0 | IttzA7aa | 68.6 KB |
-| 1067 | [其他] SideStore | 0.7.0 | SideStore Team | 29.3 MB |
-| 1068 | [其他] SigStick | 5.32.2 | AppTesters | 56.5 MB |
-| 1069 | [其他] SimpleKFD15 | 1.0.0 | 情海网盘 | 2.4 MB |
-| 1070 | [其他] SimpleKFD_iPad_v104 | 1.0.0 | 情海网盘 | 22.4 MB |
-| 1071 | [其他] SimpleLive_1.4.8 | 1.4.8 | 情海网盘 | 17.4 MB |
-| 1072 | [其他] SimplePi | 4.0.1 | AppTesters | 10.1 MB |
-| 1073 | [其他] simpletimer | 3.23 | AppTesters | 179.2 MB |
-| 1074 | [其他] simpleweather | 3.54 | AppTesters | 222.7 MB |
-| 1075 | [其他] SimplyDraw | 1.28.0 | AppTesters | 58.1 MB |
-| 1076 | [其他] SimplyGuitar | 10.32.2 | AppTesters | 151.6 MB |
-| 1077 | [其他] SimplyPiano | 9.11.11 | AppTesters | 154.4 MB |
-| 1078 | [其他] SimplySing | 3.2.7 | AppTesters | 114.9 MB |
-| 1079 | [其他] SixPack Premium | 1.22.0 | Karbin-Store | 246.2 MB |
-| 1080 | [其他] SixPackAbsAbsWorkout | 1.49.0 | AppTesters | 190.1 MB |
-| 1081 | [其他] SizeSnap | 2.10.0 | Karbin-Store | 19.3 MB |
-| 1082 | [其他] Sketchar | 11.0.1 | AppTesters | 152.7 MB |
-| 1083 | [其他] Sky Gamblers - Storm Raiders 2 | 1.1.5 | Karbin-Store | 1.3 GB |
-| 1084 | [其他] SkyGuide | 13.1.2 | AppTesters | 295.9 MB |
-| 1085 | [其他] Slaughter: The Lost Outpost | 1.3 | Karbin-Store | 709.2 MB |
-| 1086 | [其他] Sleep | 2.7.15 | IttzA7aa | 71.8 MB |
-| 1087 | [其他] SleepCycle | 6.26.470 | AppTesters | 200.9 MB |
-| 1088 | [其他] SleepMonitor | 2.7.6 | AppTesters | 328.3 MB |
-| 1089 | [其他] SleepTown_3.3.8 | 3.3.8 | 情海网盘 | 44.7 MB |
-| 1090 | [其他] Sleepwave | 3.2.22 | AppTesters | 156.4 MB |
-| 1091 | [其他] Sleepzy | 3.46.11 | IttzA7aa | 129.2 MB |
-| 1092 | [其他] SlideShow | 5.6.49 | AppTesters | 116.7 MB |
-| 1093 | [其他] SlideShowMakerPublic | 3.0 | AppTesters | 139.1 MB |
-| 1094 | [其他] Slopes | 2026.21 | AppTesters | 101.5 MB |
-| 1095 | [其他] Smallpdf | 1.53.60 | AppTesters | 103.3 MB |
-| 1096 | [其他] Smart Chat_1.20 | 1.20.0 | 情海网盘 | 79.5 MB |
-| 1097 | [其他] SmartReceipts | 5.13.1 | AppTesters | 135.3 MB |
-| 1098 | [其他] smpro | 5.7 | AppTesters | 270.0 MB |
-| 1099 | [其他] SMPro_5.1_解锁版 | 5.1.0 | 情海网盘 | 252.3 MB |
-| 1100 | [其他] SMPro_5.3 | 5.3.0 | 情海网盘 | 275.9 MB |
-| 1101 | [其他] SMPRO_5.5_破解版 | 5.5.0 | 情海网盘 | 287.3 MB |
-| 1102 | [其他] SnapBG | 2.3.3 | AppTesters | 40.9 MB |
-| 1103 | [其他] Snapcalc | 1.47.10 | IttzA7aa | 42.0 MB |
-| 1104 | [其他] Snapchat_12.73.0.39-1 | 12.73.0 | 情海网盘 | 107.3 MB |
-| 1105 | [其他] SnapCut | 1.1.1 | AppTesters | 234.8 MB |
-| 1106 | [其他] SnapEdit | 6.32 | AppTesters | 144.9 MB |
-| 1107 | [其他] Sniper | 1.12 | Karbin-Store | 583.7 MB |
-| 1108 | [其他] Sniper3D | 4.58.1 | Karbin-Store | 132.4 MB |
-| 1109 | [其他] SnoreLab | 6.6.1 | AppTesters | 171.8 MB |
-| 1110 | [其他] SNOW | 15.5.6 | AppTesters | 177.8 MB |
-| 1111 | [其他] SNOW_12.4.7 | 12.4.7 | 情海网盘 | 103.1 MB |
-| 1112 | [其他] SocialStats | 4.0.0 | AppTesters | 22.2 MB |
-| 1113 | [其他] SODA | 10.5.0 | AppTesters | 173.8 MB |
-| 1114 | [其他] Sofa | 5.5 | AppTesters | 215.0 MB |
-| 1115 | [其他] SofaTime | 7.1.1 | AppTesters | 73.5 MB |
-| 1116 | [其他] SolarWatch | 2026.15 | AppTesters | 49.3 MB |
-| 1117 | [其他] SolidStarts | 3.6.10 | AppTesters | 80.3 MB |
-| 1118 | [其他] SongInfos | 1.35.1 | AppTesters | 20.8 MB |
-| 1119 | [其他] SoundLab | 2.11.7 | AppTesters | 140.2 MB |
-| 1120 | [其他] Soundscape | 9.5.9 | AppTesters | 60.2 MB |
-| 1121 | [其他] Space Survivor | 1.3.8 | Karbin-Store | 160.3 MB |
-| 1122 | [其他] Spark | 3.10.8 | IttzA7aa | 179.7 MB |
-| 1123 | [其他] Speak4Me | 6.2.3 | AppTesters | 81.7 MB |
-| 1124 | [其他] SpeakTranslate | 6.0.64 | AppTesters | 38.3 MB |
-| 1125 | [其他] Spectra | 1.5.6 | Karbin-Store | 33.7 MB |
-| 1126 | [其他] Speedometer | 9.1.3 | AppTesters | 40.0 MB |
-| 1127 | [其他] Speedtest | 7.0.2 | AppTesters | 52.6 MB |
-| 1128 | [其他] Speedtest_5.1.0 | 5.1.0 | 情海网盘 | 58.4 MB |
-| 1129 | [其他] Speedtest_5.2.3_全局去广告 | 5.2.3 | 情海网盘 | 49.4 MB |
-| 1130 | [其他] Spiik | 1.0.111 | AppTesters | 19.7 MB |
-| 1131 | [其他] Splash | 2.1.9 | AppTesters | 210.6 MB |
-| 1132 | [其他] Splice | 4.28.75 | AppTesters | 101.7 MB |
-| 1133 | [其他] Split View | 1.1.147 | Karbin-Store | 14.9 MB |
-| 1134 | [其他] SplitPic | 6.0.3 | Karbin-Store | 42.5 MB |
-| 1135 | [其他] Spoke | 2.4.8 | AppTesters | 133.7 MB |
-| 1136 | [其他] Spool | 1.15 | AppTesters | 63.7 MB |
-| 1137 | [其他] SpotilifeC.v1.2.3_v8.6.42 | 1.2.3 | 情海网盘 | 46.8 MB |
-| 1138 | [其他] SpotilifeC_8.6.42 | 8.6.42 | 情海网盘 | 46.8 MB |
-| 1139 | [其他] Spreadsheets | 1.0.35 | Karbin-Store | 3.7 MB |
-| 1140 | [其他] SquareDude | 1.7 | AppTesters | 22.9 MB |
-| 1141 | [其他] Star Rover-5.3.1 | 5.3.1 | 情海网盘 | 46.0 MB |
-| 1142 | [其他] StatusMagic1.0汉化版 | 1.0.0 | 情海网盘 | 1.2 MB |
-| 1143 | [其他] Stay | 2.9.26 | AppTesters | 38.6 MB |
-| 1144 | [其他] Stellarium | 1.16.1 | AppTesters | 329.1 MB |
-| 1145 | [其他] Stemz | 6.00.07 | AppTesters | 301.5 MB |
-| 1146 | [其他] Steps | 6.1 | AppTesters | 8.4 MB |
-| 1147 | [其他] Steps Beasts_1.1.0 | 1.1.0 | 情海网盘 | 17.5 MB |
-| 1148 | [其他] Steps4Dogs | 1.0.9 | AppTesters | 28.0 MB |
-| 1149 | [其他] StepsApp | 8.11.1 | AppTesters | 219.7 MB |
-| 1150 | [其他] Stepz | 4.10.36 | AppTesters | 28.1 MB |
-| 1151 | [其他] StickmanParty | 2.4.1 | Karbin-Store | 77.6 MB |
-| 1152 | [其他] Stiiitch | 2.3.2 | AppTesters | 37.2 MB |
-| 1153 | [其他] StikNES | 5.2 | StikNES Team | 478.5 KB |
-| 1154 | [其他] Stippl | 2.0.81 | AppTesters | 74.4 MB |
-| 1155 | [其他] Stndrd | 4.1.67 | AppTesters | 95.6 MB |
-| 1156 | [其他] stoic | 2025.49 | AppTesters | 139.5 MB |
-| 1157 | [其他] Storage Cleaner | 2.3.15 | Karbin-Store | 24.5 MB |
-| 1158 | [其他] Store Manager Simualtor | 0.28 | Karbin-Store | 90.2 MB |
-| 1159 | [其他] Story Font | 2.74 | Karbin-Store | 108.8 MB |
-| 1160 | [其他] StoryFont | 3.1.7 | AppTesters | 38.2 MB |
-| 1161 | [其他] Streaks | 11.2.0 | AppTesters | 301.0 MB |
-| 1162 | [其他] Streeme | 2.0.10 | Karbin-Store | 19.6 MB |
-| 1163 | [其他] StressWatch | 3.4.10 | AppTesters | 352.6 MB |
-| 1164 | [其他] StretchingExercises | 1.1.19 | AppTesters | 91.7 MB |
-| 1165 | [其他] Structured | 3.7.2 | Karbin-Store | 0 B |
-| 1166 | [其他] Studio_8.7.1砸壳 | 8.7.1 | 情海网盘 | 65.1 MB |
-| 1167 | [其他] Stumble Guys Hack | 0.78.5 | Karbin-Store | 794.5 MB |
-| 1168 | [其他] Subway Surf | 3.39.0 | Karbin-Store | 153.8 MB |
-| 1169 | [其他] Sumato | 1.6.1 | AppTesters | 26.5 MB |
-| 1170 | [其他] Summarify | 3.12.0 | AppTesters | 22.7 MB |
-| 1171 | [其他] SummaryAI | 2.9.3 | AppTesters | 107.7 MB |
-| 1172 | [其他] Sunlitt | 4.9.8 | AppTesters | 109.9 MB |
-| 1173 | [其他] Super-砸壳 | 1.0.0 | 情海网盘 | 79.7 MB |
-| 1174 | [其他] Super_4.9.1 | 4.9.1 | 情海网盘 | 85.2 MB |
-| 1175 | [其他] superagent | 4.7.9 | AppTesters | 31.3 MB |
-| 1176 | [其他] Superplay | 1.0.31 | IttzA7aa | 41.0 MB |
-| 1177 | [其他] Supershift | 2025.2 | IttzA7aa | 33.9 MB |
-| 1178 | [其他] Suret | 5.5.8 | Karbin-Store | 29.9 MB |
-| 1179 | [其他] Survival Evolved | 2.0.26 | Karbin-Store | 1.7 GB |
-| 1180 | [其他] Swamp Attack 2 | 1.0.69 | Karbin-Store | 173.6 MB |
-| 1181 | [其他] Swift C001APK | 2.3.1 | AsrielXuwu | 10.1 MB |
-| 1182 | [其他] Swiftgram | 11.5.2 | Karbin-Store | 61.1 MB |
-| 1183 | [其他] SwiftyCompiler | 9.19 | AppTesters | 31.1 MB |
-| 1184 | [其他] Swipe Guru | 2.2 | Karbin-Store | 34.3 MB |
-| 1185 | [其他] SwipeMix | 2.14.0 | AppTesters | 75.0 MB |
-| 1186 | [其他] swipewipe | 3.5.6 | AppTesters | 110.4 MB |
-| 1187 | [其他] Swipt | 0.1.0 | nekohasekai | 62.6 MB |
+| 253 | [其他] CoolapkDesktop | 1.50.0 | coolapk-desktop | 8.9 MB |
+| 254 | [其他] Copy Text On Screen | 1.2.4 | Karbin-Store | 24.3 MB |
+| 255 | [其他] Copy_1.2.3 | 1.2.3 | 情海网盘 | 24.7 MB |
+| 256 | [其他] Countdown | 1.6 | neoarz | 703.1 KB |
+| 257 | [其他] Cowabunga | 10.3.2 | Leminlimez | 15.5 MB |
+| 258 | [其他] Cowabunga_奶牛_10.3.2 | 10.3.2 | 情海网盘 | 15.8 MB |
+| 259 | [其他] CPU Dasher | 1.0.0 | 情海网盘 | 15.0 MB |
+| 260 | [其他] CPU Dasher 2.6.2 解锁VIP | 2.6.2 | 情海网盘 | 4.3 MB |
+| 261 | [其他] CPU Dasher Pro_2.7.1 | 2.7.1 | 情海网盘 | 19.8 MB |
+| 262 | [其他] CPU Dasher_2.5.6 | 2.5.6 | 情海网盘 | 12.1 MB |
+| 263 | [其他] CPU Dasher_2.7.5_内购破解 | 2.7.5 | 情海网盘 | 13.4 MB |
+| 264 | [其他] CPU Max_1.1.110 | 1.1.110 | 情海网盘 | 7.1 MB |
+| 265 | [其他] CPU-X1.6.1解锁专业版跑分软件 | 1.6.1 | 情海网盘 | 778.8 KB |
+| 266 | [其他] CPU-X_1.6.4 | 1.6.4 | 情海网盘 | 17.7 MB |
+| 267 | [其他] Cross DJ Pro_4.0.2 | 4.0.2 | 情海网盘 | 33.0 MB |
+| 268 | [其他] Crsel | 1.6.8 | AppTesters | 111.3 MB |
+| 269 | [其他] Cubasis3 | 3.8.2 | AppTesters | 824.2 MB |
+| 270 | [其他] Cure | 2.2 | AppTesters | 158.4 MB |
+| 271 | [其他] Cute Cut Pro | 1.0 | IttzA7aa | 0 B |
+| 272 | [其他] CuteCut Pro | 2.3 | Karbin-Store | 154.8 MB |
+| 273 | [其他] CuteWeather | 6.0.1 | AppTesters | 749.2 MB |
+| 274 | [其他] CUTPro | 2.3.17 | Karbin-Store | 139.9 MB |
+| 275 | [其他] daisy_1.0.0_砸壳 | 1.0.0 | 情海网盘 | 17.3 MB |
+| 276 | [其他] Dancebit | 2.78 | AppTesters | 182.8 MB |
+| 277 | [其他] Darkroom | 7.1.7 | AppTesters | 303.5 MB |
+| 278 | [其他] DarkSurvival | 2.5.0 | Karbin-Store | 180.4 MB |
+| 279 | [其他] DaVinci | 5.0.12 | AppTesters | 101.0 MB |
+| 280 | [其他] Daygram | 5.4.4 | AppTesters | 27.9 MB |
+| 281 | [其他] DayOne | 2026.8 | AppTesters | 80.4 MB |
+| 282 | [其他] Dazz | 2.18 | AppTesters | 117.6 MB |
+| 283 | [其他] DBLEGENDS | 6.16.0 | AppTesters | 152.5 MB |
+| 284 | [其他] Dead Raid Zombie | 1.18.0 | Karbin-Store | 185.1 MB |
+| 285 | [其他] Dehancer | 7.3 | AppTesters | 188.9 MB |
+| 286 | [其他] Delta Roblox | 2.654.464 | Karbin-Store | 168.9 MB |
+| 287 | [其他] delta.1.4rc_Feng汉化版 | 1.4.0 | 情海网盘 | 44.2 MB |
+| 288 | [其他] DesignLab | 5.57.6 | AppTesters | 110.6 MB |
+| 289 | [其他] Detail | 6.1.2 | AppTesters | 211.6 MB |
+| 290 | [其他] DeviceMonitor | 27.0.1 | AppTesters | 93.6 MB |
+| 291 | [其他] DiamondFinder | 9.2.7 | AppTesters | 60.8 MB |
+| 292 | [其他] Dict Plus | 5.8.17 | Karbin-Store | 64.3 MB |
+| 293 | [其他] Dictionary | 16.8.1 | AppTesters | 52.0 MB |
+| 294 | [其他] DictionaryAir | 2026.11.6 | AppTesters | 64.6 MB |
+| 295 | [其他] djay | 5.6.4 | AppTesters | 177.0 MB |
+| 296 | [其他] Djay Pro | 1.0 | IttzA7aa | 0 B |
+| 297 | [其他] djay_5.0.3 | 5.0.3 | 情海网盘 | 150.7 MB |
+| 298 | [其他] DJDrumPad | 1.0 | AppTesters | 44.2 MB |
+| 299 | [其他] DJ多多_3.8.0 | 3.8.0 | 情海网盘 | 17.7 MB |
+| 300 | [其他] DJ多多_3.8.6_破解版 | 3.8.6 | 情海网盘 | 20.9 MB |
+| 301 | [其他] DJ多多_3.9.0_破解版 | 3.9.0 | 情海网盘 | 19.9 MB |
+| 302 | [其他] DJ多多_4.0.0_破解版 | 4.0.0 | 情海网盘 | 21.8 MB |
+| 303 | [其他] DJ多多_4.0.2_破解版 | 4.0.2 | 情海网盘 | 22.1 MB |
+| 304 | [其他] DJ多多_4.0.4_破解版 | 4.0.4 | 情海网盘 | 22.8 MB |
+| 305 | [其他] DJ多多_4.0.6_破解版 | 4.0.6 | 情海网盘 | 23.5 MB |
+| 306 | [其他] DLS24 | 11.250 | Karbin-Store | 533.4 MB |
+| 307 | [其他] DoCast | 5.7 | AppTesters | 20.4 MB |
+| 308 | [其他] Docktransparent_0.2_透明Dock栏 | 0.2.0 | 情海网盘 | 608.6 KB |
+| 309 | [其他] Documents | 8.23.2 | AppTesters | 333.8 MB |
+| 310 | [其他] Documents Pro破解版 | 1.0.0 | 情海网盘 | 17.8 MB |
+| 311 | [其他] Documents-FileManager | 8.14.6 | Karbin-Store | 125.0 MB |
+| 312 | [其他] Documents_8.10.2 | 8.10.2 | 情海网盘 | 138.5 MB |
+| 313 | [其他] Dopamine | 3.0.13 | opa334 | 52.9 MB |
+| 314 | [其他] Doppler | 3.2 | AppTesters | 15.4 MB |
+| 315 | [其他] DoubleTake | 3.1.2 | AppTesters | 35.2 MB |
+| 316 | [其他] DouDuo | 2.1.1 | 81199000 | 21.1 MB |
+| 317 | [其他] dp | 1.11.1 | AppTesters | 275.4 MB |
+| 318 | [其他] Dr.Kegel | 2.53.1 | IttzA7aa | 182.6 MB |
+| 319 | [其他] Drafts | 55.0.2 | AppTesters | 49.3 MB |
+| 320 | [其他] DrawGesturesFigureDrawing | 7.3.3 | AppTesters | 47.6 MB |
+| 321 | [其他] DreamLeague | 6.13 | Karbin-Store | 349.2 MB |
+| 322 | [其他] Driving Zone | 40.1 | Karbin-Store | 173.7 MB |
+| 323 | [其他] Drops | 39.9 | AppTesters | 102.6 MB |
+| 324 | [其他] Dropshare | 3.69 | AppTesters | 71.1 MB |
+| 325 | [其他] DtdSounds | 2.6 | AppTesters | 179.7 MB |
+| 326 | [其他] Du Recorder | 1.7.5 | Karbin-Store | 70.3 MB |
+| 327 | [其他] duet | 3.3.1 | AppTesters | 41.3 MB |
+| 328 | [其他] Duolingo | 7.150.1 | AppTesters | 203.9 MB |
+| 329 | [其他] Dylix | 1.1.4 | yangokok886 | 99.0 MB |
+| 330 | [其他] Dynamic Notch | 2.9.13 | Karbin-Store | 164.1 MB |
+| 331 | [其他] Dynamic Wallpapers | 2.3 | Karbin-Store | 8.7 MB |
+| 332 | [其他] DynamicLyrics | 2.0.9 | AppTesters | 28.0 MB |
+| 333 | [其他] Earthquake Network | 5.8.2 | Karbin-Store | 4.9 MB |
+| 334 | [其他] EasyAnatomy3D | 5.40.0 | AppTesters | 1.3 GB |
+| 335 | [其他] Eavtenture | 1.26.1 | Karbin-Store | 106.2 MB |
+| 336 | [其他] Eden | 5.1.8 | AppTesters | 135.4 MB |
+| 337 | [其他] Edith | 2.4.21 | AppTesters | 447.8 MB |
+| 338 | [其他] edjingMix | 9.4.10 | AppTesters | 206.9 MB |
+| 339 | [其他] ELFKS_1.1.2 | 1.1.2 | 情海网盘 | 5.2 MB |
+| 340 | [其他] Emby Pro_2.0.2 | 2.0.2 | 情海网盘 | 40.2 MB |
+| 341 | [其他] emo_2.2.3-1 | 2.2.3 | 情海网盘 | 23.1 MB |
+| 342 | [其他] Encode | 6.23.0 | AppTesters | 44.4 MB |
+| 343 | [其他] Endel | 4.49.343 | AppTesters | 174.4 MB |
+| 344 | [其他] Enki | 2.40.18 | AppTesters | 22.2 MB |
+| 345 | [其他] Enki: Learn Coding/Programming | 2.36.10 | Karbin-Store | 9.7 MB |
+| 346 | [其他] EPIK | 7.5.20 | AppTesters | 174.4 MB |
+| 347 | [其他] Erosion | 1.0.8 | jailbreakdotparty | 6.8 MB |
+| 348 | [其他] EscapeOS | 0.3.2 | pwnapplehat | 7.3 MB |
+| 349 | [其他] ESign | 5.0.2 | esign.yyyue.xyz | 7.2 MB |
+| 350 | [其他] Euforia | 1.2.16 | AppTesters | 58.2 MB |
+| 351 | [其他] EverMerge | 1.57.1 | Karbin-Store | 146.0 MB |
+| 352 | [其他] Everpix_4.4.1 | 4.4.1 | 情海网盘 | 28.2 MB |
+| 353 | [其他] Evertag | 4.4 | AppTesters | 64.3 MB |
+| 354 | [其他] Evoday | 2025.19 | AppTesters | 24.2 MB |
+| 355 | [其他] ExtensionFix | 1.0 | IttzA7aa | 2.9 MB |
+| 356 | [其他] FaceApp Pro | 11.4.0 | Karbin-Store | 17.9 MB |
+| 357 | [其他] Facelab | 2.96 | AppTesters | 372.6 MB |
+| 358 | [其他] Facer | 6.2.46 | AppTesters | 158.4 MB |
+| 359 | [其他] Facetune | 26.41 | AppTesters | 407.4 MB |
+| 360 | [其他] Faceu激萌_6.6.0 | 6.6.0 | 情海网盘 | 85.4 MB |
+| 361 | [其他] Fade It_6.0.1 | 6.0.1 | 情海网盘 | 190.9 MB |
+| 362 | [其他] Fake Notifications | 2.3 | Karbin-Store | 66.2 MB |
+| 363 | [其他] Faker2 | 1.6 | AppTesters | 46.7 MB |
+| 364 | [其他] Falou | 0.0.390 | AppTesters | 105.6 MB |
+| 365 | [其他] Family Farm Tycoon | 3.1 | Karbin-Store | 155.1 MB |
+| 366 | [其他] Faraway Galactic Escape | 1.0.5868 | Karbin-Store | 90.5 MB |
+| 367 | [其他] Fasting Tracker | 1.8.9 | Karbin-Store | 156.4 MB |
+| 368 | [其他] FB | 1.11.0 | AppTesters | 21.9 MB |
+| 369 | [其他] FCM25 | 1.1.1 | Karbin-Store | 211.2 MB |
+| 370 | [其他] FELFishEyeLens | 2.1.8 | AppTesters | 72.3 MB |
+| 371 | [其他] fGet | 1.7.4 | AppTesters | 18.9 MB |
+| 372 | [其他] fGet - File Manager & Browser | 1.5.19 | Karbin-Store | 11.4 MB |
+| 373 | [其他] FileConverter | 24.2.4 | AppTesters | 34.6 MB |
+| 374 | [其他] FileGet_1.0.2 | 1.0.2 | 情海网盘 | 42.5 MB |
+| 375 | [其他] FileSwitcherPro_2.4_多功能 | 2.4.0 | 情海网盘 | 3.0 MB |
+| 376 | [其他] FilmCamPublic | 1.0.8 | AppTesters | 66.9 MB |
+| 377 | [其他] FilmicPro | 7.5.35 | AppTesters | 140.5 MB |
+| 378 | [其他] Filmigo | 3.0.20 | Karbin-Store | 126.3 MB |
+| 379 | [其他] Filmly_99.0.0 | 99.0.0 | 情海网盘 | 90.5 MB |
+| 380 | [其他] Filtru | 4.5.1 | AppTesters | 77.9 MB |
+| 381 | [其他] Filza-wq | 4.0 | MchinaMd57764 | 12.8 MB |
+| 382 | [其他] Filza_3.9 破解版 | 3.9.0 | 情海网盘 | 15.3 MB |
+| 383 | [其他] Filza_4.0_完整版_16.1.2 | 4.0.0 | 情海网盘 | 8.9 MB |
+| 384 | [其他] Filza_NoURLScheme_4.0.0 | 4.0.0 | 情海网盘 | 13.3 MB |
+| 385 | [其他] FindAir | 2026.11.11 | AppTesters | 65.1 MB |
+| 386 | [其他] Fineyo | 3.8.8 | AppTesters | 20.1 MB |
+| 387 | [其他] Fing | 12.13.6 | AppTesters | 194.8 MB |
+| 388 | [其他] Fishbrain | 9.54.0 | AppTesters | 89.4 MB |
+| 389 | [其他] Fishdom | 8.6.4 | Karbin-Store | 147.0 MB |
+| 390 | [其他] FishingPoints | 3.0.2 | AppTesters | 101.1 MB |
+| 391 | [其他] FitbittoAppleHealth | 3.3.0 | AppTesters | 42.8 MB |
+| 392 | [其他] Fitbod | 8.18.0 | AppTesters | 78.3 MB |
+| 393 | [其他] Fitia | 25.4.3 | AppTesters | 117.7 MB |
+| 394 | [其他] FitnessAI | 26.1 | AppTesters | 102.9 MB |
+| 395 | [其他] FitnessCoach | 2.13.4 | AppTesters | 158.2 MB |
+| 396 | [其他] FitNotes | 19 | AppTesters | 12.3 MB |
+| 397 | [其他] FiveCents | 8.4 | AppTesters | 4.6 MB |
+| 398 | [其他] Flacbox | 7.8 | AppTesters | 83.5 MB |
+| 399 | [其他] Flappy Bird | 4.3 | Brandon Plank | 2.0 MB |
+| 400 | [其他] Flashtex | 2.1.1 | AppTesters | 34.8 MB |
+| 401 | [其他] Flightradar24 | 11.16.0 | AppTesters | 228.0 MB |
+| 402 | [其他] Flightradar24_9.15.0 | 9.15.0 | 情海网盘 | 141.1 MB |
+| 403 | [其他] FlightTracker | 8.8.7 | AppTesters | 117.3 MB |
+| 404 | [其他] flipclock | 6.21 | AppTesters | 34.9 MB |
+| 405 | [其他] Flitsmeister | 14.14 | AppTesters | 102.8 MB |
+| 406 | [其他] FLMC | 2.0.1 | AppTesters | 186.4 MB |
+| 407 | [其他] Flo | 9.106.0 | AppTesters | 137.2 MB |
+| 408 | [其他] Float | 3.6.6 | AppTesters | 51.8 MB |
+| 409 | [其他] Flow | 4.8.0 | AppTesters | 18.5 MB |
+| 410 | [其他] FLStudioMobile | 4.10.1 | AppTesters | 354.5 MB |
+| 411 | [其他] FLTR | 4.22.1 | AppTesters | 108.7 MB |
+| 412 | [其他] Focos | 2.11.38 | AppTesters | 314.0 MB |
+| 413 | [其他] FocosLive | 1.6.3 | IttzA7aa | 143.0 MB |
+| 414 | [其他] Focos破解_2.5.5 | 2.5.5 | 情海网盘 | 230.6 MB |
+| 415 | [其他] FocusKeeper | 4.1.4 | AppTesters | 374.2 MB |
+| 416 | [其他] FocusTomato | 6.0.6 | AppTesters | 92.4 MB |
+| 417 | [其他] Focus游览器 | 1.0.0 | 情海网盘 | 10.8 MB |
+| 418 | [其他] Font For iPhone | 1.4.15 | Karbin-Store | 46.2 MB |
+| 419 | [其他] Fonts | 8.4.57 | AppTesters | 64.7 MB |
+| 420 | [其他] Foodie | 8.5.11 | AppTesters | 128.1 MB |
+| 421 | [其他] Foodie_5.4.3 | 5.4.3 | 情海网盘 | 73.9 MB |
+| 422 | [其他] ForeFlight | 17.7.4 | AppTesters | 175.0 MB |
+| 423 | [其他] Forest_4.68.3 | 4.68.3 | 情海网盘 | 123.3 MB |
+| 424 | [其他] Forest_4.72.0_摆脱低头族 | 4.72.0 | 情海网盘 | 166.7 MB |
+| 425 | [其他] foriOS | 13.4 | AppTesters | 41.6 MB |
+| 426 | [其他] Fortnite | 33.10 | IttzA7aa | 217.2 MB |
+| 427 | [其他] FotMob | 1237.0 | AppTesters | 56.4 MB |
+| 428 | [其他] FRAG | 4.4.1 | Karbin-Store | 177.5 MB |
+| 429 | [其他] FrameGrabber | 1.6.3 | IttzA7aa | 32.2 MB |
+| 430 | [其他] FreeFire | 1.108.1 | Karbin-Store | 511.9 MB |
+| 431 | [其他] FRZYSPORT | 1.5 | AppTesters | 15.9 MB |
+| 432 | [其他] FujiXWeekly | 1.18.0 | AppTesters | 21.9 MB |
+| 433 | [其他] FunChat_1.0.2 | 1.0.2 | 情海网盘 | 17.9 MB |
+| 434 | [其他] GALATEA | 14.13.1 | AppTesters | 79.2 MB |
+| 435 | [其他] Galaxiga | 25.20 | Karbin-Store | 203.1 MB |
+| 436 | [其他] GBox_4.5.2 | 4.5.2 | 情海网盘 | 3.6 MB |
+| 437 | [其他] Gear Browser | 6.15.2 | Karbin-Store | 18.2 MB |
+| 438 | [其他] GemAI Chat Assistant | 2.0.2 | Karbin-Store | 34.4 MB |
+| 439 | [其他] Genie | 7.7.1 | IttzA7aa | 63.0 MB |
+| 440 | [其他] Genie_6.0.0 | 6.0.0 | 情海网盘 | 55.2 MB |
+| 441 | [其他] Genie_6.1.0 | 6.1.0 | 情海网盘 | 54.3 MB |
+| 442 | [其他] GeniusScan | 8.6.2 | AppTesters | 50.8 MB |
+| 443 | [其他] GentlerStreak | 6.0.2 | AppTesters | 235.5 MB |
+| 444 | [其他] Geranium | 1.1.3 | 酷卡源 | 5.8 MB |
+| 445 | [其他] Getting Over it | 1.93 | Karbin-Store | 130.9 MB |
+| 446 | [其他] Ghost Remote | 1.6.43 | OwnGoal Studio | 7.0 MB |
+| 447 | [其他] GIF Maker | 1.1.260 | Karbin-Store | 11.8 MB |
+| 448 | [其他] GigaBody | 0.86.1 | AppTesters | 72.6 MB |
+| 449 | [其他] Glitch | 2.75 | AppTesters | 130.4 MB |
+| 450 | [其他] GlobalRefresh | 1.1.2 | Yoroin | 7.5 MB |
+| 451 | [其他] GlowUp | 4.3.0 | AppTesters | 183.0 MB |
+| 452 | [其他] GoBa Pro | 1.9.5 | 酷卡源 | 1.8 MB |
+| 453 | [其他] Going Balls | 1.2.4 | Karbin-Store | 179.9 MB |
+| 454 | [其他] Good Pizza | 5.13.1 | Karbin-Store | 211.3 MB |
+| 455 | [其他] Gopeed_1.5.3_纯净无弹窗 | 1.5.3 | 情海网盘 | 82.3 MB |
+| 456 | [其他] GOWOD | 5.12.1 | AppTesters | 63.5 MB |
+| 457 | [其他] GPTalk | 1.9.3 | AppTesters | 91.7 MB |
+| 458 | [其他] Grand Theft Auto: San Andreas | 2.2.18 | Karbin-Store | 1.8 GB |
+| 459 | [其他] Grand Truck Simulator 2 | 1.0.34 | Karbin-Store | 140.7 MB |
+| 460 | [其他] Gratitude | 5.3.2 | AppTesters | 42.5 MB |
+| 461 | [其他] GREC | 4.7.6 | AppTesters | 25.3 MB |
+| 462 | [其他] Grit | 5.2.0 | AppTesters | 80.3 MB |
+| 463 | [其他] Gronda | 8.2.3 | AppTesters | 48.4 MB |
+| 464 | [其他] Gronk | 3.5 | AppTesters | 39.4 MB |
+| 465 | [其他] GrowIt | 1.36 | AppTesters | 51.0 MB |
+| 466 | [其他] GrowMe | 1.5.0 | AppTesters | 159.9 MB |
+| 467 | [其他] GTA III | 1.72.429 | Karbin-Store | 1.4 GB |
+| 468 | [其他] GTA Kurdish | 2.2.17 | KaraStore | 286.3 MB |
+| 469 | [其他] GTA San Andreas | 2.2.20 | Karbin-Store | 175.5 MB |
+| 470 | [其他] GTA Vic City | 1.5.6 | Karbin-Store | 1.4 GB |
+| 471 | [其他] GTA: III | 1.0 | IttzA7aa | 0 B |
+| 472 | [其他] GTA: Kurdish | 1.0 | IttzA7aa | 0 B |
+| 473 | [其他] GTA: SA | 2.2.18 | Karbin-Store | 1.7 GB |
+| 474 | [其他] GTA: San Andreas | 1.0 | IttzA7aa | 0 B |
+| 475 | [其他] GTA: Vice City | 1.0 | IttzA7aa | 0 B |
+| 476 | [其他] Guardian War - Thinhkk | 0.2.532 | Karbin-Store | 142.2 MB |
+| 477 | [其他] Guns Up | 1.13.0 | Karbin-Store | 286.3 MB |
+| 478 | [其他] Guru Maps Pro | 5.7.0 | Karbin-Store | 56.6 MB |
+| 479 | [其他] Guru Maps Pro_5.4.6 | 5.4.6 | 情海网盘 | 54.0 MB |
+| 480 | [其他] Guru Maps Pro_5.5.0 | 5.5.0 | 情海网盘 | 51.4 MB |
+| 481 | [其他] GymStreak | 6.2.4 | AppTesters | 85.6 MB |
+| 482 | [其他] GymWorkout | 1.3.7 | AppTesters | 58.9 MB |
+| 483 | [其他] H3C Memory_3.4.1 | 3.4.1 | 情海网盘 | 42.2 MB |
+| 484 | [其他] H3C魔术家_5.3.2 | 5.3.2 | 情海网盘 | 20.4 MB |
+| 485 | [其他] HabitKit | 1.19.4 | AppTesters | 102.3 MB |
+| 486 | [其他] Habits | 3.38 | AppTesters | 237.3 MB |
+| 487 | [其他] Hajwala Drifter | 1.2.49 | Karbin-Store | 577.3 MB |
+| 488 | [其他] Halide | 3.4.1 | AppTesters | 83.9 MB |
+| 489 | [其他] HappyScale | 2026.9.2 | AppTesters | 41.2 MB |
+| 490 | [其他] HdoPlay-1-0-2-JKCrack | 1.0.0 | 情海网盘 | 8.2 MB |
+| 491 | [其他] Headway | 380.5 | AppTesters | 264.5 MB |
+| 492 | [其他] HearBoost | 3.0 | IttzA7aa | 28.4 MB |
+| 493 | [其他] Heartify | 2.4.9 | AppTesters | 196.0 MB |
+| 494 | [其他] HeavyBagPro | 2.6.8 | AppTesters | 28.6 MB |
+| 495 | [其他] HelloAI | 2026.11.9 | AppTesters | 63.4 MB |
+| 496 | [其他] Henge | 0.3.0 | Leviidev | 8.6 MB |
+| 497 | [其他] HermesEnabler | 1.0 | pookjw | 942.4 KB |
+| 498 | [其他] Hero Adventure | 0.66.0 | Karbin-Store | 300.9 MB |
+| 499 | [其他] HeroesVsHordes | 1.51.0 | Karbin-Store | 445.0 MB |
+| 500 | [其他] Hevy | 3.4.0 | AppTesters | 145.7 MB |
+| 501 | [其他] HeyJapan | 2.3.11 | AppTesters | 162.1 MB |
+| 502 | [其他] Hiddify Next_0.13.6 | 0.13.6 | 情海网盘 | 46.3 MB |
+| 503 | [其他] Hiii | 2.3.1 | AppTesters | 125.3 MB |
+| 504 | [其他] HiiKER | 26.1.16 | AppTesters | 108.6 MB |
+| 505 | [其他] Homeworkouts | 1.55.0 | AppTesters | 183.9 MB |
+| 506 | [其他] HTTP Catcher_2.8.0网球破解VIP版 | 2.8.0 | 情海网盘 | 8.4 MB |
+| 507 | [其他] Huckleberry | 0.9.283 | AppTesters | 55.7 MB |
+| 508 | [其他] Human Anatomy Atlas 2025 | 0.05 | Karbin-Store | 703.6 MB |
+| 509 | [其他] iAWriter | 7.3.4 | AppTesters | 28.0 MB |
+| 510 | [其他] ibis Paint X | 12.1.2 | Karbin-Store | 37.4 MB |
+| 511 | [其他] ibisPaint X_爱笔思画 | 1.0.0 | 情海网盘 | 37.8 MB |
+| 512 | [其他] IbispaintX | 12.1.7 | Karbin-Store | 36.5 MB |
+| 513 | [其他] iBox_1.0.2 | 1.0.2 | 情海网盘 | 40.4 MB |
+| 514 | [其他] iBox_2.0.0 | 2.0.0 | 情海网盘 | 57.4 MB |
+| 515 | [其他] iBox_2.0.5 | 2.0.5 | 情海网盘 | 60.5 MB |
+| 516 | [其他] iBox_2.0.8 | 2.0.8 | 情海网盘 | 67.7 MB |
+| 517 | [其他] iBox_2.0.9 | 2.0.9 | 情海网盘 | 64.5 MB |
+| 518 | [其他] iBox_2.1.1 | 2.1.1 | 情海网盘 | 71.4 MB |
+| 519 | [其他] iBox_2.1.2 | 2.1.2 | 情海网盘 | 70.7 MB |
+| 520 | [其他] iBox_2.1.3 | 2.1.3 | 情海网盘 | 66.2 MB |
+| 521 | [其他] iBox_2.1.4 | 2.1.4 | 情海网盘 | 66.8 MB |
+| 522 | [其他] iBox_2.1.5 | 2.1.5 | 情海网盘 | 66.7 MB |
+| 523 | [其他] iBox_2.1.7 | 2.1.7 | 情海网盘 | 67.3 MB |
+| 524 | [其他] iBox_2.1.8 | 2.1.8 | 情海网盘 | 67.2 MB |
+| 525 | [其他] ID Photo Maker | 1.0.126 | Karbin-Store | 6.1 MB |
+| 526 | [其他] iFonts | 1.4 | Karbin-Store | 31.1 MB |
+| 527 | [其他] iHour | 7.6.1 | 酷卡源 | 142.3 MB |
+| 528 | [其他] Illustrator | 3.0.10 | AppTesters | 456.3 MB |
+| 529 | [其他] iLovePDF | 4.4.0 | AppTesters | 132.1 MB |
+| 530 | [其他] ImageSearch | 8.2 | Karbin-Store | 9.1 MB |
+| 531 | [其他] ImageSize | 14.9 | Karbin-Store | 154.5 MB |
+| 532 | [其他] Imagine Ai Art Generato | 2.2.1 | Karbin-Store | 55.0 MB |
+| 533 | [其他] ImagineArt | 3.2.0 | AppTesters | 90.1 MB |
+| 534 | [其他] iMe Ai | 11.0 | Karbin-Store | 110.3 MB |
+| 535 | [其他] imgplay_6.3.2 | 6.3.2 | 情海网盘 | 95.2 MB |
+| 536 | [其他] iMovie Old | 1.0 | IttzA7aa | 0 B |
+| 537 | [其他] Imprint | 5.0.7 | AppTesters | 101.7 MB |
+| 538 | [其他] Impulse | 1.48.2 | AppTesters | 116.9 MB |
+| 539 | [其他] InCollage | 2.2.81 | AppTesters | 98.1 MB |
+| 540 | [其他] Infantry Attack | 28.4 | Karbin-Store | 230.7 MB |
+| 541 | [其他] Infinitr Tanks | 1.0.9 | Karbin-Store | 1.1 GB |
+| 542 | [其他] Infuse | 8.5.11 | AppTesters | 97.7 MB |
+| 543 | [其他] Infuse Pro 7.5.6 砸壳破解版 | 7.5.6 | 情海网盘 | 40.0 MB |
+| 544 | [其他] Infuse7.6.2会员破解 | 7.6.2 | 情海网盘 | 39.3 MB |
+| 545 | [其他] Infuse7.6.4Pro解锁会员 | 7.6.4 | 情海网盘 | 39.4 MB |
+| 546 | [其他] Infuse7.6.6解锁会员 | 7.6.6 | 情海网盘 | 39.5 MB |
+| 547 | [其他] Infuse7.7.2解锁Pro | 7.7.2 | 情海网盘 | 39.8 MB |
+| 548 | [其他] Infuse_7.4.10_破解 | 7.4.10 | 情海网盘 | 39.4 MB |
+| 549 | [其他] Infuse_7.4.5 Pro | 7.4.5 | 情海网盘 | 38.8 MB |
+| 550 | [其他] Infuse_7.4.5_砸壳 | 7.4.5 | 情海网盘 | 38.8 MB |
+| 551 | [其他] Infuse_7.5.5_Plus增强 | 7.5.5 | 情海网盘 | 39.0 MB |
+| 552 | [其他] Infuse_7.6 | 7.6.0 | 情海网盘 | 43.4 MB |
+| 553 | [其他] Infuse_7.7 | 7.7.0 | 情海网盘 | 42.1 MB |
+| 554 | [其他] Infuse_7.7.7_解锁会员 | 7.7.7 | 情海网盘 | 42.5 MB |
+| 555 | [其他] Infuse_TF_7.6 | 7.6.0 | 情海网盘 | 37.5 MB |
+| 556 | [其他] infusePro7.7解锁会员 | 7.7.0 | 情海网盘 | 39.7 MB |
+| 557 | [其他] Inktica | 1.50.133 | AppTesters | 17.3 MB |
+| 558 | [其他] InOut | 4.2 | AppTesters | 7.0 MB |
+| 559 | [其他] Inpreview | 7.1.0 | AppTesters | 128.7 MB |
+| 560 | [其他] InShot | 2.1.0 | AppTesters | 165.4 MB |
+| 561 | [其他] INSIDE | 1.1.10 | Karbin-Store | 598.6 MB |
+| 562 | [其他] Instant | 1.7.217 | Karbin-Store | 12.4 MB |
+| 563 | [其他] Instories | 5.110.0 | AppTesters | 162.1 MB |
+| 564 | [其他] Instories_5.41.0平面设计 | 5.41.0 | 情海网盘 | 191.5 MB |
+| 565 | [其他] Instories_5.47.1 | 5.47.1 | 情海网盘 | 196.3 MB |
+| 566 | [其他] intoLive | 4.3.5 | AppTesters | 129.4 MB |
+| 567 | [其他] Investing.com | 6.50.0 | IttzA7aa | 132.8 MB |
+| 568 | [其他] InvoiceSimple | 5.9.4 | AppTesters | 65.4 MB |
+| 569 | [其他] ios逆向教程 | 1.0.0 | 情海网盘 | 226.7 MB |
+| 570 | [其他] IPA多开器 | 1.0.0 | 情海网盘 | 2.3 MB |
+| 571 | [其他] IPA提取器 | 1.0.0 | 情海网盘 | 880.7 KB |
+| 572 | [其他] IPA提取器_1.0 | 1.0.0 | 情海网盘 | 1.6 MB |
+| 573 | [其他] IPA提取器_2.0.1 | 2.0.1 | 情海网盘 | 1.3 MB |
+| 574 | [其他] iPogo | 1.0 | IttzA7aa | 0 B |
+| 575 | [其他] iRAM+ | 1.3.1 | NexSideloading | 4.4 MB |
+| 576 | [其他] iRetouch | 2.15 | AppTesters | 228.9 MB |
+| 577 | [其他] Iridium_1.2_全权限砸壳 | 1.2.0 | 情海网盘 | 6.8 MB |
+| 578 | [其他] Ironotes | 1.181 | AppTesters | 61.6 MB |
+| 579 | [其他] iScreen | 5.1.40 | AppTesters | 350.1 MB |
+| 580 | [其他] iSH-1.3.2 | 1.3.2 | 情海网盘 | 3.6 MB |
+| 581 | [其他] iSilo_6.20_去广告 | 6.20.0 | 情海网盘 | 3.0 MB |
+| 582 | [其他] island + Charging | 3.7.7 | Karbin-Store | 66.9 MB |
+| 583 | [其他] ism | 7.53.0 | AppTesters | 138.2 MB |
+| 584 | [其他] iSpooer Pro | 1.0 | IttzA7aa | 0 B |
+| 585 | [其他] iSTB | 1.29.3 | AppTesters | 38.9 MB |
+| 586 | [其他] iSTB_1.25.2 | 1.25.2 | 情海网盘 | 27.9 MB |
+| 587 | [其他] iTranslate | 17.4.77 | AppTesters | 98.4 MB |
+| 588 | [其他] iTranslatePro | 17.4.2 | Karbin-Store | 91.1 MB |
+| 589 | [其他] iVatar | 1.1.9 | Karbin-Store | 68.9 MB |
+| 590 | [其他] i茅台_1.2.11 | 1.2.11 | 情海网盘 | 24.3 MB |
+| 591 | [其他] i茅台_1.6.0 | 1.6.0 | 情海网盘 | 35.8 MB |
+| 592 | [其他] i茅台_1.6.2_内置连点器 | 1.6.2 | 情海网盘 | 36.5 MB |
+| 593 | [其他] i茅台_1.7.1_内置连点器 | 1.7.1 | 情海网盘 | 29.7 MB |
+| 594 | [其他] Jawaker | 27.8.7 | Karbin-Store | 179.5 MB |
+| 595 | [其他] JournalCircle | 3.1.1 | AppTesters | 11.9 MB |
+| 596 | [其他] JSBox_2.31.0破解vip版 | 2.31.0 | 情海网盘 | 73.1 MB |
+| 597 | [其他] JSCodePad | 1.11.3 | AppTesters | 56.5 MB |
+| 598 | [其他] JunoPublic | 3.7.0 | AppTesters | 189.4 MB |
+| 599 | [其他] kalumad_3.0.7 | 3.0.7 | 情海网盘 | 35.3 MB |
+| 600 | [其他] Kanji | 1.5.20 | AppTesters | 48.1 MB |
+| 601 | [其他] Karteto | 0.7.0 | AppTesters | 37.9 MB |
+| 602 | [其他] Keep-VIP_9.9.9破解版 | 9.9.9 | 情海网盘 | 422.5 MB |
+| 603 | [其他] KegelExercises | 1.0.13 | AppTesters | 133.9 MB |
+| 604 | [其他] Ketoapp | 10.1 | AppTesters | 74.6 MB |
+| 605 | [其他] Keyboard GPT | 1.22 | Karbin-Store | 85.6 MB |
+| 606 | [其他] KeyLifts | 5.19.6 | AppTesters | 28.9 MB |
+| 607 | [其他] KFDFilza_1.0(16.2-16.5自签) | 1.0.0 | 情海网盘 | 171.5 KB |
+| 608 | [其他] KFD字体修改_1.10.8(支持16.2-16.6beta) | 1.10.8 | 情海网盘 | 5.6 MB |
+| 609 | [其他] KFD字体修改_1.7-A12-A16 | 1.7.0 | 情海网盘 | 242.2 MB |
+| 610 | [其他] KFD字体修改_1.7_iPhone14专用 | 1.7.0 | 情海网盘 | 242.2 MB |
+| 611 | [其他] KFD字体修改_1.8_A12-A16 | 1.8.0 | 情海网盘 | 242.3 MB |
+| 612 | [其他] KFD字体修改_1.8_iPhone14专用 | 1.8.0 | 情海网盘 | 242.3 MB |
+| 613 | [其他] KFD自定义字体-支持A15_16.6 | 16.6.0 | 情海网盘 | 1.3 MB |
+| 614 | [其他] KFD自定义字体_1.11.0(原版) | 1.11.0 | 情海网盘 | 5.1 MB |
+| 615 | [其他] KineMaster | 8.2.9 | AppTesters | 150.2 MB |
+| 616 | [其他] Kino | 1.4.2 | AppTesters | 29.4 MB |
+| 617 | [其他] KitchenStories | 26.0.5 | AppTesters | 59.1 MB |
+| 618 | [其他] KKPhoto | 2.4.1 | AppTesters | 16.9 MB |
+| 619 | [其他] koala | 1.4156 | AppTesters | 40.1 MB |
+| 620 | [其他] Koloro | 4.5.0 | AppTesters | 95.0 MB |
+| 621 | [其他] Komoot | 2026.28.3 | AppTesters | 103.2 MB |
+| 622 | [其他] Kwai_12.1.10-2 | 12.1.10 | 情海网盘 | 155.2 MB |
+| 623 | [其他] Kwit | 4.30.0 | AppTesters | 96.9 MB |
+| 624 | [其他] Labbet | 2.70 | AppTesters | 81.8 MB |
+| 625 | [其他] Ladder | 4.6.1 | AppTesters | 115.5 MB |
+| 626 | [其他] Lampa | 2.2.1 | AppTesters | 80.2 MB |
+| 627 | [其他] LanceX_2.3.12 | 2.3.12 | 情海网盘 | 18.6 MB |
+| 628 | [其他] LanceX_2.3.17 | 2.3.17 | 情海网盘 | 23.9 MB |
+| 629 | [其他] LanceX_2.3.21_仅砸壳 | 2.3.21 | 情海网盘 | 23.4 MB |
+| 630 | [其他] Lark_7.24.11 | 7.24.11 | 情海网盘 | 287.9 MB |
+| 631 | [其他] Last Day On Earth | 1.31.0 | Karbin-Store | 780.0 MB |
+| 632 | [其他] Launcher全权限砸壳 | 1.0.0 | 情海网盘 | 13.9 MB |
+| 633 | [其他] Layers | 1.0.7 | MikeBuilds | 3.9 MB |
+| 634 | [其他] LeafSnap | 2.73 | AppTesters | 65.1 MB |
+| 635 | [其他] Leap of Fate | 2.2 | Karbin-Store | 543.6 MB |
+| 636 | [其他] Learn Coding / Programming | 7.7.0 | Karbin-Store | 58.8 MB |
+| 637 | [其他] LearnArt | 1.2.49 | AppTesters | 27.4 MB |
+| 638 | [其他] LeicaLUX | 1.8.5 | AppTesters | 126.3 MB |
+| 639 | [其他] LEMOFM | 2.6.0 | AppTesters | 111.1 MB |
+| 640 | [其他] Leto | 8.6 | AppTesters | 209.2 MB |
+| 641 | [其他] Letterboxd | 4.12.1 | AppTesters | 46.1 MB |
+| 642 | [其他] Life | 6.7.0 | AppTesters | 38.6 MB |
+| 643 | [其他] Life360 | 25.8.0 | IttzA7aa | 128.3 MB |
+| 644 | [其他] Lifesum | 24.1.4 | AppTesters | 127.6 MB |
+| 645 | [其他] Liftoff | 2.5.3 | AppTesters | 92.9 MB |
+| 646 | [其他] Lightleap | 1.22.0 | AppTesters | 230.7 MB |
+| 647 | [其他] Lightroom | 12.0.11 | AppTesters | 215.2 MB |
+| 648 | [其他] LightX | 1.8.9 | Karbin-Store | 154.3 MB |
+| 649 | [其他] Liit | 1.5.5 | AppTesters | 40.9 MB |
+| 650 | [其他] LIMBO+ | 1.0.1 | Karbin-Store | 122.7 MB |
+| 651 | [其他] Ling | 6.6.3 | IttzA7aa | 44.2 MB |
+| 652 | [其他] Linga | 3.5.1 | AppTesters | 40.9 MB |
+| 653 | [其他] LingoDeer | 3.1.13 | AppTesters | 122.5 MB |
+| 654 | [其他] Lingokids | 26.24.0 | AppTesters | 120.4 MB |
+| 655 | [其他] Lingvist | 2.65.5 | AppTesters | 40.2 MB |
+| 656 | [其他] LinkHome_7.1.0 | 7.1.0 | 情海网盘 | 103.0 MB |
+| 657 | [其他] Linkjar | 1.9 | AppTesters | 2.7 MB |
+| 658 | [其他] LiveContainer+SideStore | 3.8.15 | LiveContainer Team | 21.0 MB |
+| 659 | [其他] Livensa | 5.7.3 | Karbin-Store | 57.3 MB |
+| 660 | [其他] LivePix-2.1.3 | 2.1.3 | 情海网盘 | 4.1 MB |
+| 661 | [其他] LiveTranscribe | 2.45 | AppTesters | 74.7 MB |
+| 662 | [其他] LiveWallpapersFree | 2.42.22 | IttzA7aa | 138.4 MB |
+| 663 | [其他] Locket | 2.76.0 | AppTesters | 96.3 MB |
+| 664 | [其他] LoFiCam | 3.15.3 | AppTesters | 421.0 MB |
+| 665 | [其他] LogoMaker | 11.2.8 | IttzA7aa | 242.9 MB |
+| 666 | [其他] LookUp | 13.1.1 | AppTesters | 134.2 MB |
+| 667 | [其他] Loopsie_8.0.2 | 8.0.2 | 情海网盘 | 189.6 MB |
+| 668 | [其他] LoseWeightforMen | 1.8.3 | AppTesters | 151.7 MB |
+| 669 | [其他] Lullaby_2.7.4 | 2.7.4 | 情海网盘 | 61.8 MB |
+| 670 | [其他] LumaFusion | 5.4.3 | AppTesters | 161.6 MB |
+| 671 | [其他] LumaFusion_3.0.9 | 3.0.9 | 情海网盘 | 133.3 MB |
+| 672 | [其他] Luminar | 4.7 | AppTesters | 389.4 MB |
+| 673 | [其他] Lumins | 2.6.2 | AppTesters | 151.1 MB |
+| 674 | [其他] Lunatask | 2.1.18 | AppTesters | 14.1 MB |
+| 675 | [其他] Lungy | 2.9.26 | AppTesters | 204.4 MB |
+| 676 | [其他] LUTStudio | 4.1.5 | AppTesters | 147.9 MB |
+| 677 | [其他] Lyfta | 1.171 | AppTesters | 62.8 MB |
+| 678 | [其他] MacroFactor | 5.8.2 | AppTesters | 74.4 MB |
+| 679 | [其他] MagicEraser | 3.15.0 | AppTesters | 245.7 MB |
+| 680 | [其他] MagicTiles | 11.113 | Karbin-Store | 135.5 MB |
+| 681 | [其他] Mainspring | 1.12.0 | AppTesters | 35.0 MB |
+| 682 | [其他] Manlook | 1.4 | Karbin-Store | 72.1 MB |
+| 683 | [其他] MapleReadCX | 7.2 | AppTesters | 21.7 MB |
+| 684 | [其他] Marketplace_25.0-1 | 25.0.0 | 情海网盘 | 38.5 MB |
+| 685 | [其他] MAXPhotoArt_1.3.1 | 1.3.1 | 情海网盘 | 35.8 MB |
+| 686 | [其他] MDClock | 2.78 | AppTesters | 330.5 MB |
+| 687 | [其他] MealPrepPro | 3.131 | AppTesters | 117.6 MB |
+| 688 | [其他] MediaCenter | 1.7.15 | Karbin-Store | 77.2 MB |
+| 689 | [其他] MediaConvert | 4.17 | AppTesters | 62.3 MB |
+| 690 | [其他] Melodia | 3.1.1 | AppTesters | 72.2 MB |
+| 691 | [其他] MemorizeByHeart | 5.5.5 | AppTesters | 26.7 MB |
+| 692 | [其他] Memrise | 10.28 | Karbin-Store | 129.2 MB |
+| 693 | [其他] Mercury | 3.8.3 | AppTesters | 76.4 MB |
+| 694 | [其他] Merl Movie | 9.8.3 | Karbin-Store | 26.3 MB |
+| 695 | [其他] MetadataEditor | 4.0.0 | AppTesters | 49.8 MB |
+| 696 | [其他] Mimo | 12.38.0 | AppTesters | 154.6 MB |
+| 697 | [其他] Mindllama | 2.5.20 | AppTesters | 178.8 MB |
+| 698 | [其他] MiniWatts | 1.7.1 | ResistanceTo | 3.2 MB |
+| 699 | [其他] Minutes | 1.12.10 | AppTesters | 31.7 MB |
+| 700 | [其他] MirrorPlay | 1.3.0 | Karbin-Store | 20.0 MB |
+| 701 | [其他] misaka-v8.2.4 | 8.2.4 | 情海网盘 | 29.3 MB |
+| 702 | [其他] Misaka_3.2.1 | 3.2.1 | 情海网盘 | 21.5 MB |
+| 703 | [其他] Misaka_3.2.4 | 3.2.4 | 情海网盘 | 21.2 MB |
+| 704 | [其他] Misaka_3.2.7 | 3.2.7 | 情海网盘 | 21.6 MB |
+| 705 | [其他] Misaka_3.2.8 | 3.2.8 | 情海网盘 | 22.9 MB |
+| 706 | [其他] Misaka_3.2.9 | 3.2.9 | 情海网盘 | 22.9 MB |
+| 707 | [其他] Misaka_3.3.0 | 3.3.0 | 情海网盘 | 23.0 MB |
+| 708 | [其他] Misaka_3.3.1 | 3.3.1 | 情海网盘 | 24.1 MB |
+| 709 | [其他] Misaka_3.3.2 | 3.3.2 | 情海网盘 | 23.0 MB |
+| 710 | [其他] Misaka_3.3.3 | 3.3.3 | 情海网盘 | 22.9 MB |
+| 711 | [其他] Misaka_3.3.4 | 3.3.4 | 情海网盘 | 27.2 MB |
+| 712 | [其他] Misaka_3.3.5 | 3.3.5 | 情海网盘 | 27.2 MB |
+| 713 | [其他] Misaka_3.3.6 | 3.3.6 | 情海网盘 | 27.3 MB |
+| 714 | [其他] Misaka_3.3.7 | 3.3.7 | 情海网盘 | 28.7 MB |
+| 715 | [其他] Misaka_3.3.8 | 3.3.8 | 情海网盘 | 28.7 MB |
+| 716 | [其他] Misaka_3.4.1 | 3.4.1 | 情海网盘 | 28.8 MB |
+| 717 | [其他] Misaka_8.0.0 | 8.0.0 | 情海网盘 | 29.0 MB |
+| 718 | [其他] Misaka_8.0.1 | 8.0.1 | 情海网盘 | 29.0 MB |
+| 719 | [其他] Misaka_8.0.2 | 8.0.2 | 情海网盘 | 29.0 MB |
+| 720 | [其他] Misaka_8.0.4 | 8.0.4 | 情海网盘 | 29.0 MB |
+| 721 | [其他] Misaka_8.0.5 | 8.0.5 | 情海网盘 | 29.0 MB |
+| 722 | [其他] Misaka_8.0.6 | 8.0.6 | 情海网盘 | 29.0 MB |
+| 723 | [其他] Misaka_8.0.7 | 8.0.7 | 情海网盘 | 29.0 MB |
+| 724 | [其他] Misaka_8.0.8 | 8.0.8 | 情海网盘 | 29.0 MB |
+| 725 | [其他] Misaka_8.0.9 | 8.0.9 | 情海网盘 | 29.0 MB |
+| 726 | [其他] Misaka_8.1.1 | 8.1.1 | 情海网盘 | 29.0 MB |
+| 727 | [其他] Misaka_8.2.0 | 8.2.0 | 情海网盘 | 29.2 MB |
+| 728 | [其他] Misaka_8.2.1 | 8.2.1 | 情海网盘 | 29.2 MB |
+| 729 | [其他] Misaka_8.2.2 | 8.2.2 | 情海网盘 | 29.2 MB |
+| 730 | [其他] Misaka_8.2.3 | 8.2.3 | 情海网盘 | 28.6 MB |
+| 731 | [其他] Misaka_8.2.4 | 8.2.4 | 情海网盘 | 29.3 MB |
+| 732 | [其他] Mist | 1.5.1 | Karbin-Store | 281.2 MB |
+| 733 | [其他] MistLens | 2.3 | AppTesters | 9.9 MB |
+| 734 | [其他] MIX_5.2.24_破解版 | 5.2.24 | 情海网盘 | 150.0 MB |
+| 735 | [其他] MIX_5.2.25_破解版 | 5.2.25 | 情海网盘 | 161.9 MB |
+| 736 | [其他] MkIIIPublic | 2.5.0 | AppTesters | 22.1 MB |
+| 737 | [其他] Mob Control | 2.81.3 | Karbin-Store | 175.5 MB |
+| 738 | [其他] MobileScanner | 2.27.0 | AppTesters | 121.1 MB |
+| 739 | [其他] Mockup | 4.6.3 | AppTesters | 49.9 MB |
+| 740 | [其他] Mockview | 5.0.5 | AppTesters | 107.0 MB |
+| 741 | [其他] ModMyIPA-1.0.2-克隆应用程序 | 1.0.2 | 情海网盘 | 2.3 MB |
+| 742 | [其他] Moefun_4.0.8 | 4.0.8 | 情海网盘 | 48.7 MB |
+| 743 | [其他] Moises Pro | 2.65.0 | Karbin-Store | 57.4 MB |
+| 744 | [其他] Mojo | 1.285.0 | AppTesters | 173.2 MB |
+| 745 | [其他] Moment | 1.4.2 | AppTesters | 44.2 MB |
+| 746 | [其他] Momento | 7.5.2 | AppTesters | 83.0 MB |
+| 747 | [其他] Mondly | 10.66.0 | AppTesters | 188.3 MB |
+| 748 | [其他] Mondly_10.15.0 | 10.15.0 | 情海网盘 | 146.3 MB |
+| 749 | [其他] Monet | 3.6.0 | AppTesters | 67.7 MB |
+| 750 | [其他] MoneyCircle | 2.8.6 | AppTesters | 13.2 MB |
+| 751 | [其他] MoneyCoach | 10.5.2 | AppTesters | 111.1 MB |
+| 752 | [其他] moneycontrol | 11.1.2 | AppTesters | 94.8 MB |
+| 753 | [其他] MoneyManagerExpenseBudget | 2.13.1 | AppTesters | 26.2 MB |
+| 754 | [其他] MonokaiToolkitPro | 18.0.0 | AppTesters | 29.3 MB |
+| 755 | [其他] Moodshot | 3.0.12 | AppTesters | 61.1 MB |
+| 756 | [其他] Moonlight_9.0.2 | 9.0.2 | 情海网盘 | 1.6 MB |
+| 757 | [其他] Moonly | 2.9.6 | AppTesters | 128.5 MB |
+| 758 | [其他] Moovit | 5.206.1 | AppTesters | 119.7 MB |
+| 759 | [其他] Mori | 4.8.0 | coflyn | 2.2 MB |
+| 760 | [其他] Moshi | 2.8.2 | AppTesters | 25.6 MB |
+| 761 | [其他] Most | 3.6.0 | AppTesters | 228.9 MB |
+| 762 | [其他] Motionleap | 1.9.39 | AppTesters | 180.7 MB |
+| 763 | [其他] Motionleap_1.9.23_破解版 | 1.9.23 | 情海网盘 | 170.7 MB |
+| 764 | [其他] Motobit | 1.0.66 | AppTesters | 38.1 MB |
+| 765 | [其他] MovieSpirit | 9.39 | Karbin-Store | 138.5 MB |
+| 766 | [其他] MuffinStore | 1.1 | 酷卡源 | 1.0 MB |
+| 767 | [其他] Musify | 1.4 | AppTesters | 6.3 MB |
+| 768 | [其他] Muslim Pro | 15.6.1 | Karbin-Store | 138.4 MB |
+| 769 | [其他] MuslimPro | 17.5 | AppTesters | 125.9 MB |
+| 770 | [其他] My Cafe | 20225.01 | Karbin-Store | 534.7 MB |
+| 771 | [其他] My FileManager | 5.3 | Karbin-Store | 20.0 MB |
+| 772 | [其他] My Hotel | 1.17.3 | Karbin-Store | 174.6 MB |
+| 773 | [其他] MyCalendar | 2.106.9 | AppTesters | 67.9 MB |
+| 774 | [其他] MyDexTCG | 1.7.3 | AppTesters | 19.5 MB |
+| 775 | [其他] Mydietcoach | 10.2.1 | IttzA7aa | 79.0 MB |
+| 776 | [其他] MyFitCoach | 1.21.3 | AppTesters | 174.9 MB |
+| 777 | [其他] MyFitnessPal | 26.47.0 | AppTesters | 210.2 MB |
+| 778 | [其他] MyFitnessPal_24.1.0 | 24.1.0 | 情海网盘 | 79.9 MB |
+| 779 | [其他] Myfxbook | 2.41 | AppTesters | 11.7 MB |
+| 780 | [其他] MyScriptNotes | 7.4.2 | AppTesters | 133.8 MB |
+| 781 | [其他] MySwimPro | 8.34.4 | AppTesters | 45.2 MB |
+| 782 | [其他] myTunerRadio | 10.0.4 | AppTesters | 84.5 MB |
+| 783 | [其他] Napper | 6.28.0 | AppTesters | 29.8 MB |
+| 784 | [其他] Narwhal | 2026.5 | AppTesters | 16.2 MB |
+| 785 | [其他] NathanLR | 1.1.2 | 酷卡源 | 43.2 MB |
+| 786 | [其他] NBS | 5.3 | Karbin-Store | 410.1 MB |
+| 787 | [其他] NBv68279 | 68.279 | AppTesters | 1.0 GB |
+| 788 | [其他] NCv184007 | 18.400.7 | AppTesters | 439.9 MB |
+| 789 | [其他] Nebo:Al note Taking | 6.2.2 | Karbin-Store | 117.2 MB |
+| 790 | [其他] NeoServer | 9.0.1 | AppTesters | 33.3 MB |
+| 791 | [其他] Nerva | 52.0 | AppTesters | 77.9 MB |
+| 792 | [其他] NetLive_1.0 | 1.0.0 | 情海网盘 | 799.5 KB |
+| 793 | [其他] Network | 9.10.3 | IttzA7aa | 5.4 MB |
+| 794 | [其他] NeuralCam _94_5.0.5 | 5.0.5 | 情海网盘 | 31.8 MB |
+| 795 | [其他] News_9.6.4 | 9.6.4 | 情海网盘 | 136.3 MB |
+| 796 | [其他] Neón Punk - AI Arte Theme | 14.0 | Karbin-Store | 55.3 MB |
+| 797 | [其他] NFCTools | 3.6 | AppTesters | 8.2 MB |
+| 798 | [其他] NGA玩家社区_7.3.1 | 7.3.1 | 情海网盘 | 50.4 MB |
+| 799 | [其他] NightSky | 27.3 | AppTesters | 296.1 MB |
+| 800 | [其他] No Crop | 1.51.0 | Karbin-Store | 52.5 MB |
+| 801 | [其他] Nobitex | 3.3.0 | Karbin-Store | 23.4 MB |
+| 802 | [其他] NoFusion | 2.5.63 | AppTesters | 113.0 MB |
+| 803 | [其他] NoHomeBar_0.5_隐藏底部主页横条 | 0.5.0 | 情海网盘 | 752.1 KB |
+| 804 | [其他] Noir | 2025.2.8 | AppTesters | 11.3 MB |
+| 805 | [其他] NOMO RAW_3.0.2_破解版 | 3.0.2 | 情海网盘 | 18.4 MB |
+| 806 | [其他] Notability | 16.15.1 | AppTesters | 295.0 MB |
+| 807 | [其他] NoteAI | 1.2.0 | AppTesters | 41.4 MB |
+| 808 | [其他] NoteCircle | 4.49 | AppTesters | 14.8 MB |
+| 809 | [其他] Noteful | 1.4.37 | AppTesters | 84.8 MB |
+| 810 | [其他] NotePlan | 3.22.1 | AppTesters | 126.7 MB |
+| 811 | [其他] Notes Writer | 18.2.7 | Karbin-Store | 179.4 MB |
+| 812 | [其他] Noteshelf3 | 7.2 | AppTesters | 227.8 MB |
+| 813 | [其他] NRv1553513 | 15.535.13 | AppTesters | 726.2 MB |
+| 814 | [其他] Nufa_3.6.0 | 3.6.0 | 情海网盘 | 51.5 MB |
+| 815 | [其他] NutriCoach | 2.9.0 | AppTesters | 83.3 MB |
+| 816 | [其他] Obscura | 2025.9 | AppTesters | 75.0 MB |
+| 817 | [其他] Odyssey | 1.4.3 | Odyssey Team | 25.9 MB |
+| 818 | [其他] OldRoll | 8.5.3 | AppTesters | 183.0 MB |
+| 819 | [其他] OldRoll_5.4.1 | 5.4.1 | 情海网盘 | 132.0 MB |
+| 820 | [其他] One4Wall | 4.1.9 | AppTesters | 73.0 MB |
+| 821 | [其他] one去广告 | 1.0.0 | 情海网盘 | 16.2 MB |
+| 822 | [其他] OnTheWay | 2.5.5 | AppTesters | 42.1 MB |
+| 823 | [其他] Opal | 3.145 | AppTesters | 158.2 MB |
+| 824 | [其他] Open | 25.51 | AppTesters | 98.6 MB |
+| 825 | [其他] OpenCam | 1.1.1 | AppTesters | 21.5 MB |
+| 826 | [其他] OrangePhone | 7.2.0 | AppTesters | 33.0 MB |
+| 827 | [其他] OraWeather | 6.4.4 | AppTesters | 127.5 MB |
+| 828 | [其他] Orca | 0.1.8 | huami1314 | 14.6 MB |
+| 829 | [其他] ORG 24 | 1.0 | IttzA7aa | 0 B |
+| 830 | [其他] Origami | 5.6 | AppTesters | 206.8 MB |
+| 831 | [其他] Ornament | 4.0.4 | AppTesters | 49.1 MB |
+| 832 | [其他] OrNETBrowser | 4.0.6 | AppTesters | 123.1 MB |
+| 833 | [其他] OSMaps | 5.5.4 | AppTesters | 135.9 MB |
+| 834 | [其他] Osmosis | 6.0.10 | AppTesters | 33.8 MB |
+| 835 | [其他] OurPact | 9.16.0 | AppTesters | 15.8 MB |
+| 836 | [其他] Outlook_4.2334.1_iOS15 | 4.2334.1 | 情海网盘 | 102.3 MB |
+| 837 | [其他] Overcast | 2025.10 | AppTesters | 12.1 MB |
+| 838 | [其他] Overdrop | 2.5.0 | AppTesters | 226.6 MB |
+| 839 | [其他] OVFEditor | 6.1.2 | AppTesters | 19.1 MB |
+| 840 | [其他] Package INC | 3.0.5 | Karbin-Store | 43.2 MB |
+| 841 | [其他] PackRepeat | 2.1.1 | AppTesters | 11.4 MB |
+| 842 | [其他] Paired | 2.85.0 | AppTesters | 51.1 MB |
+| 843 | [其他] PanSearch_1.0.9 | 1.0.9 | 情海网盘 | 11.9 MB |
+| 844 | [其他] Paper | 5.4.8 | Karbin-Store | 0 B |
+| 845 | [其他] Paraphrase | 1.5.7 | AppTesters | 34.1 MB |
+| 846 | [其他] ParrotPal | 175 | AppTesters | 103.0 MB |
+| 847 | [其他] Passbook | 3.11 | AppTesters | 87.8 MB |
+| 848 | [其他] Paste | 7.1.0 | AppTesters | 122.4 MB |
+| 849 | [其他] PDF | 1.0.0 | 情海网盘 | 63.5 MB |
+| 850 | [其他] PDF Expert | 7.22.12 | Karbin-Store | 129.9 MB |
+| 851 | [其他] PDF Factory Plus | 1.0 | Karbin-Store | 37.7 MB |
+| 852 | [其他] PdfEdit | 2.14.22 | AppTesters | 367.7 MB |
+| 853 | [其他] PDFExpert | 7.26.4 | AppTesters | 197.4 MB |
+| 854 | [其他] Peachy | 2.16.0 | AppTesters | 195.3 MB |
+| 855 | [其他] PeakVisor | 5.128 | AppTesters | 160.1 MB |
+| 856 | [其他] PeakWatch | 2.6.1 | AppTesters | 299.0 MB |
+| 857 | [其他] Peanote | 1.4.4 | AppTesters | 30.1 MB |
+| 858 | [其他] Pearla | 3.1.0 | AppTesters | 278.7 MB |
+| 859 | [其他] Pedometer | 8.0.3 | AppTesters | 84.6 MB |
+| 860 | [其他] Pennies | 6.4.12 | AppTesters | 40.9 MB |
+| 861 | [其他] Perfect Piano | 7.0 | Karbin-Store | 129.8 MB |
+| 862 | [其他] PerfectAIPublic | 1.1.8 | AppTesters | 149.9 MB |
+| 863 | [其他] Persona | 1.15.42 | AppTesters | 192.5 MB |
+| 864 | [其他] PFD Maker | 2.6.208 | Karbin-Store | 19.4 MB |
+| 865 | [其他] Phlow | 2.1.5 | AppTesters | 180.6 MB |
+| 866 | [其他] Phocus | 3.6.2 | AppTesters | 238.7 MB |
+| 867 | [其他] Phoenix | 2.1.23 | AppTesters | 23.7 MB |
+| 868 | [其他] PhoneDiagnostics | 4.1.7 | AppTesters | 12.3 MB |
+| 869 | [其他] PhotifyAi | 2.3.4 | IttzA7aa | 71.3 MB |
+| 870 | [其他] Photo Blend | 4.6 | Karbin-Store | 55.1 MB |
+| 871 | [其他] Photo Blur | 1.0.59 | Karbin-Store | 30.2 MB |
+| 872 | [其他] Photo Lab | 3.12.45 | Karbin-Store | 126.2 MB |
+| 873 | [其他] Photo Lab_3.11.64 | 3.11.64 | 情海网盘 | 73.2 MB |
+| 874 | [其他] Photo Lab_3.11.67 | 3.11.67 | 情海网盘 | 61.7 MB |
+| 875 | [其他] Photo Lab_3.11.69 | 3.11.69 | 情海网盘 | 64.1 MB |
+| 876 | [其他] Photo Recovery | 5.2.5 | Karbin-Store | 73.5 MB |
+| 877 | [其他] Photo Splash_3.21.38 | 3.21.38 | 情海网盘 | 77.6 MB |
+| 878 | [其他] Photo Translation | 4.0.7 | Karbin-Store | 55.8 MB |
+| 879 | [其他] PhotoApp | 2.7.9 | AppTesters | 469.2 MB |
+| 880 | [其他] PhotoCollagePublic | 2.2 | AppTesters | 102.7 MB |
+| 881 | [其他] PhotoEditorPublic | 1.22.0 | AppTesters | 147.8 MB |
+| 882 | [其他] PhotoEraser | 3.5.1 | IttzA7aa | 99.6 MB |
+| 883 | [其他] PhotoGrid | 8.9.61 | Karbin-Store | 138.8 MB |
+| 884 | [其他] PhotoGrid_8.7.03 | 8.7.03 | 情海网盘 | 157.4 MB |
+| 885 | [其他] Photoleap | 2.125 | AppTesters | 395.8 MB |
+| 886 | [其他] Photoleap_2.63 | 2.63.0 | 情海网盘 | 348.5 MB |
+| 887 | [其他] Photoleap_2.63_破解版 | 2.63.0 | 情海网盘 | 349.2 MB |
+| 888 | [其他] Photoleap_2.71_破解版 | 2.71.0 | 情海网盘 | 345.9 MB |
+| 889 | [其他] Photomath | 8.47.0 | AppTesters | 18.9 MB |
+| 890 | [其他] Photomyne | 34.0 | AppTesters | 183.2 MB |
+| 891 | [其他] Photomyne_28.6 | 28.6.0 | 情海网盘 | 118.9 MB |
+| 892 | [其他] Photoroom | 2026.28.01 | AppTesters | 173.6 MB |
+| 893 | [其他] PhotoRoom_5.7.0 | 5.7.0 | 情海网盘 | 65.1 MB |
+| 894 | [其他] Photos Backup | 0.4.1 | g8row | 2.8 MB |
+| 895 | [其他] PhotoSplash | 3.21.45 | AppTesters | 76.4 MB |
+| 896 | [其他] PhotoSync | 4.10 | AppTesters | 35.6 MB |
+| 897 | [其他] Piano | 3.66.00 | AppTesters | 153.3 MB |
+| 898 | [其他] Picak_2.4 | 2.4.0 | 情海网盘 | 71.9 MB |
+| 899 | [其他] PicSeed_1.1.8 | 1.1.8 | 情海网盘 | 12.4 MB |
+| 900 | [其他] Picsew | 3.20.2 | AppTesters | 50.1 MB |
+| 901 | [其他] Picsew_3.9.4 | 3.9.4 | 情海网盘 | 29.7 MB |
+| 902 | [其他] PictAI | 1.2 | Karbin-Store | 65.8 MB |
+| 903 | [其他] PicTrace | 5.5.20260403 | AppTesters | 167.1 MB |
+| 904 | [其他] PictureThis | 5.46.0 | AppTesters | 131.8 MB |
+| 905 | [其他] Pigment | 3.16 | AppTesters | 140.8 MB |
+| 906 | [其他] PikPak_1.13.0多开 | 1.13.0 | 情海网盘 | 47.3 MB |
+| 907 | [其他] PiliPala_1.0.16 | 1.0.16 | 情海网盘 | 20.6 MB |
+| 908 | [其他] Pillow | 6.7.5 | AppTesters | 550.3 MB |
+| 909 | [其他] PilotPro | 5.52.0 | AppTesters | 27.1 MB |
+| 910 | [其他] Pinterest | 14.46 | AppTesters | 179.9 MB |
+| 911 | [其他] PitWall | 1.2.2 | AppTesters | 12.7 MB |
+| 912 | [其他] Pixelance | 1.13.1 | Karbin-Store | 75.4 MB |
+| 913 | [其他] PixelColor | 6.05.00 | AppTesters | 52.9 MB |
+| 914 | [其他] Pixelcut | 0.36.6 | Karbin-Store | 48.7 MB |
+| 915 | [其他] Pixelmator_3.1.5_图像编辑器 | 3.1.5 | 情海网盘 | 512.5 MB |
+| 916 | [其他] PixelMe | 4.15.15 | AppTesters | 32.5 MB |
+| 917 | [其他] Pixomatic | 2.55.37 | AppTesters | 170.5 MB |
+| 918 | [其他] PlaneFinder | 2026.4.1 | AppTesters | 91.9 MB |
+| 919 | [其他] PlanesLiveFree | 3.10.60 | AppTesters | 119.7 MB |
+| 920 | [其他] Planta | 3.103.0 | AppTesters | 105.5 MB |
+| 921 | [其他] PlantApp | 3.2.5 | AppTesters | 86.6 MB |
+| 922 | [其他] PlantSnap | 7.6.5 | AppTesters | 54.7 MB |
+| 923 | [其他] Play! | 0.58 | Jean-Philip Desjardins | 31.7 MB |
+| 924 | [其他] PlayHome Plus | 1.13.5 | Karbin-Store | 134.5 MB |
+| 925 | [其他] Pngo | 1.6 | Karbin-Store | 68.6 MB |
+| 926 | [其他] Pocket | 4.0.15 | AppTesters | 285.6 MB |
+| 927 | [其他] Pocket_0.8.1 | 0.8.1 | 情海网盘 | 5.9 MB |
+| 928 | [其他] PodcastApp | 6.133.0 | AppTesters | 43.9 MB |
+| 929 | [其他] Pokémon GO | 3.5.2 | Karbin-Store | 133.7 MB |
+| 930 | [其他] Polarr | 6.12.1 | AppTesters | 186.2 MB |
+| 931 | [其他] Polish | 2.10.0 | AppTesters | 147.5 MB |
+| 932 | [其他] PolyGun Arena | 0.9343 | Karbin-Store | 323.6 MB |
+| 933 | [其他] POLYWAR | 2.4.0 | Karbin-Store | 532.3 MB |
+| 934 | [其他] posi0nKFD1.3控制中心 | 1.3.0 | 情海网盘 | 1.8 MB |
+| 935 | [其他] PostBox | 0.8.1 | PostBox Team | 8.1 MB |
+| 936 | [其他] PostBox-Beta-8.1-汉化版 | 8.1.0 | 情海网盘 | 8.1 MB |
+| 937 | [其他] PostBox-Pocket_0.8.1 | 0.8.1 | 情海网盘 | 14.3 MB |
+| 938 | [其他] PostBox中文版 | 1.0.0 | 情海网盘 | 8.1 MB |
+| 939 | [其他] PowerThesaurus | 2.15.2 | AppTesters | 28.5 MB |
+| 940 | [其他] PPSSPP Gold | 1.0 | IttzA7aa | 0 B |
+| 941 | [其他] Precious | 3.53.0 | AppTesters | 186.5 MB |
+| 942 | [其他] Premiere | 26.25.0 | AppTesters | 116.2 MB |
+| 943 | [其他] PREQUEL | 2.106.0 | AppTesters | 295.9 MB |
+| 944 | [其他] Prettyup | 8.2.20 | IttzA7aa | 259.0 MB |
+| 945 | [其他] Price Tag | 2.6.9 | 酷卡源 | 10.6 MB |
+| 946 | [其他] Price Tag 2.6.9 | 2.6.9 | 情海网盘 | 10.6 MB |
+| 947 | [其他] Price Tag_2.6.9 | 2.6.9 | 情海网盘 | 10.4 MB |
+| 948 | [其他] Printer App-1.5 | 1.5.0 | 情海网盘 | 14.4 MB |
+| 949 | [其他] ProCam_1.0.3 | 1.0.3 | 情海网盘 | 45.4 MB |
+| 950 | [其他] ProCam_14.0.6(砸壳版) | 14.0.6 | 情海网盘 | 12.3 MB |
+| 951 | [其他] ProCam_14.0.6_砸壳 | 14.0.6 | 情海网盘 | 12.3 MB |
+| 952 | [其他] ProCam_14.1.8解锁Pro | 14.1.8 | 情海网盘 | 18.6 MB |
+| 953 | [其他] ProCam_14.2.6 | 14.2.6 | 情海网盘 | 18.9 MB |
+| 954 | [其他] ProCam_14.3.2 | 14.3.2 | 情海网盘 | 15.9 MB |
+| 955 | [其他] ProCCD | 7.3 | AppTesters | 258.6 MB |
+| 956 | [其他] Productive | 3.26.39 | AppTesters | 179.5 MB |
+| 957 | [其他] ProFit | 8.10.1 | AppTesters | 53.8 MB |
+| 958 | [其他] ProShot | 9.4.3 | Karbin-Store | 13.4 MB |
+| 959 | [其他] ProShot_9.1 免登录解锁 vip | 9.1.0 | 情海网盘 | 8.5 MB |
+| 960 | [其他] Protake_4.0 | 4.0.0 | 情海网盘 | 30.6 MB |
+| 961 | [其他] ProxyPin 1.0.0 | 1.0.0 | 情海网盘 | 20.0 MB |
+| 962 | [其他] PS Express | 1.0.0 | 情海网盘 | 142.0 MB |
+| 963 | [其他] PSExpress | 26.47.1 | AppTesters | 168.1 MB |
+| 964 | [其他] PUBG Mobile | 1.0 | IttzA7aa | 0 B |
+| 965 | [其他] PUBG MOBILE GL FULL V3 | 3.4.0 | Karbin-Store | 3.0 GB |
+| 966 | [其他] PunchClock | 2026.5 | AppTesters | 7.8 MB |
+| 967 | [其他] Pure Tube Pro_1.2 | 1.2.0 | 情海网盘 | 17.3 MB |
+| 968 | [其他] PureKFD-5.0_a12 | 5.0.0 | 情海网盘 | 22.0 MB |
+| 969 | [其他] PureKFD-A12z 16.3_ | 16.3.0 | 情海网盘 | 22.0 MB |
+| 970 | [其他] Purekfd_iOS16.6.1系列 | 16.6.1 | 情海网盘 | 41.1 MB |
+| 971 | [其他] Purekfd_多设备支持 | 1.0.0 | 情海网盘 | 41.1 MB |
+| 972 | [其他] PureStatus | 2026.13 | AppTesters | 76.0 MB |
+| 973 | [其他] Purgo | 1.4.0 | AppTesters | 9.1 MB |
+| 974 | [其他] Puru Cloud | 1.2.0 | Karbin-Store | 37.8 MB |
+| 975 | [其他] PUSH | 4.3.4 | AppTesters | 84.1 MB |
+| 976 | [其他] Pyto_18.0.12 | 18.0.12 | 情海网盘 | 268.9 MB |
+| 977 | [其他] Pyxis | 3.1 | AppTesters | 47.0 MB |
+| 978 | [其他] Qrafter Pro二维码生成器 | 1.0.0 | 情海网盘 | 11.3 MB |
+| 979 | [其他] QRbot_2.5.4 | 2.5.4 | 情海网盘 | 13.8 MB |
+| 980 | [其他] QrCode | 2026.11.13 | AppTesters | 59.1 MB |
+| 981 | [其他] Question.ai | 3.2.0 | IttzA7aa | 61.4 MB |
+| 982 | [其他] QuicheBrowser | 1.68.3 | AppTesters | 82.6 MB |
+| 983 | [其他] Quike小组件_8.5 | 8.5.0 | 情海网盘 | 116.8 MB |
+| 984 | [其他] Quizlet | 10.2 | AppTesters | 60.1 MB |
+| 985 | [其他] QuoteUp | 1.5.0 | AppTesters | 84.3 MB |
+| 986 | [其他] QuranMajeed-10.4.1 | 10.4.1 | 情海网盘 | 79.3 MB |
+| 987 | [其他] Radarbot | 9.42 | AppTesters | 133.6 MB |
+| 988 | [其他] Radiance | 3.0.1 | AppTesters | 71.7 MB |
+| 989 | [其他] RainViewer_3.6.2 | 3.6.2 | 情海网盘 | 56.7 MB |
+| 990 | [其他] ReelMaker | 1.4.14 | AppTesters | 53.2 MB |
+| 991 | [其他] Reels | 3.10.3 | AppTesters | 142.1 MB |
+| 992 | [其他] ReelsApp | 8.2 | AppTesters | 115.6 MB |
+| 993 | [其他] Reface | 6.9.1 | AppTesters | 105.1 MB |
+| 994 | [其他] Reface crack_3.50.0 | 3.50.0 | 情海网盘 | 67.4 MB |
+| 995 | [其他] Reface_4.1.0 | 4.1.0 | 情海网盘 | 55.6 MB |
+| 996 | [其他] Reface_4.5.0 | 4.5.0 | 情海网盘 | 68.6 MB |
+| 997 | [其他] ReFrame | 1.0.12 | AppTesters | 5.4 MB |
+| 998 | [其他] Relive | 6.15.0 | AppTesters | 58.6 MB |
+| 999 | [其他] Remini | 2.10.206 | AppTesters | 114.3 MB |
+| 1000 | [其他] Remini_2.9.107 | 2.9.107 | 情海网盘 | 172.5 MB |
+| 1001 | [其他] RenovateAI | 5.1.8 | AppTesters | 55.9 MB |
+| 1002 | [其他] Replit_2.17.0砸壳 | 2.17.0 | 情海网盘 | 8.8 MB |
+| 1003 | [其他] Resident Evil 4 | 1.0.0 | Karbin-Store | 445.1 MB |
+| 1004 | [其他] RespringCC_1.0控制中心注销按钮 | 1.0.0 | 情海网盘 | 258.6 KB |
+| 1005 | [其他] ResSet16_1.1.3_修改分辨率 | 1.1.3 | 情海网盘 | 740.7 KB |
+| 1006 | [其他] Rest | 3.213.1 | AppTesters | 128.4 MB |
+| 1007 | [其他] Restaurant Simulator 3D BAr | 1.2 | Karbin-Store | 93.8 MB |
+| 1008 | [其他] Retouch | 5.3.0 | Karbin-Store | 488.1 MB |
+| 1009 | [其他] Retouch_5.1.17 | 5.1.17 | 情海网盘 | 165.4 MB |
+| 1010 | [其他] Retouch_5.2.0 | 5.2.0 | 情海网盘 | 239.0 MB |
+| 1011 | [其他] RetroFix | 1.0.34 | AppTesters | 56.8 MB |
+| 1012 | [其他] Retrx | 0.0.14 | AppTesters | 48.1 MB |
+| 1013 | [其他] ReversoContext | 16.9 | AppTesters | 156.5 MB |
+| 1014 | [其他] Revive | 4.3.1 | Karbin-Store | 115.2 MB |
+| 1015 | [其他] Ridiculous Fishing EX | 1.0.0 | 情海网盘 | 238.7 MB |
+| 1016 | [其他] Rilways | 2.4.3 | Karbin-Store | 73.1 MB |
+| 1017 | [其他] RiseSleep | 0.1.658 | AppTesters | 130.3 MB |
+| 1018 | [其他] Riveo | 3.88 | AppTesters | 138.8 MB |
+| 1019 | [其他] Riverside | 4.5.5 | AppTesters | 99.7 MB |
+| 1020 | [其他] Roblox | 2.686.866 | AppTesters | 114.4 MB |
+| 1021 | [其他] Roblox Delta | 1.0 | IttzA7aa | 0 B |
+| 1022 | [其他] Rolls | 2.0.1 | AppTesters | 84.0 MB |
+| 1023 | [其他] Ronin: The Last Samurai | 2.13.702 | Karbin-Store | 362.9 MB |
+| 1024 | [其他] Rosiecord | 262.2 | Karbin-Store | 92.2 MB |
+| 1025 | [其他] Royal Match | 26.19 | Karbin-Store | 145.8 MB |
+| 1026 | [其他] Runestone | 1.6.2 | AppTesters | 26.8 MB |
+| 1027 | [其他] RunGo | 7.4.2 | AppTesters | 52.3 MB |
+| 1028 | [其他] Rush Knights | 1.2.61 | Karbin-Store | 125.9 MB |
+| 1029 | [其他] RyukSign | 4.3.0 | faroukbmiled | 21.4 MB |
+| 1030 | [其他] Sabway Surfers | 1.0 | IttzA7aa | 0 B |
+| 1031 | [其他] Safety Photo+ | 7.14.7 | Karbin-Store | 51.9 MB |
+| 1032 | [其他] SatellaJailed | 1.0 | IttzA7aa | 323.3 KB |
+| 1033 | [其他] Scanbot PRO | 9.3.0 | Karbin-Store | 143.9 MB |
+| 1034 | [其他] Scanner | 2.12.13 | AppTesters | 121.2 MB |
+| 1035 | [其他] ScannerAir | 2026.11.7 | AppTesters | 140.2 MB |
+| 1036 | [其他] ScannerPro | 9.0.7 | AppTesters | 155.9 MB |
+| 1037 | [其他] schemeshare_1.0 | 1.0.0 | 情海网盘 | 19.2 MB |
+| 1038 | [其他] Scoreboard | 1.8.5 | AppTesters | 14.7 MB |
+| 1039 | [其他] Screen Recorder | 1.0.83 | Karbin-Store | 14.9 MB |
+| 1040 | [其他] Scriptable_1.6.12 | 1.6.12 | 情海网盘 | 8.1 MB |
+| 1041 | [其他] SCRL | 9.67 | AppTesters | 106.4 MB |
+| 1042 | [其他] Send Anywhere | 23.5.1 | Karbin-Store | 42.5 MB |
+| 1043 | [其他] Send Snap | 1.2 | Karbin-Store | 9.1 MB |
+| 1044 | [其他] SeniorsWorkout | 6.4.4 | AppTesters | 337.1 MB |
+| 1045 | [其他] ServerCat 1.7.2解锁订阅 | 1.7.2 | 情海网盘 | 15.5 MB |
+| 1046 | [其他] Shadow Fight 2 | 2.40.5 | Karbin-Store | 125.5 MB |
+| 1047 | [其他] Shadow Fight 3 | 1.40.2 | Karbin-Store | 179.7 MB |
+| 1048 | [其他] Shadow Fight4 | 1.9.32 | Karbin-Store | 151.7 MB |
+| 1049 | [其他] Shadow of the Depth | 1.0.16 | Karbin-Store | 416.6 MB |
+| 1050 | [其他] Shadow Rocket | 2.2.61 | Karbin-Store | 16.9 MB |
+| 1051 | [其他] Shadow War | 1.0.40 | Karbin-Store | 133.5 MB |
+| 1052 | [其他] SHADOWGUN | 1.7.0 | Karbin-Store | 268.1 MB |
+| 1053 | [其他] ShadowLink_4.3.8_仅砸壳 | 4.3.8 | 情海网盘 | 17.4 MB |
+| 1054 | [其他] Shape | 3.34 | AppTesters | 8.7 MB |
+| 1055 | [其他] Shapeyard | 5.35.2 | AppTesters | 94.3 MB |
+| 1056 | [其他] Shapr3D | 26.200.0 | AppTesters | 1.2 GB |
+| 1057 | [其他] Shapy | 10.5.0 | AppTesters | 39.2 MB |
+| 1058 | [其他] SHAREit Pro | 2.8.76 | Karbin-Store | 33.6 MB |
+| 1059 | [其他] ShiftWorkCal | 2025.3.0 | AppTesters | 18.3 MB |
+| 1060 | [其他] Shinobi | 1.2.6 | AppTesters | 63.6 MB |
+| 1061 | [其他] Shoof | 2.0.12 | Karbin-Store | 20.0 MB |
+| 1062 | [其他] ShowMania | 1.0.0 | 情海网盘 | 13.1 MB |
+| 1063 | [其他] SHRED | 6.0.2 | AppTesters | 100.1 MB |
+| 1064 | [其他] SHScan_64_3.8.56 | 3.8.56 | 情海网盘 | 39.8 MB |
+| 1065 | [其他] ShutEye | 3.6.5 | AppTesters | 613.3 MB |
+| 1066 | [其他] Sid Meier's Civilization® VI | 1.4.7 | 酷卡源 | 2.9 GB |
+| 1067 | [其他] SideloadKeychainFix | 1.0 | IttzA7aa | 68.6 KB |
+| 1068 | [其他] SideStore | 0.7.0 | SideStore Team | 29.3 MB |
+| 1069 | [其他] SigStick | 5.32.2 | AppTesters | 56.5 MB |
+| 1070 | [其他] SimpleKFD15 | 1.0.0 | 情海网盘 | 2.4 MB |
+| 1071 | [其他] SimpleKFD_iPad_v104 | 1.0.0 | 情海网盘 | 22.4 MB |
+| 1072 | [其他] SimpleLive_1.4.8 | 1.4.8 | 情海网盘 | 17.4 MB |
+| 1073 | [其他] SimplePi | 4.0.1 | AppTesters | 10.1 MB |
+| 1074 | [其他] simpletimer | 3.23 | AppTesters | 179.2 MB |
+| 1075 | [其他] simpleweather | 3.54 | AppTesters | 222.7 MB |
+| 1076 | [其他] SimplyDraw | 1.28.0 | AppTesters | 58.1 MB |
+| 1077 | [其他] SimplyGuitar | 10.32.2 | AppTesters | 151.6 MB |
+| 1078 | [其他] SimplyPiano | 9.11.11 | AppTesters | 154.4 MB |
+| 1079 | [其他] SimplySing | 3.2.7 | AppTesters | 114.9 MB |
+| 1080 | [其他] SixPack Premium | 1.22.0 | Karbin-Store | 246.2 MB |
+| 1081 | [其他] SixPackAbsAbsWorkout | 1.49.0 | AppTesters | 190.1 MB |
+| 1082 | [其他] SizeSnap | 2.10.0 | Karbin-Store | 19.3 MB |
+| 1083 | [其他] Sketchar | 11.0.1 | AppTesters | 152.7 MB |
+| 1084 | [其他] Sky Gamblers - Storm Raiders 2 | 1.1.5 | Karbin-Store | 1.3 GB |
+| 1085 | [其他] SkyGuide | 13.1.2 | AppTesters | 295.9 MB |
+| 1086 | [其他] Slaughter: The Lost Outpost | 1.3 | Karbin-Store | 709.2 MB |
+| 1087 | [其他] Sleep | 2.7.15 | IttzA7aa | 71.8 MB |
+| 1088 | [其他] SleepCycle | 6.26.470 | AppTesters | 200.9 MB |
+| 1089 | [其他] SleepMonitor | 2.7.6 | AppTesters | 328.3 MB |
+| 1090 | [其他] SleepTown_3.3.8 | 3.3.8 | 情海网盘 | 44.7 MB |
+| 1091 | [其他] Sleepwave | 3.2.22 | AppTesters | 156.4 MB |
+| 1092 | [其他] Sleepzy | 3.46.11 | IttzA7aa | 129.2 MB |
+| 1093 | [其他] SlideShow | 5.6.49 | AppTesters | 116.7 MB |
+| 1094 | [其他] SlideShowMakerPublic | 3.0 | AppTesters | 139.1 MB |
+| 1095 | [其他] Slopes | 2026.21 | AppTesters | 101.5 MB |
+| 1096 | [其他] Smallpdf | 1.53.60 | AppTesters | 103.3 MB |
+| 1097 | [其他] Smart Chat_1.20 | 1.20.0 | 情海网盘 | 79.5 MB |
+| 1098 | [其他] SmartReceipts | 5.13.1 | AppTesters | 135.3 MB |
+| 1099 | [其他] smpro | 5.7 | AppTesters | 270.0 MB |
+| 1100 | [其他] SMPro_5.1_解锁版 | 5.1.0 | 情海网盘 | 252.3 MB |
+| 1101 | [其他] SMPro_5.3 | 5.3.0 | 情海网盘 | 275.9 MB |
+| 1102 | [其他] SMPRO_5.5_破解版 | 5.5.0 | 情海网盘 | 287.3 MB |
+| 1103 | [其他] SnapBG | 2.3.3 | AppTesters | 40.9 MB |
+| 1104 | [其他] Snapcalc | 1.47.10 | IttzA7aa | 42.0 MB |
+| 1105 | [其他] Snapchat_12.73.0.39-1 | 12.73.0 | 情海网盘 | 107.3 MB |
+| 1106 | [其他] SnapCut | 1.1.1 | AppTesters | 234.8 MB |
+| 1107 | [其他] SnapEdit | 6.32 | AppTesters | 144.9 MB |
+| 1108 | [其他] Sniper | 1.12 | Karbin-Store | 583.7 MB |
+| 1109 | [其他] Sniper3D | 4.58.1 | Karbin-Store | 132.4 MB |
+| 1110 | [其他] SnoreLab | 6.6.1 | AppTesters | 171.8 MB |
+| 1111 | [其他] SNOW | 15.5.6 | AppTesters | 177.8 MB |
+| 1112 | [其他] SNOW_12.4.7 | 12.4.7 | 情海网盘 | 103.1 MB |
+| 1113 | [其他] SocialStats | 4.0.0 | AppTesters | 22.2 MB |
+| 1114 | [其他] SODA | 10.5.0 | AppTesters | 173.8 MB |
+| 1115 | [其他] Sofa | 5.5 | AppTesters | 215.0 MB |
+| 1116 | [其他] SofaTime | 7.1.1 | AppTesters | 73.5 MB |
+| 1117 | [其他] SolarWatch | 2026.15 | AppTesters | 49.3 MB |
+| 1118 | [其他] SolidStarts | 3.6.10 | AppTesters | 80.3 MB |
+| 1119 | [其他] SongInfos | 1.35.1 | AppTesters | 20.8 MB |
+| 1120 | [其他] SoundLab | 2.11.7 | AppTesters | 140.2 MB |
+| 1121 | [其他] Soundscape | 9.5.9 | AppTesters | 60.2 MB |
+| 1122 | [其他] Space Survivor | 1.3.8 | Karbin-Store | 160.3 MB |
+| 1123 | [其他] Spark | 3.10.8 | IttzA7aa | 179.7 MB |
+| 1124 | [其他] Speak4Me | 6.2.3 | AppTesters | 81.7 MB |
+| 1125 | [其他] SpeakTranslate | 6.0.64 | AppTesters | 38.3 MB |
+| 1126 | [其他] Spectra | 1.5.6 | Karbin-Store | 33.7 MB |
+| 1127 | [其他] Speedometer | 9.1.3 | AppTesters | 40.0 MB |
+| 1128 | [其他] Speedtest | 7.0.2 | AppTesters | 52.6 MB |
+| 1129 | [其他] Speedtest_5.1.0 | 5.1.0 | 情海网盘 | 58.4 MB |
+| 1130 | [其他] Speedtest_5.2.3_全局去广告 | 5.2.3 | 情海网盘 | 49.4 MB |
+| 1131 | [其他] Spiik | 1.0.111 | AppTesters | 19.7 MB |
+| 1132 | [其他] Splash | 2.1.9 | AppTesters | 210.6 MB |
+| 1133 | [其他] Splice | 4.28.75 | AppTesters | 101.7 MB |
+| 1134 | [其他] Split View | 1.1.147 | Karbin-Store | 14.9 MB |
+| 1135 | [其他] SplitPic | 6.0.3 | Karbin-Store | 42.5 MB |
+| 1136 | [其他] Spoke | 2.4.8 | AppTesters | 133.7 MB |
+| 1137 | [其他] Spool | 1.15 | AppTesters | 63.7 MB |
+| 1138 | [其他] SpotilifeC.v1.2.3_v8.6.42 | 1.2.3 | 情海网盘 | 46.8 MB |
+| 1139 | [其他] SpotilifeC_8.6.42 | 8.6.42 | 情海网盘 | 46.8 MB |
+| 1140 | [其他] Spreadsheets | 1.0.35 | Karbin-Store | 3.7 MB |
+| 1141 | [其他] SquareDude | 1.7 | AppTesters | 22.9 MB |
+| 1142 | [其他] Star Rover-5.3.1 | 5.3.1 | 情海网盘 | 46.0 MB |
+| 1143 | [其他] StatusMagic1.0汉化版 | 1.0.0 | 情海网盘 | 1.2 MB |
+| 1144 | [其他] Stay | 2.9.26 | AppTesters | 38.6 MB |
+| 1145 | [其他] Stellarium | 1.16.1 | AppTesters | 329.1 MB |
+| 1146 | [其他] Stemz | 6.00.07 | AppTesters | 301.5 MB |
+| 1147 | [其他] Steps | 6.1 | AppTesters | 8.4 MB |
+| 1148 | [其他] Steps Beasts_1.1.0 | 1.1.0 | 情海网盘 | 17.5 MB |
+| 1149 | [其他] Steps4Dogs | 1.0.9 | AppTesters | 28.0 MB |
+| 1150 | [其他] StepsApp | 8.11.1 | AppTesters | 219.7 MB |
+| 1151 | [其他] Stepz | 4.10.36 | AppTesters | 28.1 MB |
+| 1152 | [其他] StickmanParty | 2.4.1 | Karbin-Store | 77.6 MB |
+| 1153 | [其他] Stiiitch | 2.3.2 | AppTesters | 37.2 MB |
+| 1154 | [其他] StikNES | 5.2 | StikNES Team | 478.5 KB |
+| 1155 | [其他] Stippl | 2.0.81 | AppTesters | 74.4 MB |
+| 1156 | [其他] Stndrd | 4.1.67 | AppTesters | 95.6 MB |
+| 1157 | [其他] stoic | 2025.49 | AppTesters | 139.5 MB |
+| 1158 | [其他] Storage Cleaner | 2.3.15 | Karbin-Store | 24.5 MB |
+| 1159 | [其他] Store Manager Simualtor | 0.28 | Karbin-Store | 90.2 MB |
+| 1160 | [其他] Story Font | 2.74 | Karbin-Store | 108.8 MB |
+| 1161 | [其他] StoryFont | 3.1.7 | AppTesters | 38.2 MB |
+| 1162 | [其他] Streaks | 11.2.0 | AppTesters | 301.0 MB |
+| 1163 | [其他] Streeme | 2.0.10 | Karbin-Store | 19.6 MB |
+| 1164 | [其他] StressWatch | 3.4.10 | AppTesters | 352.6 MB |
+| 1165 | [其他] StretchingExercises | 1.1.19 | AppTesters | 91.7 MB |
+| 1166 | [其他] Structured | 3.7.2 | Karbin-Store | 0 B |
+| 1167 | [其他] Studio_8.7.1砸壳 | 8.7.1 | 情海网盘 | 65.1 MB |
+| 1168 | [其他] Stumble Guys Hack | 0.78.5 | Karbin-Store | 794.5 MB |
+| 1169 | [其他] Subway Surf | 3.39.0 | Karbin-Store | 153.8 MB |
+| 1170 | [其他] Sumato | 1.6.1 | AppTesters | 26.5 MB |
+| 1171 | [其他] Summarify | 3.12.0 | AppTesters | 22.7 MB |
+| 1172 | [其他] SummaryAI | 2.9.3 | AppTesters | 107.7 MB |
+| 1173 | [其他] Sunlitt | 4.9.8 | AppTesters | 109.9 MB |
+| 1174 | [其他] Super-砸壳 | 1.0.0 | 情海网盘 | 79.7 MB |
+| 1175 | [其他] Super_4.9.1 | 4.9.1 | 情海网盘 | 85.2 MB |
+| 1176 | [其他] superagent | 4.7.9 | AppTesters | 31.3 MB |
+| 1177 | [其他] Superplay | 1.0.31 | IttzA7aa | 41.0 MB |
+| 1178 | [其他] Supershift | 2025.2 | IttzA7aa | 33.9 MB |
+| 1179 | [其他] Suret | 5.5.8 | Karbin-Store | 29.9 MB |
+| 1180 | [其他] Survival Evolved | 2.0.26 | Karbin-Store | 1.7 GB |
+| 1181 | [其他] Swamp Attack 2 | 1.0.69 | Karbin-Store | 173.6 MB |
+| 1182 | [其他] Swift C001APK | 2.3.1 | AsrielXuwu | 10.1 MB |
+| 1183 | [其他] Swiftgram | 11.5.2 | Karbin-Store | 61.1 MB |
+| 1184 | [其他] SwiftyCompiler | 9.19 | AppTesters | 31.1 MB |
+| 1185 | [其他] Swipe Guru | 2.2 | Karbin-Store | 34.3 MB |
+| 1186 | [其他] SwipeMix | 2.14.0 | AppTesters | 75.0 MB |
+| 1187 | [其他] swipewipe | 3.5.6 | AppTesters | 110.4 MB |
 | 1188 | [其他] Taichi Panda | 6.6.0 | Karbin-Store | 461.3 MB |
 | 1189 | [其他] Tailor_2.1.1 | 2.1.1 | 情海网盘 | 15.0 MB |
 | 1190 | [其他] Taio 1.68.0 解锁会员 | 1.68.0 | 情海网盘 | 13.7 MB |
@@ -2645,9 +2645,9 @@
 | 2636 | [系统工具] GGGateway | 0.2.0 | GoldenglowMeow | 4.0 MB |
 | 2637 | [系统工具] Halo-CE-IOS | 0.2.118 | SnailBBQ | 12.5 MB |
 | 2638 | [系统工具] Harbour | 4.2.9 | rrroyal | 8.2 MB |
-| 2639 | [系统工具] huawei-watch-sideload-ios | 1.5.2 | burak4arslan | 2.4 MB |
+| 2639 | [系统工具] huawei-watch-sideload-ios | 1.5.3 | burak4arslan | 2.6 MB |
 | 2640 | [系统工具] iap2loc | 0.2.3 | D1ngtalk | 3.9 MB |
-| 2641 | [系统工具] iDesk | 0.7.1 | Kryvanta | 10.4 MB |
+| 2641 | [系统工具] iDesk | 0.7.2 | Kryvanta | 10.4 MB |
 | 2642 | [系统工具] ImmortalizerTS | 1.0 | sergealagon | 84.8 KB |
 | 2643 | [系统工具] InjectWeChat | 1.1 | 酷卡源 | 6.0 MB |
 | 2644 | [系统工具] inst计算器_2.1.0 | 2.1.0 | 情海网盘 | 6.0 MB |
@@ -2701,356 +2701,357 @@
 | 2692 | [系统工具] SideInstaller | 2.4.1 | FrizzleM | 11.4 MB |
 | 2693 | [系统工具] SideStore-zh-Hans | 0.7.0 | SheldonJoO | 26.7 MB |
 | 2694 | [系统工具] Speaka | 9.9.112 | JohnJailbreak | 728.1 KB |
-| 2695 | [系统工具] Swipterm | 1.0 | swipt-automation | 26.3 MB |
-| 2696 | [系统工具] TaioPro_1.68.0_MD 编辑工具砸壳 | 1.68.0 | 情海网盘 | 13.7 MB |
-| 2697 | [系统工具] TetherlessiOS | 1.2.6 | pwnapplehat | 6.9 MB |
-| 2698 | [系统工具] Tims-Cooked | 0.6 | ramonburf | 3.2 MB |
-| 2699 | [系统工具] TrollAppDuplicator | 1.1 | 酷卡源 | 1.0 MB |
-| 2700 | [系统工具] TrollApps | 2.3 | TheResonanceTeam | 5.3 MB |
-| 2701 | [系统工具] TrollAppsTV | 0.92 | TheResonanceTeam | 10.8 MB |
-| 2702 | [系统工具] TrollFools | 2.12 | Lessica | 5.5 MB |
-| 2703 | [系统工具] TrollFools 巨魔注入器 修改版 | 4.3 | 小王子源 | 8.0 MB |
-| 2704 | [系统工具] TrollFools14 | 2.3 | 酷卡源 | 5.1 MB |
-| 2705 | [系统工具] TrollInstallerX | 1.0 | IttzA7aa | 0 B |
-| 2706 | [系统工具] TrollRecorder | 4.7.5 | owngoal-dev | 17.1 MB |
-| 2707 | [系统工具] TrollSpeed | 2.0 | Lessica | 437.8 KB |
-| 2708 | [系统工具] unsigned-ipa-cn | 33.4.0 | Taosky | 479.9 MB |
-| 2709 | [系统工具] Unzip解压缩 | 5.15 | 小王子源 | 45.7 MB |
-| 2710 | [系统工具] VasSonic | 3.0.0 | Tencent | 187.3 KB |
-| 2711 | [系统工具] VexSign | 1.2.1 | iyanmahbub | 31.3 MB |
-| 2712 | [系统工具] VexSign2 | 1.2.1 | raynmahbub | 31.3 MB |
-| 2713 | [系统工具] W0lfSword | 1.4.0 | kaffeindecaf | 13.4 MB |
-| 2714 | [系统工具] Wander | 1.0 | faisal-nabulsi | 21.2 MB |
-| 2715 | [系统工具] WatchRegion | 0.4.0 | LogicSense1 | 282.6 KB |
-| 2716 | [系统工具] waypoint-lab | 1.0 | 0xProbabillity | 1.2 MB |
-| 2717 | [系统工具] WCMigrate | 1.0.3 | yangokok886 | 1.8 MB |
-| 2718 | [系统工具] WorkPlot | 1.0 | gievano | 10.3 MB |
-| 2719 | [系统工具] WorkTweaks | 7.0 | adnan120hz | 81.3 MB |
-| 2720 | [系统工具] worsefiles-ios | 1.0.11 | fucknima | 1.1 MB |
-| 2721 | [系统工具] worstgestalt | 2.0 | GoldensHQ | 2.0 MB |
-| 2722 | [系统工具] WQFiles | 0.9.40 | kolbicz | 2.3 MB |
-| 2723 | [系统工具] WQFiles-CN | 0.9 | Kianuni | 351.7 KB |
-| 2724 | [系统工具] ZK助手_4.8.2 | 4.8.2 | 情海网盘 | 28.3 MB |
-| 2725 | [系统工具] 倒班助手_4.4.7_去广告 | 4.4.7 | 情海网盘 | 71.6 MB |
-| 2726 | [系统工具] 充电助手_3.1.0高级会员 | 3.1.0 | 情海网盘 | 14.9 MB |
-| 2727 | [系统工具] 免越狱去除手势横条（支持iOS15-16.1.2） | 16.1.2 | 情海网盘 | 752.1 KB |
-| 2728 | [系统工具] 免越狱空白dock栏（支持iOS15-16.1.2） | 16.1.2 | 情海网盘 | 608.6 KB |
-| 2729 | [系统工具] 哈里内存助手 | 1 | 酷卡源 | 1.0 MB |
-| 2730 | [系统工具] 哔哔助手_1.0.29 | 1.0.29 | 情海网盘 | 5.9 MB |
-| 2731 | [系统工具] 商米助手_1.31.3 | 1.31.3 | 情海网盘 | 41.2 MB |
-| 2732 | [系统工具] 小工具集合_6.3.4_破解版 | 6.3.4 | 情海网盘 | 33.6 MB |
-| 2733 | [系统工具] 小巧工具箱 | 1.0.0 | 情海网盘 | 28.4 MB |
-| 2734 | [系统工具] 小明计算器 | 1.0.0 | 情海网盘 | 7.2 MB |
-| 2735 | [系统工具] 小明计算器_4.0 | 4.0.0 | 情海网盘 | 8.0 MB |
-| 2736 | [系统工具] 小明计算器_4.0（crack） | 4.0.0 | 情海网盘 | 8.0 MB |
-| 2737 | [系统工具] 小明计算器_4.解锁98元终身vip | 1.0.0 | 情海网盘 | 7.2 MB |
-| 2738 | [系统工具] 小明计算器VIP_9.9破解版 | 9.9.0 | 情海网盘 | 7.2 MB |
-| 2739 | [系统工具] 度量计时工具8合1 | 1.0.0 | 情海网盘 | 18.3 MB |
-| 2740 | [系统工具] 快捷键盘_1.2.0 | 1.2.0 | 情海网盘 | 2.3 MB |
-| 2741 | [系统工具] 手心输入法_3.0.0_仅砸壳 | 3.0.0 | 情海网盘 | 27.4 MB |
-| 2742 | [系统工具] 拒之_2.1.3_骚扰电话批量拦截助手 | 2.1.3 | 情海网盘 | 45.8 MB |
-| 2743 | [系统工具] 搜狗输入法11.23_解锁付费皮肤字体 | 11.23.0 | 情海网盘 | 85.9 MB |
-| 2744 | [系统工具] 搜狗输入法_11.23.0 | 11.23.0 | 情海网盘 | 85.9 MB |
-| 2745 | [系统工具] 搜狗输入法_11.34.2_破解版 | 11.34.2 | 情海网盘 | 90.6 MB |
-| 2746 | [系统工具] 搜狗输入法_11.44.0_内购破解 | 11.44.0 | 情海网盘 | 91.3 MB |
-| 2747 | [系统工具] 搜狗输入法_11.49.3_内购破解 | 11.49.3 | 情海网盘 | 95.9 MB |
-| 2748 | [系统工具] 搜狗输入法_11.50.0_内购破解 | 11.50.0 | 情海网盘 | 95.4 MB |
-| 2749 | [系统工具] 搜狗输入法_11.52.0_内购破解 | 11.52.0 | 情海网盘 | 95.4 MB |
-| 2750 | [系统工具] 搜狗输入法_11.54.0_内购破解 | 11.54.0 | 情海网盘 | 96.2 MB |
-| 2751 | [系统工具] 文件大师_2.14 | 2.14.0 | 情海网盘 | 40.3 MB |
-| 2752 | [系统工具] 智能工具_3.6 | 3.6.0 | 情海网盘 | 10.6 MB |
-| 2753 | [系统工具] 果粉助手_1.0.0 | 1.0.0 | 情海网盘 | 14.6 MB |
-| 2754 | [系统工具] 正气-戒色助手_6.6.10 | 6.6.10 | 情海网盘 | 37.6 MB |
-| 2755 | [系统工具] 测量工具_1.1.0 | 1.1.0 | 情海网盘 | 18.6 MB |
-| 2756 | [系统工具] 海拔测量仪_2.6 | 2.6.0 | 情海网盘 | 14.1 MB |
-| 2757 | [系统工具] 电池助手_1.0.7 | 1.0.7 | 情海网盘 | 62.6 KB |
-| 2758 | [系统工具] 百度输入法_11.6.8 | 11.6.8 | 情海网盘 | 48.9 MB |
-| 2759 | [系统工具] 移除自签证书限制_1.0 | 1.0.0 | 情海网盘 | 198.3 KB |
-| 2760 | [系统工具] 美团点餐助手_5.69.1001_多开版 | 5.69.1001 | 情海网盘 | 58.6 MB |
-| 2761 | [系统工具] 解压专家 | 1.0.0 | 情海网盘 | 26.7 MB |
-| 2762 | [系统工具] 解压专家_6.4.5_破解版 | 6.4.5 | 情海网盘 | 82.0 MB |
-| 2763 | [系统工具] 解压专家_6.4.7_解锁永久vip | 6.4.7 | 情海网盘 | 77.2 MB |
-| 2764 | [系统工具] 解压专家_6.5.1 | 6.5.1 | 情海网盘 | 78.9 MB |
-| 2765 | [系统工具] 解压专家_Pro_5.5.7 | 5.5.7 | 情海网盘 | 25.5 MB |
-| 2766 | [系统工具] 解压缩专家_2.0 | 2.0.0 | 情海网盘 | 17.4 MB |
-| 2767 | [系统工具] 计算器π_1.0 | 1.0.0 | 情海网盘 | 19.3 MB |
-| 2768 | [系统工具] 讯飞输入法_13.1.3436_内购破解 | 13.1.3436 | 情海网盘 | 152.3 MB |
-| 2769 | [系统工具] 讯飞输入法_13.1.3446_内购破解 | 13.1.3446 | 情海网盘 | 154.8 MB |
-| 2770 | [系统工具] 讯飞输入法_13.1.3450_内购破解 | 13.1.3450 | 情海网盘 | 154.6 MB |
-| 2771 | [系统工具] 讯飞输入法_13.1.3452 | 13.1.3452 | 情海网盘 | 162.6 MB |
-| 2772 | [系统工具] 语音文字助手_1.4 | 1.4.0 | 情海网盘 | 2.3 MB |
-| 2773 | [系统工具] 转换助手_2.1 | 2.1.0 | 情海网盘 | 14.5 MB |
-| 2774 | [系统工具] 转转_11.1.1_广告加速 | 11.1.1 | 情海网盘 | 97.0 MB |
-| 2775 | [系统工具] 转转大师pdf转换器 | 1.0.0 | 情海网盘 | 3.0 MB |
-| 2776 | [系统工具] 门对春贴助手_3.1.0 | 3.1.0 | 情海网盘 | 70.0 MB |
-| 2777 | [系统工具] 鲨漏助手_1.0.6 | 1.0.6 | 情海网盘 | 10.7 MB |
-| 2778 | [系统工具] 龙猫工具大师_5.1.0_登陆破解 | 5.1.0 | 情海网盘 | 70.8 MB |
-| 2779 | [网络工具] 123云盘_2.1.6 | 2.1.6 | 情海网盘 | 73.7 MB |
-| 2780 | [网络工具] airhand | 0.4.2 | sqlpxc | 6.8 MB |
-| 2781 | [网络工具] AlohaVPN | 2.6.3 | AppTesters | 161.3 MB |
-| 2782 | [网络工具] biolearn | 4.0 | Isaaccoding | 2.1 MB |
-| 2783 | [网络工具] biubiu加速器_2.30.1 | 2.30.1 | 情海网盘 | 34.0 MB |
-| 2784 | [网络工具] biubiu加速器_4.40.4_解锁会员 | 4.40.4 | 情海网盘 | 78.9 MB |
-| 2785 | [网络工具] Bloons TD | 6.42.2 | Karbin-Store | 65.3 MB |
-| 2786 | [网络工具] Clash of Clans | 1.0 | IttzA7aa | 0 B |
-| 2787 | [网络工具] Clash Royal | 1.0 | IttzA7aa | 0 B |
-| 2788 | [网络工具] Dramora | 1.4.39 | DearLicy | 10.7 MB |
-| 2789 | [网络工具] ES文件浏览器2.2.1解锁Pro | 2.2.1 | 情海网盘 | 65.1 MB |
-| 2790 | [网络工具] ES文件浏览器_2.2.1_Crack | 2.2.1 | 情海网盘 | 65.1 MB |
-| 2791 | [网络工具] ES浏览器_2.6.0 | 2.6.0 | 情海网盘 | 9.8 MB |
-| 2792 | [网络工具] ES浏览器_2.6.3_解锁会员 | 2.6.3 | 情海网盘 | 99.2 MB |
-| 2793 | [网络工具] everdale-forever-downloads | 12.00 | 01193p | 226.7 MB |
-| 2794 | [网络工具] FlowDownload-Releases | 2.0.0 | Muhammad-Favel | 12.7 MB |
-| 2795 | [网络工具] Focus浏览器Pro | 1.0.0 | 情海网盘 | 10.7 MB |
-| 2796 | [网络工具] Gear 浏览器_6.10.3 | 6.10.3 | 情海网盘 | 16.3 MB |
-| 2797 | [网络工具] Gear 浏览器_6.10.5 | 6.10.5 | 情海网盘 | 15.6 MB |
-| 2798 | [网络工具] Gear 浏览器_6.11.0 | 6.11.0 | 情海网盘 | 18.3 MB |
-| 2799 | [网络工具] Gear_5.8.5浏览器破解版 | 5.8.5 | 情海网盘 | 12.6 MB |
-| 2800 | [网络工具] GitHub_1.168.0_16系统专用 | 1.168.0 | 情海网盘 | 58.9 MB |
-| 2801 | [网络工具] GitHub_1.175.0 | 1.175.0 | 情海网盘 | 57.0 MB |
-| 2802 | [网络工具] GitHub_1.74.0_14系统专用 | 1.74.0 | 情海网盘 | 31.2 MB |
-| 2803 | [网络工具] GitHub_1.78.0 | 1.78.0 | 情海网盘 | 30.3 MB |
-| 2804 | [网络工具] GI加速器_1.0.4 | 1.0.4 | 情海网盘 | 16.7 MB |
-| 2805 | [网络工具] gopeed | 2.0.0 | GopeedLab | 39.2 MB |
-| 2806 | [网络工具] Http Catcher(网球)_2.8.0_代理工具 | 2.8.0 | 情海网盘 | 8.2 MB |
-| 2807 | [网络工具] iosdm | 1.0 | amiamii1983 | 1.0 MB |
-| 2808 | [网络工具] IP-COM WiFi_1.1.8 | 1.1.8 | 情海网盘 | 23.4 MB |
-| 2809 | [网络工具] iSSH_2_2.14.6 | 2.14.6 | 情海网盘 | 5.6 MB |
-| 2810 | [网络工具] lantern | 11.0.1 | getlantern | 88.4 MB |
-| 2811 | [网络工具] Loon | 3.2.5 | Karbin-Store | 22.6 MB |
-| 2812 | [网络工具] Lowex | 1.7.25 | Kiwareu | 4.1 MB |
-| 2813 | [网络工具] MelonVPNPublic | 3.3.20 | AppTesters | 17.7 MB |
-| 2814 | [网络工具] meow-ios | 1.3.0 | meow-rs | 13.7 MB |
-| 2815 | [网络工具] ModShelf | 1.1.3 | shplash | 4.8 MB |
-| 2816 | [网络工具] moonlight-ios | 0.9.2 | moonlight-stream | 2.0 MB |
-| 2817 | [网络工具] open-screen-sharing | 1.0 | nekohasekai | 11.3 MB |
-| 2818 | [网络工具] OpenParsec | 1.0 | NearFrame | 4.3 MB |
-| 2819 | [网络工具] OPUS VPN Hack | 1.8.8 | Karbin-Store | 14.9 MB |
-| 2820 | [网络工具] OpusVpn | 1.9.0 | IttzA7aa | 14.9 MB |
-| 2821 | [网络工具] OurPlay加速器_1.1.4 | 1.1.4 | 情海网盘 | 2.7 MB |
-| 2822 | [网络工具] PostBox-0.8.1中文版未越狱插件下载器 | 0.8.1 | 情海网盘 | 8.1 MB |
-| 2823 | [网络工具] PPHub for github2.7.6开发者必备 | 2.7.6 | 情海网盘 | 3.7 MB |
-| 2824 | [网络工具] SpeedTest测速_4.5.2解锁版 | 4.5.2 | 情海网盘 | 44.0 MB |
-| 2825 | [网络工具] Speedtest测速_5.2.1_去广告 | 5.2.1 | 情海网盘 | 60.2 MB |
-| 2826 | [网络工具] Surge | 5.8.3 | IttzA7aa | 39.6 MB |
-| 2827 | [网络工具] Surge5.8.3 | 5.8.3 | 情海网盘 | 39.0 MB |
-| 2828 | [网络工具] Surge_5.8.31_破解版 | 5.8.31 | 情海网盘 | 39.0 MB |
-| 2829 | [网络工具] t-box-for-torbox | 0.8.0 | maniac75 | 2.0 MB |
-| 2830 | [网络工具] Tenda WiFi_4.4 | 4.4.0 | 情海网盘 | 48.6 MB |
-| 2831 | [网络工具] TORVPN | 12.8 | AppTesters | 169.6 MB |
-| 2832 | [网络工具] TVBox-tvs | 1.2.10 | yuluoos | 34.2 MB |
-| 2833 | [网络工具] UC浏览器_17.1.6 | 17.1.6 | 情海网盘 | 288.8 MB |
-| 2834 | [网络工具] USBridge-Remote | 3.2.99 | USBridge-Technologies | 23.7 MB |
-| 2835 | [网络工具] vk-turn-proxy-ios | 1.0 | anton48 | 13.7 MB |
-| 2836 | [网络工具] WebSSH | 31.5 | AppTesters | 82.2 MB |
-| 2837 | [网络工具] wenxi | 2.6.0 | z7786 | 38.5 MB |
-| 2838 | [网络工具] WiFi万能钥匙_1.0.2_去广告 | 1.0.2 | 情海网盘 | 26.2 MB |
-| 2839 | [网络工具] WiFi万能钥匙_1.9.2 | 1.9.2 | 情海网盘 | 43.2 MB |
-| 2840 | [网络工具] WiFi万能钥匙_2.2.5 | 2.2.5 | 情海网盘 | 46.2 MB |
-| 2841 | [网络工具] WiFi分享管家_1.2.1 | 1.2.1 | 情海网盘 | 1.9 MB |
-| 2842 | [网络工具] WiFi助手_1.7.2_破解版 | 1.7.2 | 情海网盘 | 3.0 MB |
-| 2843 | [网络工具] YVR网络助手_1.0.1 | 1.0.1 | 情海网盘 | 11.9 MB |
-| 2844 | [网络工具] 乐视路由器_1.3.5 | 1.3.5 | 情海网盘 | 4.2 MB |
-| 2845 | [网络工具] 云播浏览器_3.5 | 3.5.0 | 情海网盘 | 11.2 MB |
-| 2846 | [网络工具] 亚瑟浏览器-12.5 | 12.5.0 | 情海网盘 | 32.9 MB |
-| 2847 | [网络工具] 亚瑟浏览器_11.6 | 11.6.0 | 情海网盘 | 36.8 MB |
-| 2848 | [网络工具] 亚瑟浏览器_8.2解锁版 | 8.2.0 | 情海网盘 | 19.7 MB |
-| 2849 | [网络工具] 亚瑟浏览器_8.5砸壳 | 8.5.0 | 情海网盘 | 16.5 MB |
-| 2850 | [网络工具] 全球网测_2.1.2 | 2.1.2 | 情海网盘 | 4.1 MB |
-| 2851 | [网络工具] 全球网测_2.1.3 | 2.1.3 | 情海网盘 | 4.1 MB |
-| 2852 | [网络工具] 华硕路由器_1.9.4 | 1.9.4 | 情海网盘 | 164.6 MB |
-| 2853 | [网络工具] 向日葵-远程控制 | 1.0.0 | 情海网盘 | 53.1 MB |
-| 2854 | [网络工具] 品质宽带助手_7.1.0 | 7.1.0 | 情海网盘 | 68.1 MB |
-| 2855 | [网络工具] 天翼云盘_10.2.3 | 10.2.3 | 情海网盘 | 280.9 MB |
-| 2856 | [网络工具] 夸克_6.10.1_砸壳 | 6.10.1 | 情海网盘 | 152.0 MB |
-| 2857 | [网络工具] 夸克_7.3.6 | 7.3.6 | 情海网盘 | 179.2 MB |
-| 2858 | [网络工具] 夸克净化版_6.8.6 | 6.8.6 | 情海网盘 | 148.2 MB |
-| 2859 | [网络工具] 奇游加速器_3.0.9砸壳 | 3.0.9 | 情海网盘 | 77.5 MB |
-| 2860 | [网络工具] 官替百度网盘_11.14.0导出+VIP | 11.14.0 | 情海网盘 | 109.3 MB |
-| 2861 | [网络工具] 小移WiFi_2.2.0 | 2.2.0 | 情海网盘 | 15.9 MB |
-| 2862 | [网络工具] 小米WiFi_5.2.22 | 5.2.22 | 情海网盘 | 51.7 MB |
-| 2863 | [网络工具] 小速路由助手_1.2.2 | 1.2.2 | 情海网盘 | 7.3 MB |
-| 2864 | [网络工具] 布可智能浏览器_1.0.4 | 1.0.4 | 情海网盘 | 61.3 MB |
-| 2865 | [网络工具] 必联路由器_1.0.5 | 1.0.5 | 情海网盘 | 12.8 MB |
-| 2866 | [网络工具] 指尖浏览器_1.5 | 1.5.0 | 情海网盘 | 30.1 MB |
-| 2867 | [网络工具] 搜图神器_解锁会员才能下载的素材_去广告 | 1.0.0 | 情海网盘 | 5.7 MB |
-| 2868 | [网络工具] 李白浏览器_1.6 | 1.6.0 | 情海网盘 | 19.6 MB |
-| 2869 | [网络工具] 松鼠下载_2.0.0 | 2.0.0 | 情海网盘 | 38.9 MB |
-| 2870 | [网络工具] 极迅路由_4.3.7 | 4.3.7 | 情海网盘 | 33.8 MB |
-| 2871 | [网络工具] 水星WiFi_4.1.3 | 4.1.3 | 情海网盘 | 7.1 MB |
-| 2872 | [网络工具] 水星路由_1.0.10 | 1.0.10 | 情海网盘 | 780.2 KB |
-| 2873 | [网络工具] 测网速_3.7.5_去广告 | 3.7.5 | 情海网盘 | 20.5 MB |
-| 2874 | [网络工具] 测网速_3.7.6_去广告 | 3.7.6 | 情海网盘 | 21.3 MB |
-| 2875 | [网络工具] 浏览器-Gear_6.12.4 | 6.12.4 | 情海网盘 | 15.6 MB |
-| 2876 | [网络工具] 海康WiFi_2.3.100 | 2.3.100 | 情海网盘 | 32.5 MB |
-| 2877 | [网络工具] 爱斐路由器_1.3 | 1.3.0 | 情海网盘 | 5.7 MB |
-| 2878 | [网络工具] 猎豹浏览器 | 1.0.0 | 情海网盘 | 13.1 MB |
-| 2879 | [网络工具] 百度网盘 | 11.14.0 | 小王子源 | 113.0 MB |
-| 2880 | [网络工具] 百度网盘-12.7.5-砸壳 | 12.7.5 | 情海网盘 | 146.1 MB |
-| 2881 | [网络工具] 百度网盘-下载如果限速暂停再开始 | 1.0.0 | 情海网盘 | 59.7 MB |
-| 2882 | [网络工具] 百度网盘8.4.0破解版 | 8.4.0 | 情海网盘 | 72.2 MB |
-| 2883 | [网络工具] 百度网盘_11.14.0_VIP破解版 | 11.14.0 | 情海网盘 | 108.4 MB |
-| 2884 | [网络工具] 百度网盘_11.49.0-砸壳 | 11.49.0 | 情海网盘 | 168.8 MB |
-| 2885 | [网络工具] 百度网盘_12.15.0 | 12.15.0 | 情海网盘 | 188.0 MB |
-| 2886 | [网络工具] 百度网盘_9.6.1_解锁SVIP会员下载加速 | 9.6.1 | 情海网盘 | 58.5 MB |
-| 2887 | [网络工具] 百度网盘SVIP | 1.0.0 | 情海网盘 | 109.2 MB |
-| 2888 | [网络工具] 百度网盘SVIP_11.17.0 | 11.17.0 | 情海网盘 | 135.7 MB |
-| 2889 | [网络工具] 百度网盘SVIP官替 | 1.0.0 | 情海网盘 | 100.0 MB |
-| 2890 | [网络工具] 百度网盘VIP_11.14.0 | 11.14.0 | 情海网盘 | 109.2 MB |
-| 2891 | [网络工具] 百度网盘vip版 | 1.0.0 | 情海网盘 | 135.7 MB |
-| 2892 | [网络工具] 百度网盘（登录即是vip） | 1.0.0 | 情海网盘 | 243.7 MB |
-| 2893 | [网络工具] 网络测速_1.8.1 | 1.8.1 | 情海网盘 | 232.9 KB |
-| 2894 | [网络工具] 网速管家-4.3.4 | 4.3.4 | 情海网盘 | 18.1 MB |
-| 2895 | [网络工具] 网速管家_1.3.2_去广告 | 1.3.2 | 情海网盘 | 20.0 MB |
-| 2896 | [网络工具] 网速管家极速版_1.3.6 | 1.3.6 | 情海网盘 | 20.0 MB |
-| 2897 | [网络工具] 艾泰艾网络_1.2.1 | 1.2.1 | 情海网盘 | 9.1 MB |
-| 2898 | [网络工具] 花瓣测速_1.50.300 | 1.50.300 | 情海网盘 | 26.1 MB |
-| 2899 | [网络工具] 迅游手游加速器_4.9.18_登陆解锁 | 4.9.18 | 情海网盘 | 48.4 MB |
-| 2900 | [网络工具] 迅游路由器加速_3.3.3 | 3.3.3 | 情海网盘 | 19.0 MB |
-| 2901 | [网络工具] 迅猛兔加速器_3.0.1 | 3.0.1 | 情海网盘 | 67.2 MB |
-| 2902 | [网络工具] 迅猛兔加速器_3.1.1 | 3.1.1 | 情海网盘 | 68.6 MB |
-| 2903 | [网络工具] 迅雷-5.32-破解不限速 | 5.32.0 | 情海网盘 | 64.5 MB |
-| 2904 | [网络工具] 迅雷_2.1.52 | 2.1.52 | 情海网盘 | 84.0 MB |
-| 2905 | [网络工具] 迅雷_2.2.04 | 2.2.04 | 情海网盘 | 108.3 MB |
-| 2906 | [网络工具] 迅雷_5.0_不限速 | 5.0.0 | 情海网盘 | 75.9 MB |
-| 2907 | [网络工具] 迅雷_5.1破解版 | 5.1.0 | 情海网盘 | 75.7 MB |
-| 2908 | [网络工具] 迅雷_6.10不限速 | 6.10.0 | 情海网盘 | 116.3 MB |
-| 2909 | [网络工具] 迅雷_满速 | 1.0.0 | 情海网盘 | 72.2 MB |
-| 2910 | [网络工具] 迅雷Beta | 1.0.0 | 情海网盘 | 76.3 MB |
-| 2911 | [网络工具] 迅雷Beta5.32不限速 | 5.32.0 | 情海网盘 | 66.8 MB |
-| 2912 | [网络工具] 迅雷Beta_5.0 | 5.0.0 | 情海网盘 | 30.4 MB |
-| 2913 | [网络工具] 迅雷TF版 | 1.0.0 | 情海网盘 | 77.2 MB |
-| 2914 | [网络工具] 迅雷不限速 | 1.0.0 | 情海网盘 | 35.2 MB |
-| 2915 | [网络工具] 迅雷吾爱版_5.21 | 5.21.0 | 情海网盘 | 40.7 MB |
-| 2916 | [网络工具] 迅雷磁力版-5.0 | 5.0.0 | 情海网盘 | 76.4 MB |
-| 2917 | [网络工具] 迅雷老版本 | 1.0.0 | 情海网盘 | 42.5 MB |
-| 2918 | [网络工具] 速通宽带_2.6.3 | 2.6.3 | 情海网盘 | 9.0 MB |
-| 2919 | [网络工具] 阿里云盘-5.1.0 | 5.1.0 | 情海网盘 | 100.3 MB |
-| 2920 | [网络工具] 阿里云盘_6.6.1 | 6.6.1 | 情海网盘 | 94.8 MB |
-| 2921 | [网络工具] 阿里云盘_多开 | 1.0.0 | 情海网盘 | 106.5 MB |
-| 2922 | [网络工具] 随身WiFi_1.0.5 | 1.0.5 | 情海网盘 | 2.7 MB |
-| 2923 | [网络工具] 雷神加速器_10.0.1(全权限包) | 10.0.1 | 情海网盘 | 71.3 MB |
-| 2924 | [网络工具] 雷神路由器_1.4.3 | 1.4.3 | 情海网盘 | 22.8 MB |
-| 2925 | [网络工具] 鲨鱼浏览器Pro_2.6 | 2.6.0 | 情海网盘 | 34.5 MB |
-| 2926 | [购物] Photoshop | 7.8.2 | AppTesters | 272.3 MB |
-| 2927 | [购物] 京东-砸壳168698 | 1.0.0 | 情海网盘 | 104.6 MB |
-| 2928 | [购物] 京东11.6.0可多开 | 11.6.0 | 情海网盘 | 103.2 MB |
-| 2929 | [购物] 京东_12.0.0 | 12.0.0 | 情海网盘 | 95.7 MB |
-| 2930 | [购物] 京东_12.1.0_比价0.3.0 | 12.1.0 | 情海网盘 | 107.6 MB |
-| 2931 | [购物] 京东_12.4.4_优惠卷比价 | 12.4.4 | 情海网盘 | 113.6 MB |
-| 2932 | [购物] 京东_13.0.1_去广告 | 13.0.1 | 情海网盘 | 116.4 MB |
-| 2933 | [购物] 京东_168782 | 1.0.0 | 情海网盘 | 102.2 MB |
-| 2934 | [购物] 京东_168893 | 1.0.0 | 情海网盘 | 110.6 MB |
-| 2935 | [购物] 京东_168943 | 1.0.0 | 情海网盘 | 116.1 MB |
-| 2936 | [购物] 京东_169556 | 1.0.0 | 情海网盘 | 125.8 MB |
-| 2937 | [购物] 京东_19_168898 | 1.0.0 | 情海网盘 | 110.2 MB |
-| 2938 | [购物] 京东云无线宝_4.9.0 | 4.9.0 | 情海网盘 | 84.6 MB |
-| 2939 | [购物] 京东可多开直接签名即可 | 1.0.0 | 情海网盘 | 99.3 MB |
-| 2940 | [购物] 京东多开 | 1.0.0 | 情海网盘 | 107.2 MB |
-| 2941 | [购物] 京东快递_1.2.5 | 1.2.5 | 情海网盘 | 18.3 MB |
-| 2942 | [购物] 京东特价版_6.20.2 | 6.20.2 | 情海网盘 | 39.5 MB |
-| 2943 | [购物] 官替京东_11.2.7_带历史价格版 | 11.2.7 | 情海网盘 | 107.2 MB |
-| 2944 | [购物] 拼多多-7.0.0-砸壳 | 7.0.0 | 情海网盘 | 32.1 MB |
-| 2945 | [购物] 拼多多_6.58.0 | 6.58.0 | 情海网盘 | 33.2 MB |
-| 2946 | [购物] 拼多多_6.71.0砸壳 | 6.71.0 | 情海网盘 | 74.8 MB |
-| 2947 | [购物] 拼多多_6.83.0-砸壳 | 6.83.0 | 情海网盘 | 36.2 MB |
-| 2948 | [购物] 拼多多_6.88.0_砸壳 | 6.88.0 | 情海网盘 | 35.0 MB |
-| 2949 | [购物] 拼多多_6.95.0_砸壳 | 6.95.0 | 情海网盘 | 34.1 MB |
-| 2950 | [购物] 拼多多_7.14.0_多开版 | 7.14.0 | 情海网盘 | 32.3 MB |
-| 2951 | [购物] 拼多多_7.22.0_多开版 | 7.22.0 | 情海网盘 | 32.7 MB |
-| 2952 | [购物] 拼多多_7.30.0 | 7.30.0 | 情海网盘 | 35.0 MB |
-| 2953 | [购物] 拼多多_砸壳6.83.0 | 6.83.0 | 情海网盘 | 36.6 MB |
-| 2954 | [购物] 拼多多净化版_6.94.0 | 6.94.0 | 情海网盘 | 34.4 MB |
-| 2955 | [购物] 拼多多商家版 | 1.0.0 | 情海网盘 | 32.4 MB |
-| 2956 | [购物] 拼多多商家版_5.6.2砸壳 | 5.6.2 | 情海网盘 | 49.7 MB |
-| 2957 | [购物] 拼多多商家版_5.6.9-砸壳 | 5.6.9 | 情海网盘 | 31.3 MB |
-| 2958 | [购物] 拼多多商家版_5.8.2 | 5.8.2 | 情海网盘 | 30.7 MB |
-| 2959 | [购物] 拼多多商家版_6.0.6_砸壳 | 6.0.6 | 情海网盘 | 32.4 MB |
-| 2960 | [购物] 拼多多官方多开_6.16.0 | 6.16.0 | 情海网盘 | 41.2 MB |
-| 2961 | [购物] 拼多多砸壳_可多开 | 1.0.0 | 情海网盘 | 38.9 MB |
-| 2962 | [购物] 欧路词典_11.1.0商城98元砸壳 | 11.1.0 | 情海网盘 | 120.0 MB |
-| 2963 | [购物] 淘宝10.32.0优惠券比价 | 10.32.0 | 情海网盘 | 109.6 MB |
-| 2964 | [购物] 淘宝10.32.1优惠期比价 | 10.32.1 | 情海网盘 | 109.6 MB |
-| 2965 | [购物] 淘宝_10.15.20 | 10.15.20 | 情海网盘 | 104.0 MB |
-| 2966 | [购物] 淘宝_10.23.20 | 10.23.20 | 情海网盘 | 100.6 MB |
-| 2967 | [购物] 淘宝_10.28.20砸壳 | 10.28.20 | 情海网盘 | 107.6 MB |
-| 2968 | [购物] 淘宝_10.29.0+优惠券插件 | 10.29.0 | 情海网盘 | 108.9 MB |
-| 2969 | [购物] 淘宝_10.30.20+优惠券插件 | 10.30.20 | 情海网盘 | 107.3 MB |
-| 2970 | [购物] 淘宝_10.31.10_纯净砸壳 | 10.31.10 | 情海网盘 | 111.9 MB |
-| 2971 | [购物] 淘宝_10.35.0_优惠卷比价 | 10.35.0 | 情海网盘 | 107.5 MB |
-| 2972 | [购物] 淘宝_10.35.10_优惠券比价 | 10.35.10 | 情海网盘 | 106.4 MB |
-| 2973 | [购物] 淘宝_10.36.0_优惠劵比价 | 10.36.0 | 情海网盘 | 107.8 MB |
-| 2974 | [购物] 淘宝_10.39.0_多开版 | 10.39.0 | 情海网盘 | 102.1 MB |
-| 2975 | [购物] 淘宝Lite_4.30.0-砸壳 | 4.30.0 | 情海网盘 | 56.8 MB |
-| 2976 | [购物] 淘宝主播_4.45.0 | 4.45.0 | 情海网盘 | 164.9 MB |
-| 2977 | [购物] 淘宝官方多开_10.13.0 | 10.13.0 | 情海网盘 | 98.2 MB |
-| 2978 | [购物] 闲鱼 | 7.21.30 | 小王子源 | 119.0 MB |
-| 2979 | [购物] 闲鱼-多开 | 7.14.90 | 小王子源 | 173.0 MB |
-| 2980 | [购物] 闲鱼7.13.90纯净砸壳 | 7.13.90 | 情海网盘 | 107.8 MB |
-| 2981 | [购物] 闲鱼_7.11.20多开 | 7.11.20 | 情海网盘 | 82.0 MB |
-| 2982 | [购物] 闲鱼_7.11.80去广告 | 7.11.80 | 情海网盘 | 111.6 MB |
-| 2983 | [购物] 闲鱼_7.12.71-砸壳 | 7.12.71 | 情海网盘 | 106.3 MB |
-| 2984 | [购物] 闲鱼_7.12.80-砸壳 | 7.12.80 | 情海网盘 | 105.9 MB |
-| 2985 | [购物] 闲鱼_7.12.90去广告可多开 | 7.12.90 | 情海网盘 | 106.6 MB |
-| 2986 | [购物] 闲鱼_7.14.30_砸壳 | 7.14.30 | 情海网盘 | 101.4 MB |
-| 2987 | [购物] 闲鱼_7.14.40 | 7.14.40 | 情海网盘 | 109.3 MB |
-| 2988 | [购物] 闲鱼_7.14.40_砸壳 | 7.14.40 | 情海网盘 | 109.3 MB |
-| 2989 | [购物] 闲鱼_7.17.80 | 7.17.80 | 情海网盘 | 109.4 MB |
-| 2990 | [购物] 闲鱼_7.5.30 | 7.5.30 | 情海网盘 | 70.4 MB |
-| 2991 | [购物] 闲鱼_7.9.40 | 7.9.40 | 情海网盘 | 71.3 MB |
-| 2992 | [购物] 闲鱼_7.9.40-砸壳 | 7.9.40 | 情海网盘 | 72.3 MB |
-| 2993 | [购物] 闲鱼_7.9.50 | 7.9.50 | 情海网盘 | 68.2 MB |
-| 2994 | [购物] 闲鱼_可多开 | 7.26.20 | 小王子源 | 334.0 MB |
-| 2995 | [购物] 闲鱼_砸壳 | 1.0.0 | 情海网盘 | 76.3 MB |
-| 2996 | [购物] 闲鱼去广告7.6.80 | 7.6.80 | 情海网盘 | 70.8 MB |
-| 2997 | [购物] 闲鱼多开_7.9.50 | 7.9.50 | 情海网盘 | 84.2 MB |
-| 2998 | [购物] 闲鱼官方多开 | 1.0.0 | 情海网盘 | 68.0 MB |
-| 2999 | [购物] 闲鱼砸壳_7.5.30 | 7.5.30 | 情海网盘 | 70.4 MB |
-| 3000 | [金融] iCost记账_3.17.1 | 3.17.1 | 情海网盘 | 18.1 MB |
-| 3001 | [金融] Money Pro_2.10.1_记账理财 | 2.10.1 | 情海网盘 | 166.3 MB |
-| 3002 | [金融] 一木记账_1.6.4高级会员 | 1.6.4 | 情海网盘 | 31.8 MB |
-| 3003 | [金融] 一木记账_1.8.2_解锁会员 | 1.8.2 | 情海网盘 | 22.2 MB |
-| 3004 | [金融] 中国工商银行-砸壳1.9.20 | 1.9.20 | 情海网盘 | 149.2 MB |
-| 3005 | [金融] 南海农商银行_5.4.12_去广告 | 5.4.12 | 情海网盘 | 162.7 MB |
-| 3006 | [金融] 口袋记账-4.0.4 | 4.0.4 | 情海网盘 | 106.1 MB |
-| 3007 | [金融] 图图记账_3.0.0 | 3.0.0 | 情海网盘 | 21.3 MB |
-| 3008 | [金融] 支付宝_10.1.98-砸壳 | 10.1.98 | 情海网盘 | 85.1 MB |
-| 3009 | [金融] 支付宝_10.5.28_多开版 | 10.5.28 | 情海网盘 | 113.9 MB |
-| 3010 | [金融] 支付宝_10.5.60 | 10.5.60 | 情海网盘 | 129.9 MB |
-| 3011 | [金融] 支付宝_10.6.26_多开版 | 10.6.26 | 情海网盘 | 135.9 MB |
-| 3012 | [金融] 支付宝_砸壳10.3.61 | 10.3.61 | 情海网盘 | 122.0 MB |
-| 3013 | [金融] 支付宝_砸壳10.5.55 | 10.5.55 | 情海网盘 | 128.7 MB |
-| 3014 | [金融] 支付宝官方多开_10.2.80 | 10.2.80 | 情海网盘 | 103.8 MB |
-| 3015 | [金融] 汇率换算+_5.3.10 | 5.3.10 | 情海网盘 | 26.7 MB |
-| 3016 | [金融] 翼支付_10.91.20 | 10.91.20 | 情海网盘 | 111.9 MB |
-| 3017 | [金融] 记账半侣_3.3.3 | 3.3.3 | 情海网盘 | 32.4 MB |
-| 3018 | [金融] 邮储银行-砸壳8.1.5 | 8.1.5 | 情海网盘 | 172.5 MB |
-| 3019 | [金融] 鲨鱼记账_4.22 | 4.22.0 | 情海网盘 | 47.9 MB |
-| 3020 | [金融] 鲨鱼记账_4.34 | 4.34.0 | 情海网盘 | 42.8 MB |
-| 3021 | [金融] 鲨鱼记账_5.4 | 5.4.0 | 情海网盘 | 44.4 MB |
-| 3022 | [金融] 鸟哥记账_2.0.6 | 2.0.6 | 情海网盘 | 6.9 MB |
-| 3023 | [阅读] Anime | 4.2.3 | AppTesters | 83.3 MB |
-| 3024 | [阅读] Anime High School Girl Life 3D | 1.41 | Karbin-Store | 157.5 MB |
-| 3025 | [阅读] hianime | 1.0.18 | AppTesters | 18.2 MB |
-| 3026 | [阅读] Pica Comic_2.3.5 | 2.3.5 | 情海网盘 | 83.3 MB |
-| 3027 | [阅读] PicaComic_禁漫2.3.2 | 2.3.2 | 情海网盘 | 77.3 MB |
-| 3028 | [阅读] Tachimanga | 5.4 | AppTesters | 129.1 MB |
-| 3029 | [阅读] 京东读书_3.29.0 | 3.29.0 | 情海网盘 | 75.2 MB |
-| 3030 | [阅读] 数番茄_1.2.10 | 1.2.10 | 情海网盘 | 5.2 MB |
-| 3031 | [阅读] 番茄小说 | 6.7.3 | 小王子源 | 193.0 MB |
-| 3032 | [阅读] 番茄畅听_3.4.5解锁VIP | 3.4.5 | 情海网盘 | 81.1 MB |
-| 3033 | [阅读] 番茄畅听_4.7.5 | 4.7.5 | 情海网盘 | 85.4 MB |
-| 3034 | [阅读] 番茄畅听_4.7.5_VIP | 4.7.5 | 情海网盘 | 89.6 MB |
-| 3035 | [阅读] 番茄畅听_5.1.8 | 5.1.8 | 情海网盘 | 105.1 MB |
-| 3036 | [阅读] 番茄畅听_5.2.3_破解版 | 5.2.3 | 情海网盘 | 113.8 MB |
-| 3037 | [阅读] 番茄畅听_5.2.5 | 5.2.5 | 情海网盘 | 114.2 MB |
-| 3038 | [阅读] 番茄畅听_5.2.6 | 5.2.6 | 情海网盘 | 118.2 MB |
-| 3039 | [阅读] 番茄畅听登陆破解会员4.7.5 | 4.7.5 | 情海网盘 | 85.3 MB |
-| 3040 | [阅读] 番茄读书VIP | 1.0.0 | 情海网盘 | 57.8 MB |
-| 3041 | [阅读] 百度文库_8.2.41_CrackerXI | 8.2.41 | 情海网盘 | 64.8 MB |
-| 3042 | [阅读] 起点读书_5.9.268 | 5.9.268 | 情海网盘 | 113.0 MB |
-| 3043 | [阅读] 起点读书_5.9.280 | 5.9.280 | 情海网盘 | 71.1 MB |
-| 3044 | [阅读] 起点读书_5.9.295 | 5.9.295 | 情海网盘 | 77.7 MB |
+| 2695 | [系统工具] swipt | 1.0 | swipt-automation | 62.6 MB |
+| 2696 | [系统工具] Swipterm | 1.0 | swipt-automation | 26.3 MB |
+| 2697 | [系统工具] TaioPro_1.68.0_MD 编辑工具砸壳 | 1.68.0 | 情海网盘 | 13.7 MB |
+| 2698 | [系统工具] TetherlessiOS | 1.2.6 | pwnapplehat | 6.9 MB |
+| 2699 | [系统工具] Tims-Cooked | 0.6 | ramonburf | 3.2 MB |
+| 2700 | [系统工具] TrollAppDuplicator | 1.1 | 酷卡源 | 1.0 MB |
+| 2701 | [系统工具] TrollApps | 2.3 | TheResonanceTeam | 5.3 MB |
+| 2702 | [系统工具] TrollAppsTV | 0.92 | TheResonanceTeam | 10.8 MB |
+| 2703 | [系统工具] TrollFools | 2.12 | Lessica | 5.5 MB |
+| 2704 | [系统工具] TrollFools 巨魔注入器 修改版 | 4.3 | 小王子源 | 8.0 MB |
+| 2705 | [系统工具] TrollFools14 | 2.3 | 酷卡源 | 5.1 MB |
+| 2706 | [系统工具] TrollInstallerX | 1.0 | IttzA7aa | 0 B |
+| 2707 | [系统工具] TrollRecorder | 4.7.5 | owngoal-dev | 17.1 MB |
+| 2708 | [系统工具] TrollSpeed | 2.0 | Lessica | 437.8 KB |
+| 2709 | [系统工具] unsigned-ipa-cn | 33.4.0 | Taosky | 479.9 MB |
+| 2710 | [系统工具] Unzip解压缩 | 5.15 | 小王子源 | 45.7 MB |
+| 2711 | [系统工具] VasSonic | 3.0.0 | Tencent | 187.3 KB |
+| 2712 | [系统工具] VexSign | 1.2.1 | iyanmahbub | 31.3 MB |
+| 2713 | [系统工具] VexSign2 | 1.2.1 | raynmahbub | 31.3 MB |
+| 2714 | [系统工具] W0lfSword | 1.4.0 | kaffeindecaf | 13.4 MB |
+| 2715 | [系统工具] Wander | 1.0 | faisal-nabulsi | 21.2 MB |
+| 2716 | [系统工具] WatchRegion | 0.4.0 | LogicSense1 | 282.6 KB |
+| 2717 | [系统工具] waypoint-lab | 1.0 | 0xProbabillity | 1.2 MB |
+| 2718 | [系统工具] WCMigrate | 1.0.3 | yangokok886 | 1.8 MB |
+| 2719 | [系统工具] WorkPlot | 1.0 | gievano | 10.3 MB |
+| 2720 | [系统工具] WorkTweaks | 7.0 | adnan120hz | 81.3 MB |
+| 2721 | [系统工具] worsefiles-ios | 1.0.11 | fucknima | 1.1 MB |
+| 2722 | [系统工具] worstgestalt | 2.0 | GoldensHQ | 2.0 MB |
+| 2723 | [系统工具] WQFiles | 0.9.40 | kolbicz | 2.3 MB |
+| 2724 | [系统工具] WQFiles-CN | 0.9 | Kianuni | 351.7 KB |
+| 2725 | [系统工具] ZK助手_4.8.2 | 4.8.2 | 情海网盘 | 28.3 MB |
+| 2726 | [系统工具] 倒班助手_4.4.7_去广告 | 4.4.7 | 情海网盘 | 71.6 MB |
+| 2727 | [系统工具] 充电助手_3.1.0高级会员 | 3.1.0 | 情海网盘 | 14.9 MB |
+| 2728 | [系统工具] 免越狱去除手势横条（支持iOS15-16.1.2） | 16.1.2 | 情海网盘 | 752.1 KB |
+| 2729 | [系统工具] 免越狱空白dock栏（支持iOS15-16.1.2） | 16.1.2 | 情海网盘 | 608.6 KB |
+| 2730 | [系统工具] 哈里内存助手 | 1 | 酷卡源 | 1.0 MB |
+| 2731 | [系统工具] 哔哔助手_1.0.29 | 1.0.29 | 情海网盘 | 5.9 MB |
+| 2732 | [系统工具] 商米助手_1.31.3 | 1.31.3 | 情海网盘 | 41.2 MB |
+| 2733 | [系统工具] 小工具集合_6.3.4_破解版 | 6.3.4 | 情海网盘 | 33.6 MB |
+| 2734 | [系统工具] 小巧工具箱 | 1.0.0 | 情海网盘 | 28.4 MB |
+| 2735 | [系统工具] 小明计算器 | 1.0.0 | 情海网盘 | 7.2 MB |
+| 2736 | [系统工具] 小明计算器_4.0 | 4.0.0 | 情海网盘 | 8.0 MB |
+| 2737 | [系统工具] 小明计算器_4.0（crack） | 4.0.0 | 情海网盘 | 8.0 MB |
+| 2738 | [系统工具] 小明计算器_4.解锁98元终身vip | 1.0.0 | 情海网盘 | 7.2 MB |
+| 2739 | [系统工具] 小明计算器VIP_9.9破解版 | 9.9.0 | 情海网盘 | 7.2 MB |
+| 2740 | [系统工具] 度量计时工具8合1 | 1.0.0 | 情海网盘 | 18.3 MB |
+| 2741 | [系统工具] 快捷键盘_1.2.0 | 1.2.0 | 情海网盘 | 2.3 MB |
+| 2742 | [系统工具] 手心输入法_3.0.0_仅砸壳 | 3.0.0 | 情海网盘 | 27.4 MB |
+| 2743 | [系统工具] 拒之_2.1.3_骚扰电话批量拦截助手 | 2.1.3 | 情海网盘 | 45.8 MB |
+| 2744 | [系统工具] 搜狗输入法11.23_解锁付费皮肤字体 | 11.23.0 | 情海网盘 | 85.9 MB |
+| 2745 | [系统工具] 搜狗输入法_11.23.0 | 11.23.0 | 情海网盘 | 85.9 MB |
+| 2746 | [系统工具] 搜狗输入法_11.34.2_破解版 | 11.34.2 | 情海网盘 | 90.6 MB |
+| 2747 | [系统工具] 搜狗输入法_11.44.0_内购破解 | 11.44.0 | 情海网盘 | 91.3 MB |
+| 2748 | [系统工具] 搜狗输入法_11.49.3_内购破解 | 11.49.3 | 情海网盘 | 95.9 MB |
+| 2749 | [系统工具] 搜狗输入法_11.50.0_内购破解 | 11.50.0 | 情海网盘 | 95.4 MB |
+| 2750 | [系统工具] 搜狗输入法_11.52.0_内购破解 | 11.52.0 | 情海网盘 | 95.4 MB |
+| 2751 | [系统工具] 搜狗输入法_11.54.0_内购破解 | 11.54.0 | 情海网盘 | 96.2 MB |
+| 2752 | [系统工具] 文件大师_2.14 | 2.14.0 | 情海网盘 | 40.3 MB |
+| 2753 | [系统工具] 智能工具_3.6 | 3.6.0 | 情海网盘 | 10.6 MB |
+| 2754 | [系统工具] 果粉助手_1.0.0 | 1.0.0 | 情海网盘 | 14.6 MB |
+| 2755 | [系统工具] 正气-戒色助手_6.6.10 | 6.6.10 | 情海网盘 | 37.6 MB |
+| 2756 | [系统工具] 测量工具_1.1.0 | 1.1.0 | 情海网盘 | 18.6 MB |
+| 2757 | [系统工具] 海拔测量仪_2.6 | 2.6.0 | 情海网盘 | 14.1 MB |
+| 2758 | [系统工具] 电池助手_1.0.7 | 1.0.7 | 情海网盘 | 62.6 KB |
+| 2759 | [系统工具] 百度输入法_11.6.8 | 11.6.8 | 情海网盘 | 48.9 MB |
+| 2760 | [系统工具] 移除自签证书限制_1.0 | 1.0.0 | 情海网盘 | 198.3 KB |
+| 2761 | [系统工具] 美团点餐助手_5.69.1001_多开版 | 5.69.1001 | 情海网盘 | 58.6 MB |
+| 2762 | [系统工具] 解压专家 | 1.0.0 | 情海网盘 | 26.7 MB |
+| 2763 | [系统工具] 解压专家_6.4.5_破解版 | 6.4.5 | 情海网盘 | 82.0 MB |
+| 2764 | [系统工具] 解压专家_6.4.7_解锁永久vip | 6.4.7 | 情海网盘 | 77.2 MB |
+| 2765 | [系统工具] 解压专家_6.5.1 | 6.5.1 | 情海网盘 | 78.9 MB |
+| 2766 | [系统工具] 解压专家_Pro_5.5.7 | 5.5.7 | 情海网盘 | 25.5 MB |
+| 2767 | [系统工具] 解压缩专家_2.0 | 2.0.0 | 情海网盘 | 17.4 MB |
+| 2768 | [系统工具] 计算器π_1.0 | 1.0.0 | 情海网盘 | 19.3 MB |
+| 2769 | [系统工具] 讯飞输入法_13.1.3436_内购破解 | 13.1.3436 | 情海网盘 | 152.3 MB |
+| 2770 | [系统工具] 讯飞输入法_13.1.3446_内购破解 | 13.1.3446 | 情海网盘 | 154.8 MB |
+| 2771 | [系统工具] 讯飞输入法_13.1.3450_内购破解 | 13.1.3450 | 情海网盘 | 154.6 MB |
+| 2772 | [系统工具] 讯飞输入法_13.1.3452 | 13.1.3452 | 情海网盘 | 162.6 MB |
+| 2773 | [系统工具] 语音文字助手_1.4 | 1.4.0 | 情海网盘 | 2.3 MB |
+| 2774 | [系统工具] 转换助手_2.1 | 2.1.0 | 情海网盘 | 14.5 MB |
+| 2775 | [系统工具] 转转_11.1.1_广告加速 | 11.1.1 | 情海网盘 | 97.0 MB |
+| 2776 | [系统工具] 转转大师pdf转换器 | 1.0.0 | 情海网盘 | 3.0 MB |
+| 2777 | [系统工具] 门对春贴助手_3.1.0 | 3.1.0 | 情海网盘 | 70.0 MB |
+| 2778 | [系统工具] 鲨漏助手_1.0.6 | 1.0.6 | 情海网盘 | 10.7 MB |
+| 2779 | [系统工具] 龙猫工具大师_5.1.0_登陆破解 | 5.1.0 | 情海网盘 | 70.8 MB |
+| 2780 | [网络工具] 123云盘_2.1.6 | 2.1.6 | 情海网盘 | 73.7 MB |
+| 2781 | [网络工具] airhand | 0.4.2 | sqlpxc | 6.8 MB |
+| 2782 | [网络工具] AlohaVPN | 2.6.3 | AppTesters | 161.3 MB |
+| 2783 | [网络工具] biolearn | 4.0 | Isaaccoding | 2.1 MB |
+| 2784 | [网络工具] biubiu加速器_2.30.1 | 2.30.1 | 情海网盘 | 34.0 MB |
+| 2785 | [网络工具] biubiu加速器_4.40.4_解锁会员 | 4.40.4 | 情海网盘 | 78.9 MB |
+| 2786 | [网络工具] Bloons TD | 6.42.2 | Karbin-Store | 65.3 MB |
+| 2787 | [网络工具] Clash of Clans | 1.0 | IttzA7aa | 0 B |
+| 2788 | [网络工具] Clash Royal | 1.0 | IttzA7aa | 0 B |
+| 2789 | [网络工具] Dramora | 1.4.39 | DearLicy | 10.7 MB |
+| 2790 | [网络工具] ES文件浏览器2.2.1解锁Pro | 2.2.1 | 情海网盘 | 65.1 MB |
+| 2791 | [网络工具] ES文件浏览器_2.2.1_Crack | 2.2.1 | 情海网盘 | 65.1 MB |
+| 2792 | [网络工具] ES浏览器_2.6.0 | 2.6.0 | 情海网盘 | 9.8 MB |
+| 2793 | [网络工具] ES浏览器_2.6.3_解锁会员 | 2.6.3 | 情海网盘 | 99.2 MB |
+| 2794 | [网络工具] everdale-forever-downloads | 12.00 | 01193p | 226.7 MB |
+| 2795 | [网络工具] FlowDownload-Releases | 2.0.0 | Muhammad-Favel | 12.7 MB |
+| 2796 | [网络工具] Focus浏览器Pro | 1.0.0 | 情海网盘 | 10.7 MB |
+| 2797 | [网络工具] Gear 浏览器_6.10.3 | 6.10.3 | 情海网盘 | 16.3 MB |
+| 2798 | [网络工具] Gear 浏览器_6.10.5 | 6.10.5 | 情海网盘 | 15.6 MB |
+| 2799 | [网络工具] Gear 浏览器_6.11.0 | 6.11.0 | 情海网盘 | 18.3 MB |
+| 2800 | [网络工具] Gear_5.8.5浏览器破解版 | 5.8.5 | 情海网盘 | 12.6 MB |
+| 2801 | [网络工具] GitHub_1.168.0_16系统专用 | 1.168.0 | 情海网盘 | 58.9 MB |
+| 2802 | [网络工具] GitHub_1.175.0 | 1.175.0 | 情海网盘 | 57.0 MB |
+| 2803 | [网络工具] GitHub_1.74.0_14系统专用 | 1.74.0 | 情海网盘 | 31.2 MB |
+| 2804 | [网络工具] GitHub_1.78.0 | 1.78.0 | 情海网盘 | 30.3 MB |
+| 2805 | [网络工具] GI加速器_1.0.4 | 1.0.4 | 情海网盘 | 16.7 MB |
+| 2806 | [网络工具] gopeed | 2.0.0 | GopeedLab | 39.2 MB |
+| 2807 | [网络工具] Http Catcher(网球)_2.8.0_代理工具 | 2.8.0 | 情海网盘 | 8.2 MB |
+| 2808 | [网络工具] iosdm | 1.0 | amiamii1983 | 1.0 MB |
+| 2809 | [网络工具] IP-COM WiFi_1.1.8 | 1.1.8 | 情海网盘 | 23.4 MB |
+| 2810 | [网络工具] iSSH_2_2.14.6 | 2.14.6 | 情海网盘 | 5.6 MB |
+| 2811 | [网络工具] lantern | 11.0.1 | getlantern | 88.4 MB |
+| 2812 | [网络工具] Loon | 3.2.5 | Karbin-Store | 22.6 MB |
+| 2813 | [网络工具] Lowex | 1.7.25 | Kiwareu | 4.1 MB |
+| 2814 | [网络工具] MelonVPNPublic | 3.3.20 | AppTesters | 17.7 MB |
+| 2815 | [网络工具] meow-ios | 1.3.0 | meow-rs | 13.7 MB |
+| 2816 | [网络工具] ModShelf | 1.1.3 | shplash | 4.8 MB |
+| 2817 | [网络工具] moonlight-ios | 0.9.2 | moonlight-stream | 2.0 MB |
+| 2818 | [网络工具] open-screen-sharing | 1.0 | nekohasekai | 11.3 MB |
+| 2819 | [网络工具] OpenParsec | 1.0 | NearFrame | 4.3 MB |
+| 2820 | [网络工具] OPUS VPN Hack | 1.8.8 | Karbin-Store | 14.9 MB |
+| 2821 | [网络工具] OpusVpn | 1.9.0 | IttzA7aa | 14.9 MB |
+| 2822 | [网络工具] OurPlay加速器_1.1.4 | 1.1.4 | 情海网盘 | 2.7 MB |
+| 2823 | [网络工具] PostBox-0.8.1中文版未越狱插件下载器 | 0.8.1 | 情海网盘 | 8.1 MB |
+| 2824 | [网络工具] PPHub for github2.7.6开发者必备 | 2.7.6 | 情海网盘 | 3.7 MB |
+| 2825 | [网络工具] SpeedTest测速_4.5.2解锁版 | 4.5.2 | 情海网盘 | 44.0 MB |
+| 2826 | [网络工具] Speedtest测速_5.2.1_去广告 | 5.2.1 | 情海网盘 | 60.2 MB |
+| 2827 | [网络工具] Surge | 5.8.3 | IttzA7aa | 39.6 MB |
+| 2828 | [网络工具] Surge5.8.3 | 5.8.3 | 情海网盘 | 39.0 MB |
+| 2829 | [网络工具] Surge_5.8.31_破解版 | 5.8.31 | 情海网盘 | 39.0 MB |
+| 2830 | [网络工具] t-box-for-torbox | 0.8.0 | maniac75 | 2.0 MB |
+| 2831 | [网络工具] Tenda WiFi_4.4 | 4.4.0 | 情海网盘 | 48.6 MB |
+| 2832 | [网络工具] TORVPN | 12.8 | AppTesters | 169.6 MB |
+| 2833 | [网络工具] TVBox-tvs | 1.2.10 | yuluoos | 34.2 MB |
+| 2834 | [网络工具] UC浏览器_17.1.6 | 17.1.6 | 情海网盘 | 288.8 MB |
+| 2835 | [网络工具] USBridge-Remote | 3.2.99 | USBridge-Technologies | 23.7 MB |
+| 2836 | [网络工具] vk-turn-proxy-ios | 1.0 | anton48 | 13.7 MB |
+| 2837 | [网络工具] WebSSH | 31.5 | AppTesters | 82.2 MB |
+| 2838 | [网络工具] wenxi | 2.6.0 | z7786 | 38.5 MB |
+| 2839 | [网络工具] WiFi万能钥匙_1.0.2_去广告 | 1.0.2 | 情海网盘 | 26.2 MB |
+| 2840 | [网络工具] WiFi万能钥匙_1.9.2 | 1.9.2 | 情海网盘 | 43.2 MB |
+| 2841 | [网络工具] WiFi万能钥匙_2.2.5 | 2.2.5 | 情海网盘 | 46.2 MB |
+| 2842 | [网络工具] WiFi分享管家_1.2.1 | 1.2.1 | 情海网盘 | 1.9 MB |
+| 2843 | [网络工具] WiFi助手_1.7.2_破解版 | 1.7.2 | 情海网盘 | 3.0 MB |
+| 2844 | [网络工具] YVR网络助手_1.0.1 | 1.0.1 | 情海网盘 | 11.9 MB |
+| 2845 | [网络工具] 乐视路由器_1.3.5 | 1.3.5 | 情海网盘 | 4.2 MB |
+| 2846 | [网络工具] 云播浏览器_3.5 | 3.5.0 | 情海网盘 | 11.2 MB |
+| 2847 | [网络工具] 亚瑟浏览器-12.5 | 12.5.0 | 情海网盘 | 32.9 MB |
+| 2848 | [网络工具] 亚瑟浏览器_11.6 | 11.6.0 | 情海网盘 | 36.8 MB |
+| 2849 | [网络工具] 亚瑟浏览器_8.2解锁版 | 8.2.0 | 情海网盘 | 19.7 MB |
+| 2850 | [网络工具] 亚瑟浏览器_8.5砸壳 | 8.5.0 | 情海网盘 | 16.5 MB |
+| 2851 | [网络工具] 全球网测_2.1.2 | 2.1.2 | 情海网盘 | 4.1 MB |
+| 2852 | [网络工具] 全球网测_2.1.3 | 2.1.3 | 情海网盘 | 4.1 MB |
+| 2853 | [网络工具] 华硕路由器_1.9.4 | 1.9.4 | 情海网盘 | 164.6 MB |
+| 2854 | [网络工具] 向日葵-远程控制 | 1.0.0 | 情海网盘 | 53.1 MB |
+| 2855 | [网络工具] 品质宽带助手_7.1.0 | 7.1.0 | 情海网盘 | 68.1 MB |
+| 2856 | [网络工具] 天翼云盘_10.2.3 | 10.2.3 | 情海网盘 | 280.9 MB |
+| 2857 | [网络工具] 夸克_6.10.1_砸壳 | 6.10.1 | 情海网盘 | 152.0 MB |
+| 2858 | [网络工具] 夸克_7.3.6 | 7.3.6 | 情海网盘 | 179.2 MB |
+| 2859 | [网络工具] 夸克净化版_6.8.6 | 6.8.6 | 情海网盘 | 148.2 MB |
+| 2860 | [网络工具] 奇游加速器_3.0.9砸壳 | 3.0.9 | 情海网盘 | 77.5 MB |
+| 2861 | [网络工具] 官替百度网盘_11.14.0导出+VIP | 11.14.0 | 情海网盘 | 109.3 MB |
+| 2862 | [网络工具] 小移WiFi_2.2.0 | 2.2.0 | 情海网盘 | 15.9 MB |
+| 2863 | [网络工具] 小米WiFi_5.2.22 | 5.2.22 | 情海网盘 | 51.7 MB |
+| 2864 | [网络工具] 小速路由助手_1.2.2 | 1.2.2 | 情海网盘 | 7.3 MB |
+| 2865 | [网络工具] 布可智能浏览器_1.0.4 | 1.0.4 | 情海网盘 | 61.3 MB |
+| 2866 | [网络工具] 必联路由器_1.0.5 | 1.0.5 | 情海网盘 | 12.8 MB |
+| 2867 | [网络工具] 指尖浏览器_1.5 | 1.5.0 | 情海网盘 | 30.1 MB |
+| 2868 | [网络工具] 搜图神器_解锁会员才能下载的素材_去广告 | 1.0.0 | 情海网盘 | 5.7 MB |
+| 2869 | [网络工具] 李白浏览器_1.6 | 1.6.0 | 情海网盘 | 19.6 MB |
+| 2870 | [网络工具] 松鼠下载_2.0.0 | 2.0.0 | 情海网盘 | 38.9 MB |
+| 2871 | [网络工具] 极迅路由_4.3.7 | 4.3.7 | 情海网盘 | 33.8 MB |
+| 2872 | [网络工具] 水星WiFi_4.1.3 | 4.1.3 | 情海网盘 | 7.1 MB |
+| 2873 | [网络工具] 水星路由_1.0.10 | 1.0.10 | 情海网盘 | 780.2 KB |
+| 2874 | [网络工具] 测网速_3.7.5_去广告 | 3.7.5 | 情海网盘 | 20.5 MB |
+| 2875 | [网络工具] 测网速_3.7.6_去广告 | 3.7.6 | 情海网盘 | 21.3 MB |
+| 2876 | [网络工具] 浏览器-Gear_6.12.4 | 6.12.4 | 情海网盘 | 15.6 MB |
+| 2877 | [网络工具] 海康WiFi_2.3.100 | 2.3.100 | 情海网盘 | 32.5 MB |
+| 2878 | [网络工具] 爱斐路由器_1.3 | 1.3.0 | 情海网盘 | 5.7 MB |
+| 2879 | [网络工具] 猎豹浏览器 | 1.0.0 | 情海网盘 | 13.1 MB |
+| 2880 | [网络工具] 百度网盘 | 11.14.0 | 小王子源 | 113.0 MB |
+| 2881 | [网络工具] 百度网盘-12.7.5-砸壳 | 12.7.5 | 情海网盘 | 146.1 MB |
+| 2882 | [网络工具] 百度网盘-下载如果限速暂停再开始 | 1.0.0 | 情海网盘 | 59.7 MB |
+| 2883 | [网络工具] 百度网盘8.4.0破解版 | 8.4.0 | 情海网盘 | 72.2 MB |
+| 2884 | [网络工具] 百度网盘_11.14.0_VIP破解版 | 11.14.0 | 情海网盘 | 108.4 MB |
+| 2885 | [网络工具] 百度网盘_11.49.0-砸壳 | 11.49.0 | 情海网盘 | 168.8 MB |
+| 2886 | [网络工具] 百度网盘_12.15.0 | 12.15.0 | 情海网盘 | 188.0 MB |
+| 2887 | [网络工具] 百度网盘_9.6.1_解锁SVIP会员下载加速 | 9.6.1 | 情海网盘 | 58.5 MB |
+| 2888 | [网络工具] 百度网盘SVIP | 1.0.0 | 情海网盘 | 109.2 MB |
+| 2889 | [网络工具] 百度网盘SVIP_11.17.0 | 11.17.0 | 情海网盘 | 135.7 MB |
+| 2890 | [网络工具] 百度网盘SVIP官替 | 1.0.0 | 情海网盘 | 100.0 MB |
+| 2891 | [网络工具] 百度网盘VIP_11.14.0 | 11.14.0 | 情海网盘 | 109.2 MB |
+| 2892 | [网络工具] 百度网盘vip版 | 1.0.0 | 情海网盘 | 135.7 MB |
+| 2893 | [网络工具] 百度网盘（登录即是vip） | 1.0.0 | 情海网盘 | 243.7 MB |
+| 2894 | [网络工具] 网络测速_1.8.1 | 1.8.1 | 情海网盘 | 232.9 KB |
+| 2895 | [网络工具] 网速管家-4.3.4 | 4.3.4 | 情海网盘 | 18.1 MB |
+| 2896 | [网络工具] 网速管家_1.3.2_去广告 | 1.3.2 | 情海网盘 | 20.0 MB |
+| 2897 | [网络工具] 网速管家极速版_1.3.6 | 1.3.6 | 情海网盘 | 20.0 MB |
+| 2898 | [网络工具] 艾泰艾网络_1.2.1 | 1.2.1 | 情海网盘 | 9.1 MB |
+| 2899 | [网络工具] 花瓣测速_1.50.300 | 1.50.300 | 情海网盘 | 26.1 MB |
+| 2900 | [网络工具] 迅游手游加速器_4.9.18_登陆解锁 | 4.9.18 | 情海网盘 | 48.4 MB |
+| 2901 | [网络工具] 迅游路由器加速_3.3.3 | 3.3.3 | 情海网盘 | 19.0 MB |
+| 2902 | [网络工具] 迅猛兔加速器_3.0.1 | 3.0.1 | 情海网盘 | 67.2 MB |
+| 2903 | [网络工具] 迅猛兔加速器_3.1.1 | 3.1.1 | 情海网盘 | 68.6 MB |
+| 2904 | [网络工具] 迅雷-5.32-破解不限速 | 5.32.0 | 情海网盘 | 64.5 MB |
+| 2905 | [网络工具] 迅雷_2.1.52 | 2.1.52 | 情海网盘 | 84.0 MB |
+| 2906 | [网络工具] 迅雷_2.2.04 | 2.2.04 | 情海网盘 | 108.3 MB |
+| 2907 | [网络工具] 迅雷_5.0_不限速 | 5.0.0 | 情海网盘 | 75.9 MB |
+| 2908 | [网络工具] 迅雷_5.1破解版 | 5.1.0 | 情海网盘 | 75.7 MB |
+| 2909 | [网络工具] 迅雷_6.10不限速 | 6.10.0 | 情海网盘 | 116.3 MB |
+| 2910 | [网络工具] 迅雷_满速 | 1.0.0 | 情海网盘 | 72.2 MB |
+| 2911 | [网络工具] 迅雷Beta | 1.0.0 | 情海网盘 | 76.3 MB |
+| 2912 | [网络工具] 迅雷Beta5.32不限速 | 5.32.0 | 情海网盘 | 66.8 MB |
+| 2913 | [网络工具] 迅雷Beta_5.0 | 5.0.0 | 情海网盘 | 30.4 MB |
+| 2914 | [网络工具] 迅雷TF版 | 1.0.0 | 情海网盘 | 77.2 MB |
+| 2915 | [网络工具] 迅雷不限速 | 1.0.0 | 情海网盘 | 35.2 MB |
+| 2916 | [网络工具] 迅雷吾爱版_5.21 | 5.21.0 | 情海网盘 | 40.7 MB |
+| 2917 | [网络工具] 迅雷磁力版-5.0 | 5.0.0 | 情海网盘 | 76.4 MB |
+| 2918 | [网络工具] 迅雷老版本 | 1.0.0 | 情海网盘 | 42.5 MB |
+| 2919 | [网络工具] 速通宽带_2.6.3 | 2.6.3 | 情海网盘 | 9.0 MB |
+| 2920 | [网络工具] 阿里云盘-5.1.0 | 5.1.0 | 情海网盘 | 100.3 MB |
+| 2921 | [网络工具] 阿里云盘_6.6.1 | 6.6.1 | 情海网盘 | 94.8 MB |
+| 2922 | [网络工具] 阿里云盘_多开 | 1.0.0 | 情海网盘 | 106.5 MB |
+| 2923 | [网络工具] 随身WiFi_1.0.5 | 1.0.5 | 情海网盘 | 2.7 MB |
+| 2924 | [网络工具] 雷神加速器_10.0.1(全权限包) | 10.0.1 | 情海网盘 | 71.3 MB |
+| 2925 | [网络工具] 雷神路由器_1.4.3 | 1.4.3 | 情海网盘 | 22.8 MB |
+| 2926 | [网络工具] 鲨鱼浏览器Pro_2.6 | 2.6.0 | 情海网盘 | 34.5 MB |
+| 2927 | [购物] Photoshop | 7.8.2 | AppTesters | 272.3 MB |
+| 2928 | [购物] 京东-砸壳168698 | 1.0.0 | 情海网盘 | 104.6 MB |
+| 2929 | [购物] 京东11.6.0可多开 | 11.6.0 | 情海网盘 | 103.2 MB |
+| 2930 | [购物] 京东_12.0.0 | 12.0.0 | 情海网盘 | 95.7 MB |
+| 2931 | [购物] 京东_12.1.0_比价0.3.0 | 12.1.0 | 情海网盘 | 107.6 MB |
+| 2932 | [购物] 京东_12.4.4_优惠卷比价 | 12.4.4 | 情海网盘 | 113.6 MB |
+| 2933 | [购物] 京东_13.0.1_去广告 | 13.0.1 | 情海网盘 | 116.4 MB |
+| 2934 | [购物] 京东_168782 | 1.0.0 | 情海网盘 | 102.2 MB |
+| 2935 | [购物] 京东_168893 | 1.0.0 | 情海网盘 | 110.6 MB |
+| 2936 | [购物] 京东_168943 | 1.0.0 | 情海网盘 | 116.1 MB |
+| 2937 | [购物] 京东_169556 | 1.0.0 | 情海网盘 | 125.8 MB |
+| 2938 | [购物] 京东_19_168898 | 1.0.0 | 情海网盘 | 110.2 MB |
+| 2939 | [购物] 京东云无线宝_4.9.0 | 4.9.0 | 情海网盘 | 84.6 MB |
+| 2940 | [购物] 京东可多开直接签名即可 | 1.0.0 | 情海网盘 | 99.3 MB |
+| 2941 | [购物] 京东多开 | 1.0.0 | 情海网盘 | 107.2 MB |
+| 2942 | [购物] 京东快递_1.2.5 | 1.2.5 | 情海网盘 | 18.3 MB |
+| 2943 | [购物] 京东特价版_6.20.2 | 6.20.2 | 情海网盘 | 39.5 MB |
+| 2944 | [购物] 官替京东_11.2.7_带历史价格版 | 11.2.7 | 情海网盘 | 107.2 MB |
+| 2945 | [购物] 拼多多-7.0.0-砸壳 | 7.0.0 | 情海网盘 | 32.1 MB |
+| 2946 | [购物] 拼多多_6.58.0 | 6.58.0 | 情海网盘 | 33.2 MB |
+| 2947 | [购物] 拼多多_6.71.0砸壳 | 6.71.0 | 情海网盘 | 74.8 MB |
+| 2948 | [购物] 拼多多_6.83.0-砸壳 | 6.83.0 | 情海网盘 | 36.2 MB |
+| 2949 | [购物] 拼多多_6.88.0_砸壳 | 6.88.0 | 情海网盘 | 35.0 MB |
+| 2950 | [购物] 拼多多_6.95.0_砸壳 | 6.95.0 | 情海网盘 | 34.1 MB |
+| 2951 | [购物] 拼多多_7.14.0_多开版 | 7.14.0 | 情海网盘 | 32.3 MB |
+| 2952 | [购物] 拼多多_7.22.0_多开版 | 7.22.0 | 情海网盘 | 32.7 MB |
+| 2953 | [购物] 拼多多_7.30.0 | 7.30.0 | 情海网盘 | 35.0 MB |
+| 2954 | [购物] 拼多多_砸壳6.83.0 | 6.83.0 | 情海网盘 | 36.6 MB |
+| 2955 | [购物] 拼多多净化版_6.94.0 | 6.94.0 | 情海网盘 | 34.4 MB |
+| 2956 | [购物] 拼多多商家版 | 1.0.0 | 情海网盘 | 32.4 MB |
+| 2957 | [购物] 拼多多商家版_5.6.2砸壳 | 5.6.2 | 情海网盘 | 49.7 MB |
+| 2958 | [购物] 拼多多商家版_5.6.9-砸壳 | 5.6.9 | 情海网盘 | 31.3 MB |
+| 2959 | [购物] 拼多多商家版_5.8.2 | 5.8.2 | 情海网盘 | 30.7 MB |
+| 2960 | [购物] 拼多多商家版_6.0.6_砸壳 | 6.0.6 | 情海网盘 | 32.4 MB |
+| 2961 | [购物] 拼多多官方多开_6.16.0 | 6.16.0 | 情海网盘 | 41.2 MB |
+| 2962 | [购物] 拼多多砸壳_可多开 | 1.0.0 | 情海网盘 | 38.9 MB |
+| 2963 | [购物] 欧路词典_11.1.0商城98元砸壳 | 11.1.0 | 情海网盘 | 120.0 MB |
+| 2964 | [购物] 淘宝10.32.0优惠券比价 | 10.32.0 | 情海网盘 | 109.6 MB |
+| 2965 | [购物] 淘宝10.32.1优惠期比价 | 10.32.1 | 情海网盘 | 109.6 MB |
+| 2966 | [购物] 淘宝_10.15.20 | 10.15.20 | 情海网盘 | 104.0 MB |
+| 2967 | [购物] 淘宝_10.23.20 | 10.23.20 | 情海网盘 | 100.6 MB |
+| 2968 | [购物] 淘宝_10.28.20砸壳 | 10.28.20 | 情海网盘 | 107.6 MB |
+| 2969 | [购物] 淘宝_10.29.0+优惠券插件 | 10.29.0 | 情海网盘 | 108.9 MB |
+| 2970 | [购物] 淘宝_10.30.20+优惠券插件 | 10.30.20 | 情海网盘 | 107.3 MB |
+| 2971 | [购物] 淘宝_10.31.10_纯净砸壳 | 10.31.10 | 情海网盘 | 111.9 MB |
+| 2972 | [购物] 淘宝_10.35.0_优惠卷比价 | 10.35.0 | 情海网盘 | 107.5 MB |
+| 2973 | [购物] 淘宝_10.35.10_优惠券比价 | 10.35.10 | 情海网盘 | 106.4 MB |
+| 2974 | [购物] 淘宝_10.36.0_优惠劵比价 | 10.36.0 | 情海网盘 | 107.8 MB |
+| 2975 | [购物] 淘宝_10.39.0_多开版 | 10.39.0 | 情海网盘 | 102.1 MB |
+| 2976 | [购物] 淘宝Lite_4.30.0-砸壳 | 4.30.0 | 情海网盘 | 56.8 MB |
+| 2977 | [购物] 淘宝主播_4.45.0 | 4.45.0 | 情海网盘 | 164.9 MB |
+| 2978 | [购物] 淘宝官方多开_10.13.0 | 10.13.0 | 情海网盘 | 98.2 MB |
+| 2979 | [购物] 闲鱼 | 7.21.30 | 小王子源 | 119.0 MB |
+| 2980 | [购物] 闲鱼-多开 | 7.14.90 | 小王子源 | 173.0 MB |
+| 2981 | [购物] 闲鱼7.13.90纯净砸壳 | 7.13.90 | 情海网盘 | 107.8 MB |
+| 2982 | [购物] 闲鱼_7.11.20多开 | 7.11.20 | 情海网盘 | 82.0 MB |
+| 2983 | [购物] 闲鱼_7.11.80去广告 | 7.11.80 | 情海网盘 | 111.6 MB |
+| 2984 | [购物] 闲鱼_7.12.71-砸壳 | 7.12.71 | 情海网盘 | 106.3 MB |
+| 2985 | [购物] 闲鱼_7.12.80-砸壳 | 7.12.80 | 情海网盘 | 105.9 MB |
+| 2986 | [购物] 闲鱼_7.12.90去广告可多开 | 7.12.90 | 情海网盘 | 106.6 MB |
+| 2987 | [购物] 闲鱼_7.14.30_砸壳 | 7.14.30 | 情海网盘 | 101.4 MB |
+| 2988 | [购物] 闲鱼_7.14.40 | 7.14.40 | 情海网盘 | 109.3 MB |
+| 2989 | [购物] 闲鱼_7.14.40_砸壳 | 7.14.40 | 情海网盘 | 109.3 MB |
+| 2990 | [购物] 闲鱼_7.17.80 | 7.17.80 | 情海网盘 | 109.4 MB |
+| 2991 | [购物] 闲鱼_7.5.30 | 7.5.30 | 情海网盘 | 70.4 MB |
+| 2992 | [购物] 闲鱼_7.9.40 | 7.9.40 | 情海网盘 | 71.3 MB |
+| 2993 | [购物] 闲鱼_7.9.40-砸壳 | 7.9.40 | 情海网盘 | 72.3 MB |
+| 2994 | [购物] 闲鱼_7.9.50 | 7.9.50 | 情海网盘 | 68.2 MB |
+| 2995 | [购物] 闲鱼_可多开 | 7.26.20 | 小王子源 | 334.0 MB |
+| 2996 | [购物] 闲鱼_砸壳 | 1.0.0 | 情海网盘 | 76.3 MB |
+| 2997 | [购物] 闲鱼去广告7.6.80 | 7.6.80 | 情海网盘 | 70.8 MB |
+| 2998 | [购物] 闲鱼多开_7.9.50 | 7.9.50 | 情海网盘 | 84.2 MB |
+| 2999 | [购物] 闲鱼官方多开 | 1.0.0 | 情海网盘 | 68.0 MB |
+| 3000 | [购物] 闲鱼砸壳_7.5.30 | 7.5.30 | 情海网盘 | 70.4 MB |
+| 3001 | [金融] iCost记账_3.17.1 | 3.17.1 | 情海网盘 | 18.1 MB |
+| 3002 | [金融] Money Pro_2.10.1_记账理财 | 2.10.1 | 情海网盘 | 166.3 MB |
+| 3003 | [金融] 一木记账_1.6.4高级会员 | 1.6.4 | 情海网盘 | 31.8 MB |
+| 3004 | [金融] 一木记账_1.8.2_解锁会员 | 1.8.2 | 情海网盘 | 22.2 MB |
+| 3005 | [金融] 中国工商银行-砸壳1.9.20 | 1.9.20 | 情海网盘 | 149.2 MB |
+| 3006 | [金融] 南海农商银行_5.4.12_去广告 | 5.4.12 | 情海网盘 | 162.7 MB |
+| 3007 | [金融] 口袋记账-4.0.4 | 4.0.4 | 情海网盘 | 106.1 MB |
+| 3008 | [金融] 图图记账_3.0.0 | 3.0.0 | 情海网盘 | 21.3 MB |
+| 3009 | [金融] 支付宝_10.1.98-砸壳 | 10.1.98 | 情海网盘 | 85.1 MB |
+| 3010 | [金融] 支付宝_10.5.28_多开版 | 10.5.28 | 情海网盘 | 113.9 MB |
+| 3011 | [金融] 支付宝_10.5.60 | 10.5.60 | 情海网盘 | 129.9 MB |
+| 3012 | [金融] 支付宝_10.6.26_多开版 | 10.6.26 | 情海网盘 | 135.9 MB |
+| 3013 | [金融] 支付宝_砸壳10.3.61 | 10.3.61 | 情海网盘 | 122.0 MB |
+| 3014 | [金融] 支付宝_砸壳10.5.55 | 10.5.55 | 情海网盘 | 128.7 MB |
+| 3015 | [金融] 支付宝官方多开_10.2.80 | 10.2.80 | 情海网盘 | 103.8 MB |
+| 3016 | [金融] 汇率换算+_5.3.10 | 5.3.10 | 情海网盘 | 26.7 MB |
+| 3017 | [金融] 翼支付_10.91.20 | 10.91.20 | 情海网盘 | 111.9 MB |
+| 3018 | [金融] 记账半侣_3.3.3 | 3.3.3 | 情海网盘 | 32.4 MB |
+| 3019 | [金融] 邮储银行-砸壳8.1.5 | 8.1.5 | 情海网盘 | 172.5 MB |
+| 3020 | [金融] 鲨鱼记账_4.22 | 4.22.0 | 情海网盘 | 47.9 MB |
+| 3021 | [金融] 鲨鱼记账_4.34 | 4.34.0 | 情海网盘 | 42.8 MB |
+| 3022 | [金融] 鲨鱼记账_5.4 | 5.4.0 | 情海网盘 | 44.4 MB |
+| 3023 | [金融] 鸟哥记账_2.0.6 | 2.0.6 | 情海网盘 | 6.9 MB |
+| 3024 | [阅读] Anime | 4.2.3 | AppTesters | 83.3 MB |
+| 3025 | [阅读] Anime High School Girl Life 3D | 1.41 | Karbin-Store | 157.5 MB |
+| 3026 | [阅读] hianime | 1.0.18 | AppTesters | 18.2 MB |
+| 3027 | [阅读] Pica Comic_2.3.5 | 2.3.5 | 情海网盘 | 83.3 MB |
+| 3028 | [阅读] PicaComic_禁漫2.3.2 | 2.3.2 | 情海网盘 | 77.3 MB |
+| 3029 | [阅读] Tachimanga | 5.5 | AppTesters | 129.6 MB |
+| 3030 | [阅读] 京东读书_3.29.0 | 3.29.0 | 情海网盘 | 75.2 MB |
+| 3031 | [阅读] 数番茄_1.2.10 | 1.2.10 | 情海网盘 | 5.2 MB |
+| 3032 | [阅读] 番茄小说 | 6.7.3 | 小王子源 | 193.0 MB |
+| 3033 | [阅读] 番茄畅听_3.4.5解锁VIP | 3.4.5 | 情海网盘 | 81.1 MB |
+| 3034 | [阅读] 番茄畅听_4.7.5 | 4.7.5 | 情海网盘 | 85.4 MB |
+| 3035 | [阅读] 番茄畅听_4.7.5_VIP | 4.7.5 | 情海网盘 | 89.6 MB |
+| 3036 | [阅读] 番茄畅听_5.1.8 | 5.1.8 | 情海网盘 | 105.1 MB |
+| 3037 | [阅读] 番茄畅听_5.2.3_破解版 | 5.2.3 | 情海网盘 | 113.8 MB |
+| 3038 | [阅读] 番茄畅听_5.2.5 | 5.2.5 | 情海网盘 | 114.2 MB |
+| 3039 | [阅读] 番茄畅听_5.2.6 | 5.2.6 | 情海网盘 | 118.2 MB |
+| 3040 | [阅读] 番茄畅听登陆破解会员4.7.5 | 4.7.5 | 情海网盘 | 85.3 MB |
+| 3041 | [阅读] 番茄读书VIP | 1.0.0 | 情海网盘 | 57.8 MB |
+| 3042 | [阅读] 百度文库_8.2.41_CrackerXI | 8.2.41 | 情海网盘 | 64.8 MB |
+| 3043 | [阅读] 起点读书_5.9.268 | 5.9.268 | 情海网盘 | 113.0 MB |
+| 3044 | [阅读] 起点读书_5.9.280 | 5.9.280 | 情海网盘 | 71.1 MB |
+| 3045 | [阅读] 起点读书_5.9.295 | 5.9.295 | 情海网盘 | 77.7 MB |
 
 ## 游戏（189 个）
 
@@ -3289,7 +3290,7 @@
 | 37 | [影音] BiliMusic-Desktop | 0.5.1 | licpp | 10.3 MB |
 | 38 | [影音] BiliSail | 1.3.2 | CKopoer | 46.4 MB |
 | 39 | [影音] blazify-ios | 0.5.0 | rajendra7169 | 6.0 MB |
-| 40 | [影音] ByeTunes | 2.7 | EduAlexxis | 12.6 MB |
+| 40 | [影音] ByeTunes | 3.0 | EduAlexxis | 15.7 MB |
 | 41 | [影音] Cmby | 0.7.0 | CeRu-007 | 44.4 MB |
 | 42 | [影音] debrify | 0.11.3 | varunsalian | 60.2 MB |
 | 43 | [影音] Enji | 0.5.0 | MCDFsteve | 11.2 MB |
@@ -3304,194 +3305,194 @@
 | 52 | [影音] Infuse-7.4.5-ios最好用播放器 | 7.4.5 | 情海网盘 | 38.5 MB |
 | 53 | [影音] iPlay5 | 0.14.6 | reefbarman | 5.8 MB |
 | 54 | [影音] iPlay_1.0_小点播放器 | 1.0.0 | 情海网盘 | 38.3 MB |
-| 55 | [影音] i短剧 | 1.0.15 | my-name-is-alan | 57.8 MB |
-| 56 | [影音] jellyfin-ios | 1.1.0 | jellyfin | 186.3 MB |
-| 57 | [影音] KikoFlu | 3.8.2 | pa-jesusf | 12.8 MB |
-| 58 | [影音] Lily-ios | 1.0.8 | Visxoz | 9.9 MB |
-| 59 | [影音] Listen1 纯净听歌 内置四大平台音乐资源 | 1.0.0 | 情海网盘 | 5.1 MB |
-| 60 | [影音] LIVI | 10.7.0 | f-io | 38.8 MB |
-| 61 | [影音] localwave | 1.0.0 | olegpustovit | 99.0 MB |
-| 62 | [影音] MarcoMovie | 0.8.0 | Pilipala9919 | 57.7 MB |
-| 63 | [影音] MBHaxe | 1.4.2 | RandomityGuy | 58.7 MB |
-| 64 | [影音] Melomi | 1.3.0 | 小王子源 | 24.7 MB |
-| 65 | [影音] Metrolist | 14.1.0 | MetrolistGroup | 46.0 MB |
-| 66 | [影音] Monolith | 1.5.3 | naveed-gung | 10.7 MB |
-| 67 | [影音] Moonfin-Core | 3.1.1 | Moonfin-Client | 64.2 MB |
-| 68 | [影音] MoviePilot-App | 2.1.2 | jxxghp | 51.2 MB |
-| 69 | [影音] NeoBili | 1.3.7 | Fab1e2000 | 68.5 MB |
-| 70 | [影音] NipaPlay-Reload | 2.0.0 | AimesSoft | 61.1 MB |
-| 71 | [影音] nPlayer Plus_3.12.17_媒体播放器 | 3.12.17 | 情海网盘 | 67.1 MB |
-| 72 | [影音] OmoFun_1.0.3_动漫神器 | 1.0.3 | 情海网盘 | 79.4 MB |
-| 73 | [影音] onda | 1.39.2 | Foglio24 | 46.3 MB |
-| 74 | [影音] Opaline | 1.15.36 | Joeviocoe | 19.1 MB |
-| 75 | [影音] OpalPlayer | 0.9.10 | OpalPlayer | 23.6 MB |
-| 76 | [影音] open-apex-drama | 1.8.2 | Sxuan-Coder | 19.8 MB |
-| 77 | [影音] Palladium | 1.5.1 | tfourj | 42.0 MB |
-| 78 | [影音] PiliPod | 0.4.0 | BPTPW | 8.3 MB |
-| 79 | [影音] Plozz | 076.8 | brandomoore | 74.8 MB |
-| 80 | [影音] PPTV聚力 | 1.0.0 | 情海网盘 | 74.3 MB |
-| 81 | [影音] PTV_9.9.9无限制订阅版 | 9.9.9 | 情海网盘 | 20.9 MB |
-| 82 | [影音] QQ音乐_11.5.5+去广告 | 11.5.5 | 情海网盘 | 237.1 MB |
-| 83 | [影音] QQ音乐_12.7.0_去广告 | 12.7.0 | 情海网盘 | 208.0 MB |
-| 84 | [影音] QQ音乐_解锁音质 | 20.4.0 | 小王子源 | 558.0 MB |
-| 85 | [影音] QQ音乐破解9.9.5版本 | 9.9.5 | 情海网盘 | 83.7 MB |
-| 86 | [影音] Record Maker_2.0.1_套壳视频 | 2.0.1 | 情海网盘 | 107.4 MB |
-| 87 | [影音] rush_hour_ios_android | 2.2.2 | ekomlenovic | 18.2 MB |
-| 88 | [影音] shiyin-music | 3.0.27 | bamboostrip | 17.7 MB |
-| 89 | [影音] Simple Live_1.4.5_直播聚合-1 | 1.4.5 | 情海网盘 | 17.2 MB |
-| 90 | [影音] Smart IPTV_5.3 | 5.3.0 | 情海网盘 | 33.8 MB |
-| 91 | [影音] songloft-player-flutter | 1.0 | songloft-org | 30.2 MB |
-| 92 | [影音] Sonicove | 1.7.49 | xuni-xiaoyu | 9.7 MB |
-| 93 | [影音] strmify | 1.20.0 | vjdev1212 | 30.5 MB |
-| 94 | [影音] Swiftfin | 70 | jellyfin | 23.0 MB |
-| 95 | [影音] syncplay-mobile | 0.27.0 | yuroyami | 84.6 MB |
-| 96 | [影音] TiPss_3.0.0_国际版短视频 | 3.0.0 | 情海网盘 | 31.6 MB |
-| 97 | [影音] TrollAgent | 1.0 | zrrt | 139.2 MB |
-| 98 | [影音] tubehaus | 2.7.0 | biolend83 | 23.7 MB |
-| 99 | [影音] uz影视_1.6.32_配置码1111 | 1.6.32 | 情海网盘 | 25.2 MB |
-| 100 | [影音] Video Star Pro | 13.2.3 | IttzA7aa | 0 B |
-| 101 | [影音] Video star vip | 1.0.0 | 情海网盘 | 154.5 MB |
-| 102 | [影音] Videoleap_2.20.1_破解版 | 2.20.1 | 情海网盘 | 320.4 MB |
-| 103 | [影音] Videoleap_破解版1.23.1 | 1.23.1 | 情海网盘 | 187.8 MB |
-| 104 | [影音] VidGrab | 1.3.6 | iamjhe08 | 29.8 MB |
-| 105 | [影音] VlogNow_视频剪辑 | 1.0.0 | 情海网盘 | 210.8 MB |
-| 106 | [影音] xplayer | 2.7.0 | TNT-Likely | 20.5 MB |
-| 107 | [影音] YouTube Music 5.46.2 | 5.46.2 | 情海网盘 | 58.0 MB |
-| 108 | [影音] YouTube Music 5.46.2_增强 | 5.46.2 | 情海网盘 | 61.1 MB |
-| 109 | [影音] YouTube Music 6.25.2 | 6.25.2 | 情海网盘 | 60.3 MB |
-| 110 | [影音] YouTube Music 6.26.3 | 6.26.3 | 情海网盘 | 65.7 MB |
-| 111 | [影音] YouTube Music Pro_6.31.2_增强 | 6.31.2 | 情海网盘 | 64.6 MB |
-| 112 | [影音] YouTube Music6.33.3解锁会员 | 6.33.3 | 情海网盘 | 66.6 MB |
-| 113 | [影音] YouTube Music6.37.1解锁会员 | 6.37.1 | 情海网盘 | 77.3 MB |
-| 114 | [影音] YouTube Music6.39.4解锁会员 | 6.39.4 | 情海网盘 | 78.7 MB |
-| 115 | [影音] YouTube Music_5.55.1 | 5.55.1 | 情海网盘 | 60.3 MB |
-| 116 | [影音] YouTube Music_6.19.2 | 6.19.2 | 情海网盘 | 66.6 MB |
-| 117 | [影音] YouTube Music_6.33.3 | 6.33.3 | 情海网盘 | 72.8 MB |
-| 118 | [影音] YouTube Music_6.44.2 | 6.44.2 | 情海网盘 | 72.4 MB |
-| 119 | [影音] YouTube Music_6.44.3 | 6.44.3 | 情海网盘 | 89.3 MB |
-| 120 | [影音] YouTube Music_6.45.4_旗舰版 | 6.45.4 | 情海网盘 | 77.6 MB |
-| 121 | [影音] Youtubemusic_6.01.2 | 6.01.2 | 情海网盘 | 56.2 MB |
-| 122 | [影音] YTLitePlus | 18.28.3 | YTLitePlus | 98.3 MB |
-| 123 | [影音] 万能播放器_1.3.10 | 1.3.10 | 情海网盘 | 18.9 MB |
-| 124 | [影音] 三号动漫_1.1.2 | 1.1.2 | 情海网盘 | 43.3 MB |
-| 125 | [影音] 人人视频 | 1.2 | 小王子源 | 30.0 MB |
-| 126 | [影音] 动漫之家 | 1.0.0 | 情海网盘 | 76.4 MB |
-| 127 | [影音] 动漫之家_2.0.7 | 2.0.7 | 情海网盘 | 77.3 MB |
-| 128 | [影音] 动漫之家X_2.0.7 | 2.0.7 | 情海网盘 | 76.4 MB |
-| 129 | [影音] 哔哩哔哩7.5.0-可缓存视频导出视频 去广告 | 7.5.0 | 情海网盘 | 135.2 MB |
-| 130 | [影音] 嘶哩嘶哩_2.8.8_动漫无广告 | 2.8.8 | 情海网盘 | 43.8 MB |
-| 131 | [影音] 多多影视 | 1.0.0 | 情海网盘 | 31.1 MB |
-| 132 | [影音] 大师兄影视_3.5.0变身-联系我们 输入666 提交即可 | 3.5.0 | 情海网盘 | 37.3 MB |
-| 133 | [影音] 大师兄影视_3.6.5变身-666 | 3.6.5 | 情海网盘 | 33.5 MB |
-| 134 | [影音] 大师兄影身 | 5.2.0 | 小王子源 | 34.0 MB |
-| 135 | [影音] 央视频_2.8.7 | 2.8.7 | 情海网盘 | 43.7 MB |
-| 136 | [影音] 套路视频社交_6.8.0 | 6.8.0 | 情海网盘 | 140.1 MB |
-| 137 | [影音] 奶牛视频_1.0_解锁付费视频 | 1.0.0 | 情海网盘 | 20.0 MB |
-| 138 | [影音] 小点播放器 | 1.0.0 | 情海网盘 | 6.3 MB |
-| 139 | [影音] 小蓝视频1.0.0（破解会员） | 1.0.0 | 情海网盘 | 75.3 MB |
-| 140 | [影音] 开心追剧_1.2.0 | 1.2.0 | 情海网盘 | 30.0 MB |
-| 141 | [影音] 影视猫_1.1.4_空壳 | 1.1.4 | 情海网盘 | 35.8 MB |
-| 142 | [影音] 影视视频_1.2.7 | 1.2.7 | 情海网盘 | 9.3 MB |
-| 143 | [影音] 快手直播伴侣_4.5.20 | 4.5.20 | 情海网盘 | 63.7 MB |
-| 144 | [影音] 搜狐视频-5.6.0.1 | 5.6.0 | 情海网盘 | 32.8 MB |
-| 145 | [影音] 新泡泡影视_变身 123456 | 1.0.0 | 情海网盘 | 20.0 MB |
-| 146 | [影音] 早晨的露水_1.2_影视 | 1.2.0 | 情海网盘 | 13.3 MB |
-| 147 | [影音] 最右5.11.1去广告无水印视频 | 5.11.1 | 情海网盘 | 87.8 MB |
-| 148 | [影音] 李白浏览器_1.3_支持网页视频下载 | 1.3.0 | 情海网盘 | 19.0 MB |
-| 149 | [影音] 橘子影视 | 6.2.0 | 小王子源 | 35.0 MB |
-| 150 | [影音] 次元城动漫_3.2.3 | 3.2.3 | 情海网盘 | 24.1 MB |
-| 151 | [影音] 比赛直播 | 1.0.0 | 情海网盘 | 60.2 MB |
-| 152 | [影音] 水仙直播_5.0.2 | 5.0.2 | 情海网盘 | 53.4 MB |
-| 153 | [影音] 油管音乐 | 1.0.0 | 情海网盘 | 80.7 MB |
-| 154 | [影音] 泡泡影视_打开应用-问题反馈-输入泡泡666 | 1.0.0 | 情海网盘 | 29.7 MB |
-| 155 | [影音] 泡泡视频 | 1.0.0 | 情海网盘 | 31.8 MB |
-| 156 | [影音] 泡泡视频_1.0.1 | 1.0.1 | 情海网盘 | 18.3 MB |
-| 157 | [影音] 波点音乐_1.3.5_广告加速 | 1.3.5 | 情海网盘 | 50.1 MB |
-| 158 | [影音] 波点音乐_3.0.1砸壳(新人送三个月会员) | 3.0.1 | 情海网盘 | 111.7 MB |
-| 159 | [影音] 波点音乐_4.1.3 | 4.1.3 | 情海网盘 | 143.4 MB |
-| 160 | [影音] 波点音乐_4.3.1_广告加速 | 4.3.1 | 情海网盘 | 136.9 MB |
-| 161 | [影音] 爱影视_8.9.1 | 8.9.1 | 情海网盘 | 50.7 MB |
-| 162 | [影音] 猫影视_1.1.2 | 1.1.2 | 情海网盘 | 21.0 MB |
-| 163 | [影音] 电影猎手 | 1.0.0 | 情海网盘 | 16.4 MB |
-| 164 | [影音] 电视直播-可看电视可投屏 | 1.0.0 | 情海网盘 | 21.9 MB |
-| 165 | [影音] 番茄畅听 | 5.92 | 小王子源 | 193.0 MB |
-| 166 | [影音] 番茄畅听音乐版_5.1.9 | 5.1.9 | 情海网盘 | 42.2 MB |
-| 167 | [影音] 稀饭动漫_2.5.0 | 2.5.0 | 情海网盘 | 44.9 MB |
-| 168 | [影音] 红果短剧 | 6.5.7 | 小王子源 | 0 B |
-| 169 | [影音] 红果短剧_6.1.1 | 6.1.1 | 情海网盘 | 107.9 MB |
-| 170 | [影音] 红果短剧_广告加速 | 1.0.0 | 情海网盘 | 100.3 MB |
-| 171 | [影音] 聚合直播 | 1.0.0 | 情海网盘 | 17.2 MB |
-| 172 | [影音] 胖胖影视_1.0.0 | 1.0.0 | 情海网盘 | 40.1 MB |
-| 173 | [影音] 腾讯视频8.10.05去广告 | 8.10.05 | 情海网盘 | 204.6 MB |
-| 174 | [影音] 腾讯视频8.10.10去广告 | 8.10.10 | 情海网盘 | 207.3 MB |
-| 175 | [影音] 腾讯视频8.10.25去广告 | 8.10.25 | 情海网盘 | 19.6 MB |
-| 176 | [影音] 腾讯视频8.7.40全权限去广告 | 8.7.40 | 情海网盘 | 180.5 MB |
-| 177 | [影音] 腾讯视频8.9.56去广告 | 8.9.56 | 情海网盘 | 202.8 MB |
-| 178 | [影音] 腾讯视频8.9.95去广告 | 8.9.95 | 情海网盘 | 203.7 MB |
-| 179 | [影音] 腾讯视频_8.10.55_去广告 | 8.10.55 | 情海网盘 | 217.6 MB |
-| 180 | [影音] 腾讯视频净化版_8.10.10 | 8.10.10 | 情海网盘 | 209.5 MB |
-| 181 | [影音] 芒果TV净化版_8.0.1 | 8.0.1 | 情海网盘 | 134.1 MB |
-| 182 | [影音] 芝麻影视_1.0.7_去广告 | 1.0.7 | 情海网盘 | 32.5 MB |
-| 183 | [影音] 荐片播放器 | 1.0.0 | 情海网盘 | 34.6 MB |
-| 184 | [影音] 荟聚动漫 | 1.0.0 | 情海网盘 | 77.4 MB |
-| 185 | [影音] 荟聚动漫NoAds | 1.0.0 | 情海网盘 | 77.4 MB |
-| 186 | [影音] 虎牙直播_10.9.0 | 10.9.0 | 情海网盘 | 137.0 MB |
-| 187 | [影音] 虎牙直播_砸壳11.11.0 | 11.11.0 | 情海网盘 | 167.5 MB |
-| 188 | [影音] 虚拟视频➕伪装计算机多功能插件 | 1 | 酷卡源 | 1.0 MB |
-| 189 | [影音] 西瓜视频净化版_8.1.8 | 8.1.8 | 情海网盘 | 164.7 MB |
-| 190 | [影音] 视频专业版_5.5.1 | 5.5.1 | 情海网盘 | 70.3 MB |
-| 191 | [影音] 视频无水印解析_1.0 | 1.0.0 | 情海网盘 | 114.5 KB |
-| 192 | [影音] 视频水印宝_2.7.8 | 2.7.8 | 情海网盘 | 27.3 MB |
-| 193 | [影音] 视频盒子 | 1.0.0 | 情海网盘 | 12.9 MB |
-| 194 | [影音] 视频解压工具 | 1.0.0 | 情海网盘 | 5.5 MB |
-| 195 | [影音] 视频转换器 | 1.0.0 | 情海网盘 | 15.4 MB |
-| 196 | [影音] 视频配音_1.2.0 | 1.2.0 | 情海网盘 | 12.8 MB |
-| 197 | [影音] 起点读书_5.9.268_去广告视频加速 | 5.9.268 | 情海网盘 | 113.0 MB |
-| 198 | [影音] 趣听音乐 | 1.0.0 | 情海网盘 | 13.6 MB |
-| 199 | [影音] 趣听音乐1.1.4 | 1.1.4 | 情海网盘 | 13.7 MB |
-| 200 | [影音] 趣听音乐_1.0.9 | 1.0.9 | 情海网盘 | 26.4 MB |
-| 201 | [影音] 趣听音乐_1.1.1_破解版 | 1.1.1 | 情海网盘 | 26.6 MB |
-| 202 | [影音] 趣听音乐_9.9.0砸壳 | 9.9.0 | 情海网盘 | 26.2 MB |
-| 203 | [影音] 追剧日历_1.5.0 | 1.5.0 | 情海网盘 | 19.0 MB |
-| 204 | [影音] 追剧猫_3.2.0_紧急更新 | 3.2.0 | 情海网盘 | 44.7 MB |
-| 205 | [影音] 酷我音乐纯净版_1.0.2 | 1.0.2 | 情海网盘 | 56.3 MB |
-| 206 | [影音] 酷狗音乐-12.1.4_砸壳 | 12.1.4 | 情海网盘 | 207.6 MB |
-| 207 | [影音] 酷狗音乐_12.2.6 | 12.2.6 | 情海网盘 | 202.2 MB |
-| 208 | [影音] 酷狗音乐_12.5.0 | 12.5.0 | 情海网盘 | 213.3 MB |
-| 209 | [影音] 铃声大师_1.5 | 1.5.0 | 情海网盘 | 45.6 MB |
-| 210 | [影音] 银杏视频（去广告） | 1.0.0 | 情海网盘 | 11.5 MB |
-| 211 | [影音] 韩剧Tv | 1.3.10 | 小王子源 | 45.0 MB |
-| 212 | [影音] 麦咭TV_4.2.12 | 4.2.12 | 情海网盘 | 103.8 MB |
-| 213 | [影音] 麻画影视_1.0.3 | 1.0.3 | 情海网盘 | 31.6 MB |
-| 214 | [摄影修图] Wallcraft壁纸v2.8_解锁Pro | 2.8.0 | 情海网盘 | 15.0 MB |
-| 215 | [摄影修图] WallpaperSetter 1.0.1壁纸设置器 | 1.0.1 | 情海网盘 | 143.6 KB |
-| 216 | [摄影修图] 元气壁纸_1.0.4 | 1.0.4 | 情海网盘 | 10.9 MB |
-| 217 | [摄影修图] 克拉壁纸_7.2.6 | 7.2.6 | 情海网盘 | 19.8 MB |
-| 218 | [摄影修图] 克拉壁纸_7.5.4 | 7.5.4 | 情海网盘 | 44.4 MB |
-| 219 | [摄影修图] 克拉壁纸_7.5.5_破解版 | 7.5.5 | 情海网盘 | 48.4 MB |
-| 220 | [摄影修图] 克拉壁纸破解vip | 1.0.0 | 情海网盘 | 19.8 MB |
-| 221 | [摄影修图] 动态壁纸_1.9.4 | 1.9.4 | 情海网盘 | 26.4 MB |
-| 222 | [摄影修图] 壁纸_4.5.5 | 4.5.5 | 情海网盘 | 9.2 MB |
-| 223 | [摄影修图] 壁纸制作_1.5.2 | 1.5.2 | 情海网盘 | 25.2 MB |
-| 224 | [摄影修图] 我的Live壁纸2.41.0版(完全解锁) | 2.41.0 | 情海网盘 | 121.5 MB |
-| 225 | [摄影修图] 最美壁纸_4.4.2 | 4.4.2 | 情海网盘 | 52.7 MB |
-| 226 | [摄影修图] 最美壁纸_4.4.2_破解版 | 4.4.2 | 情海网盘 | 56.9 MB |
-| 227 | [摄影修图] 最美壁纸_5.0.5 | 5.0.5 | 情海网盘 | 46.8 MB |
-| 228 | [摄影修图] 熊猫动态壁纸_1.4.7_ | 1.4.7 | 情海网盘 | 30.3 MB |
-| 229 | [摄影修图] 精灵壁纸_1.5.0 | 1.5.0 | 情海网盘 | 10.2 MB |
-| 230 | [摄影修图] 纸塘壁纸_1.6.0_修改版 | 1.6.0 | 情海网盘 | 9.5 MB |
-| 231 | [摄影修图] 纸糖壁纸破解 | 1.0.0 | 情海网盘 | 8.8 MB |
-| 232 | [摄影修图] 薄荷壁纸_1.8.98_解锁会员 | 1.8.98 | 情海网盘 | 179.3 MB |
-| 233 | [游戏] 星球视频_1.3.4 | 1.3.4 | 情海网盘 | 19.0 MB |
-| 234 | [游戏] 星球视频_9.9.9 | 9.9.9 | 情海网盘 | 23.3 MB |
-| 235 | [游戏] 江湖小说_1.8.9 | 1.8.9 | 情海网盘 | 37.7 MB |
-| 236 | [阅读] absorb | 1.8.87 | pounat | 29.4 MB |
-| 237 | [阅读] Bakabase | 2.4.0 | anobaka | 14.3 MB |
-| 238 | [阅读] BeeCount | 4.0.0 | TNT-Likely | 38.3 MB |
-| 239 | [阅读] DComicReborn | 2.5.16 | hanerx | 16.8 MB |
-| 240 | [阅读] EasyCopy | 2.9.0 | huangusaki | 12.8 MB |
-| 241 | [阅读] Fushi | 3.4.2 | hajisensai | 100.8 MB |
-| 242 | [阅读] haka_comic | 1.2.8 | raoxwup | 12.3 MB |
+| 55 | [影音] jellyfin-ios | 1.1.0 | jellyfin | 186.3 MB |
+| 56 | [影音] KikoFlu | 3.8.2 | pa-jesusf | 12.8 MB |
+| 57 | [影音] Lily-ios | 1.0.8 | Visxoz | 10.6 MB |
+| 58 | [影音] Listen1 纯净听歌 内置四大平台音乐资源 | 1.0.0 | 情海网盘 | 5.1 MB |
+| 59 | [影音] LIVI | 10.7.0 | f-io | 38.8 MB |
+| 60 | [影音] localwave | 1.0.0 | olegpustovit | 99.0 MB |
+| 61 | [影音] MarcoMovie | 0.8.0 | Pilipala9919 | 57.7 MB |
+| 62 | [影音] MBHaxe | 1.4.2 | RandomityGuy | 58.7 MB |
+| 63 | [影音] Melomi | 1.3.0 | 小王子源 | 24.7 MB |
+| 64 | [影音] Metrolist | 14.1.0 | MetrolistGroup | 46.0 MB |
+| 65 | [影音] Monolith | 1.5.3 | naveed-gung | 10.7 MB |
+| 66 | [影音] Moonfin-Core | 3.1.1 | Moonfin-Client | 64.2 MB |
+| 67 | [影音] MoviePilot-App | 2.1.2 | jxxghp | 51.2 MB |
+| 68 | [影音] NeoBili | 1.3.7 | Fab1e2000 | 68.5 MB |
+| 69 | [影音] NipaPlay-Reload | 2.0.0 | AimesSoft | 61.1 MB |
+| 70 | [影音] nPlayer Plus_3.12.17_媒体播放器 | 3.12.17 | 情海网盘 | 67.1 MB |
+| 71 | [影音] OmoFun_1.0.3_动漫神器 | 1.0.3 | 情海网盘 | 79.4 MB |
+| 72 | [影音] onda | 1.39.2 | Foglio24 | 46.3 MB |
+| 73 | [影音] Opaline | 1.15.36 | Joeviocoe | 19.1 MB |
+| 74 | [影音] OpalPlayer | 0.9.10 | OpalPlayer | 23.6 MB |
+| 75 | [影音] open-apex-drama | 1.8.2 | Sxuan-Coder | 19.8 MB |
+| 76 | [影音] Palladium | 1.5.1 | tfourj | 42.0 MB |
+| 77 | [影音] PiliPod | 0.4.0 | BPTPW | 8.3 MB |
+| 78 | [影音] Plozz | 076.8 | brandomoore | 74.8 MB |
+| 79 | [影音] PPTV聚力 | 1.0.0 | 情海网盘 | 74.3 MB |
+| 80 | [影音] PTV_9.9.9无限制订阅版 | 9.9.9 | 情海网盘 | 20.9 MB |
+| 81 | [影音] QQ音乐_11.5.5+去广告 | 11.5.5 | 情海网盘 | 237.1 MB |
+| 82 | [影音] QQ音乐_12.7.0_去广告 | 12.7.0 | 情海网盘 | 208.0 MB |
+| 83 | [影音] QQ音乐_解锁音质 | 20.4.0 | 小王子源 | 558.0 MB |
+| 84 | [影音] QQ音乐破解9.9.5版本 | 9.9.5 | 情海网盘 | 83.7 MB |
+| 85 | [影音] Record Maker_2.0.1_套壳视频 | 2.0.1 | 情海网盘 | 107.4 MB |
+| 86 | [影音] rush_hour_ios_android | 2.2.2 | ekomlenovic | 18.2 MB |
+| 87 | [影音] shiyin-music | 3.0.27 | bamboostrip | 17.7 MB |
+| 88 | [影音] Simple Live_1.4.5_直播聚合-1 | 1.4.5 | 情海网盘 | 17.2 MB |
+| 89 | [影音] Smart IPTV_5.3 | 5.3.0 | 情海网盘 | 33.8 MB |
+| 90 | [影音] songloft-player-flutter | 1.0 | songloft-org | 30.2 MB |
+| 91 | [影音] Sonicove | 1.7.49 | xuni-xiaoyu | 9.7 MB |
+| 92 | [影音] strmify | 1.21.0 | vjdev1212 | 30.6 MB |
+| 93 | [影音] Swiftfin | 70 | jellyfin | 23.0 MB |
+| 94 | [影音] syncplay-mobile | 0.27.0 | yuroyami | 84.6 MB |
+| 95 | [影音] TiPss_3.0.0_国际版短视频 | 3.0.0 | 情海网盘 | 31.6 MB |
+| 96 | [影音] TrollAgent | 1.0 | zrrt | 139.2 MB |
+| 97 | [影音] tubehaus | 2.7.0 | biolend83 | 23.7 MB |
+| 98 | [影音] uz影视_1.6.32_配置码1111 | 1.6.32 | 情海网盘 | 25.2 MB |
+| 99 | [影音] Video Star Pro | 13.2.3 | IttzA7aa | 0 B |
+| 100 | [影音] Video star vip | 1.0.0 | 情海网盘 | 154.5 MB |
+| 101 | [影音] Videoleap_2.20.1_破解版 | 2.20.1 | 情海网盘 | 320.4 MB |
+| 102 | [影音] Videoleap_破解版1.23.1 | 1.23.1 | 情海网盘 | 187.8 MB |
+| 103 | [影音] VidGrab | 1.3.6 | iamjhe08 | 29.8 MB |
+| 104 | [影音] VlogNow_视频剪辑 | 1.0.0 | 情海网盘 | 210.8 MB |
+| 105 | [影音] xplayer | 2.7.0 | TNT-Likely | 20.5 MB |
+| 106 | [影音] YouTube Music 5.46.2 | 5.46.2 | 情海网盘 | 58.0 MB |
+| 107 | [影音] YouTube Music 5.46.2_增强 | 5.46.2 | 情海网盘 | 61.1 MB |
+| 108 | [影音] YouTube Music 6.25.2 | 6.25.2 | 情海网盘 | 60.3 MB |
+| 109 | [影音] YouTube Music 6.26.3 | 6.26.3 | 情海网盘 | 65.7 MB |
+| 110 | [影音] YouTube Music Pro_6.31.2_增强 | 6.31.2 | 情海网盘 | 64.6 MB |
+| 111 | [影音] YouTube Music6.33.3解锁会员 | 6.33.3 | 情海网盘 | 66.6 MB |
+| 112 | [影音] YouTube Music6.37.1解锁会员 | 6.37.1 | 情海网盘 | 77.3 MB |
+| 113 | [影音] YouTube Music6.39.4解锁会员 | 6.39.4 | 情海网盘 | 78.7 MB |
+| 114 | [影音] YouTube Music_5.55.1 | 5.55.1 | 情海网盘 | 60.3 MB |
+| 115 | [影音] YouTube Music_6.19.2 | 6.19.2 | 情海网盘 | 66.6 MB |
+| 116 | [影音] YouTube Music_6.33.3 | 6.33.3 | 情海网盘 | 72.8 MB |
+| 117 | [影音] YouTube Music_6.44.2 | 6.44.2 | 情海网盘 | 72.4 MB |
+| 118 | [影音] YouTube Music_6.44.3 | 6.44.3 | 情海网盘 | 89.3 MB |
+| 119 | [影音] YouTube Music_6.45.4_旗舰版 | 6.45.4 | 情海网盘 | 77.6 MB |
+| 120 | [影音] Youtubemusic_6.01.2 | 6.01.2 | 情海网盘 | 56.2 MB |
+| 121 | [影音] YTLitePlus | 18.28.3 | YTLitePlus | 98.3 MB |
+| 122 | [影音] 万能播放器_1.3.10 | 1.3.10 | 情海网盘 | 18.9 MB |
+| 123 | [影音] 三号动漫_1.1.2 | 1.1.2 | 情海网盘 | 43.3 MB |
+| 124 | [影音] 人人视频 | 1.2 | 小王子源 | 30.0 MB |
+| 125 | [影音] 动漫之家 | 1.0.0 | 情海网盘 | 76.4 MB |
+| 126 | [影音] 动漫之家_2.0.7 | 2.0.7 | 情海网盘 | 77.3 MB |
+| 127 | [影音] 动漫之家X_2.0.7 | 2.0.7 | 情海网盘 | 76.4 MB |
+| 128 | [影音] 哔哩哔哩7.5.0-可缓存视频导出视频 去广告 | 7.5.0 | 情海网盘 | 135.2 MB |
+| 129 | [影音] 嘶哩嘶哩_2.8.8_动漫无广告 | 2.8.8 | 情海网盘 | 43.8 MB |
+| 130 | [影音] 多多影视 | 1.0.0 | 情海网盘 | 31.1 MB |
+| 131 | [影音] 大师兄影视_3.5.0变身-联系我们 输入666 提交即可 | 3.5.0 | 情海网盘 | 37.3 MB |
+| 132 | [影音] 大师兄影视_3.6.5变身-666 | 3.6.5 | 情海网盘 | 33.5 MB |
+| 133 | [影音] 大师兄影身 | 5.2.0 | 小王子源 | 34.0 MB |
+| 134 | [影音] 央视频_2.8.7 | 2.8.7 | 情海网盘 | 43.7 MB |
+| 135 | [影音] 套路视频社交_6.8.0 | 6.8.0 | 情海网盘 | 140.1 MB |
+| 136 | [影音] 奶牛视频_1.0_解锁付费视频 | 1.0.0 | 情海网盘 | 20.0 MB |
+| 137 | [影音] 小点播放器 | 1.0.0 | 情海网盘 | 6.3 MB |
+| 138 | [影音] 小蓝视频1.0.0（破解会员） | 1.0.0 | 情海网盘 | 75.3 MB |
+| 139 | [影音] 开心追剧_1.2.0 | 1.2.0 | 情海网盘 | 30.0 MB |
+| 140 | [影音] 影视猫_1.1.4_空壳 | 1.1.4 | 情海网盘 | 35.8 MB |
+| 141 | [影音] 影视视频_1.2.7 | 1.2.7 | 情海网盘 | 9.3 MB |
+| 142 | [影音] 快手直播伴侣_4.5.20 | 4.5.20 | 情海网盘 | 63.7 MB |
+| 143 | [影音] 搜狐视频-5.6.0.1 | 5.6.0 | 情海网盘 | 32.8 MB |
+| 144 | [影音] 新泡泡影视_变身 123456 | 1.0.0 | 情海网盘 | 20.0 MB |
+| 145 | [影音] 早晨的露水_1.2_影视 | 1.2.0 | 情海网盘 | 13.3 MB |
+| 146 | [影音] 最右5.11.1去广告无水印视频 | 5.11.1 | 情海网盘 | 87.8 MB |
+| 147 | [影音] 李白浏览器_1.3_支持网页视频下载 | 1.3.0 | 情海网盘 | 19.0 MB |
+| 148 | [影音] 橘子影视 | 6.2.0 | 小王子源 | 35.0 MB |
+| 149 | [影音] 次元城动漫_3.2.3 | 3.2.3 | 情海网盘 | 24.1 MB |
+| 150 | [影音] 比赛直播 | 1.0.0 | 情海网盘 | 60.2 MB |
+| 151 | [影音] 水仙直播_5.0.2 | 5.0.2 | 情海网盘 | 53.4 MB |
+| 152 | [影音] 油管音乐 | 1.0.0 | 情海网盘 | 80.7 MB |
+| 153 | [影音] 泡泡影视_打开应用-问题反馈-输入泡泡666 | 1.0.0 | 情海网盘 | 29.7 MB |
+| 154 | [影音] 泡泡视频 | 1.0.0 | 情海网盘 | 31.8 MB |
+| 155 | [影音] 泡泡视频_1.0.1 | 1.0.1 | 情海网盘 | 18.3 MB |
+| 156 | [影音] 波点音乐_1.3.5_广告加速 | 1.3.5 | 情海网盘 | 50.1 MB |
+| 157 | [影音] 波点音乐_3.0.1砸壳(新人送三个月会员) | 3.0.1 | 情海网盘 | 111.7 MB |
+| 158 | [影音] 波点音乐_4.1.3 | 4.1.3 | 情海网盘 | 143.4 MB |
+| 159 | [影音] 波点音乐_4.3.1_广告加速 | 4.3.1 | 情海网盘 | 136.9 MB |
+| 160 | [影音] 爱影视_8.9.1 | 8.9.1 | 情海网盘 | 50.7 MB |
+| 161 | [影音] 猫影视_1.1.2 | 1.1.2 | 情海网盘 | 21.0 MB |
+| 162 | [影音] 电影猎手 | 1.0.0 | 情海网盘 | 16.4 MB |
+| 163 | [影音] 电视直播-可看电视可投屏 | 1.0.0 | 情海网盘 | 21.9 MB |
+| 164 | [影音] 番茄畅听 | 5.92 | 小王子源 | 193.0 MB |
+| 165 | [影音] 番茄畅听音乐版_5.1.9 | 5.1.9 | 情海网盘 | 42.2 MB |
+| 166 | [影音] 稀饭动漫_2.5.0 | 2.5.0 | 情海网盘 | 44.9 MB |
+| 167 | [影音] 红果短剧 | 6.5.7 | 小王子源 | 0 B |
+| 168 | [影音] 红果短剧_6.1.1 | 6.1.1 | 情海网盘 | 107.9 MB |
+| 169 | [影音] 红果短剧_广告加速 | 1.0.0 | 情海网盘 | 100.3 MB |
+| 170 | [影音] 聚合直播 | 1.0.0 | 情海网盘 | 17.2 MB |
+| 171 | [影音] 胖胖影视_1.0.0 | 1.0.0 | 情海网盘 | 40.1 MB |
+| 172 | [影音] 腾讯视频8.10.05去广告 | 8.10.05 | 情海网盘 | 204.6 MB |
+| 173 | [影音] 腾讯视频8.10.10去广告 | 8.10.10 | 情海网盘 | 207.3 MB |
+| 174 | [影音] 腾讯视频8.10.25去广告 | 8.10.25 | 情海网盘 | 19.6 MB |
+| 175 | [影音] 腾讯视频8.7.40全权限去广告 | 8.7.40 | 情海网盘 | 180.5 MB |
+| 176 | [影音] 腾讯视频8.9.56去广告 | 8.9.56 | 情海网盘 | 202.8 MB |
+| 177 | [影音] 腾讯视频8.9.95去广告 | 8.9.95 | 情海网盘 | 203.7 MB |
+| 178 | [影音] 腾讯视频_8.10.55_去广告 | 8.10.55 | 情海网盘 | 217.6 MB |
+| 179 | [影音] 腾讯视频净化版_8.10.10 | 8.10.10 | 情海网盘 | 209.5 MB |
+| 180 | [影音] 芒果TV净化版_8.0.1 | 8.0.1 | 情海网盘 | 134.1 MB |
+| 181 | [影音] 芝麻影视_1.0.7_去广告 | 1.0.7 | 情海网盘 | 32.5 MB |
+| 182 | [影音] 荐片播放器 | 1.0.0 | 情海网盘 | 34.6 MB |
+| 183 | [影音] 荟聚动漫 | 1.0.0 | 情海网盘 | 77.4 MB |
+| 184 | [影音] 荟聚动漫NoAds | 1.0.0 | 情海网盘 | 77.4 MB |
+| 185 | [影音] 虎牙直播_10.9.0 | 10.9.0 | 情海网盘 | 137.0 MB |
+| 186 | [影音] 虎牙直播_砸壳11.11.0 | 11.11.0 | 情海网盘 | 167.5 MB |
+| 187 | [影音] 虚拟视频➕伪装计算机多功能插件 | 1 | 酷卡源 | 1.0 MB |
+| 188 | [影音] 西瓜视频净化版_8.1.8 | 8.1.8 | 情海网盘 | 164.7 MB |
+| 189 | [影音] 视频专业版_5.5.1 | 5.5.1 | 情海网盘 | 70.3 MB |
+| 190 | [影音] 视频无水印解析_1.0 | 1.0.0 | 情海网盘 | 114.5 KB |
+| 191 | [影音] 视频水印宝_2.7.8 | 2.7.8 | 情海网盘 | 27.3 MB |
+| 192 | [影音] 视频盒子 | 1.0.0 | 情海网盘 | 12.9 MB |
+| 193 | [影音] 视频解压工具 | 1.0.0 | 情海网盘 | 5.5 MB |
+| 194 | [影音] 视频转换器 | 1.0.0 | 情海网盘 | 15.4 MB |
+| 195 | [影音] 视频配音_1.2.0 | 1.2.0 | 情海网盘 | 12.8 MB |
+| 196 | [影音] 起点读书_5.9.268_去广告视频加速 | 5.9.268 | 情海网盘 | 113.0 MB |
+| 197 | [影音] 趣听音乐 | 1.0.0 | 情海网盘 | 13.6 MB |
+| 198 | [影音] 趣听音乐1.1.4 | 1.1.4 | 情海网盘 | 13.7 MB |
+| 199 | [影音] 趣听音乐_1.0.9 | 1.0.9 | 情海网盘 | 26.4 MB |
+| 200 | [影音] 趣听音乐_1.1.1_破解版 | 1.1.1 | 情海网盘 | 26.6 MB |
+| 201 | [影音] 趣听音乐_9.9.0砸壳 | 9.9.0 | 情海网盘 | 26.2 MB |
+| 202 | [影音] 追剧日历_1.5.0 | 1.5.0 | 情海网盘 | 19.0 MB |
+| 203 | [影音] 追剧猫_3.2.0_紧急更新 | 3.2.0 | 情海网盘 | 44.7 MB |
+| 204 | [影音] 酷我音乐纯净版_1.0.2 | 1.0.2 | 情海网盘 | 56.3 MB |
+| 205 | [影音] 酷狗音乐-12.1.4_砸壳 | 12.1.4 | 情海网盘 | 207.6 MB |
+| 206 | [影音] 酷狗音乐_12.2.6 | 12.2.6 | 情海网盘 | 202.2 MB |
+| 207 | [影音] 酷狗音乐_12.5.0 | 12.5.0 | 情海网盘 | 213.3 MB |
+| 208 | [影音] 铃声大师_1.5 | 1.5.0 | 情海网盘 | 45.6 MB |
+| 209 | [影音] 银杏视频（去广告） | 1.0.0 | 情海网盘 | 11.5 MB |
+| 210 | [影音] 韩剧Tv | 1.3.10 | 小王子源 | 45.0 MB |
+| 211 | [影音] 麦咭TV_4.2.12 | 4.2.12 | 情海网盘 | 103.8 MB |
+| 212 | [影音] 麻画影视_1.0.3 | 1.0.3 | 情海网盘 | 31.6 MB |
+| 213 | [摄影修图] Wallcraft壁纸v2.8_解锁Pro | 2.8.0 | 情海网盘 | 15.0 MB |
+| 214 | [摄影修图] WallpaperSetter 1.0.1壁纸设置器 | 1.0.1 | 情海网盘 | 143.6 KB |
+| 215 | [摄影修图] 元气壁纸_1.0.4 | 1.0.4 | 情海网盘 | 10.9 MB |
+| 216 | [摄影修图] 克拉壁纸_7.2.6 | 7.2.6 | 情海网盘 | 19.8 MB |
+| 217 | [摄影修图] 克拉壁纸_7.5.4 | 7.5.4 | 情海网盘 | 44.4 MB |
+| 218 | [摄影修图] 克拉壁纸_7.5.5_破解版 | 7.5.5 | 情海网盘 | 48.4 MB |
+| 219 | [摄影修图] 克拉壁纸破解vip | 1.0.0 | 情海网盘 | 19.8 MB |
+| 220 | [摄影修图] 动态壁纸_1.9.4 | 1.9.4 | 情海网盘 | 26.4 MB |
+| 221 | [摄影修图] 壁纸_4.5.5 | 4.5.5 | 情海网盘 | 9.2 MB |
+| 222 | [摄影修图] 壁纸制作_1.5.2 | 1.5.2 | 情海网盘 | 25.2 MB |
+| 223 | [摄影修图] 我的Live壁纸2.41.0版(完全解锁) | 2.41.0 | 情海网盘 | 121.5 MB |
+| 224 | [摄影修图] 最美壁纸_4.4.2 | 4.4.2 | 情海网盘 | 52.7 MB |
+| 225 | [摄影修图] 最美壁纸_4.4.2_破解版 | 4.4.2 | 情海网盘 | 56.9 MB |
+| 226 | [摄影修图] 最美壁纸_5.0.5 | 5.0.5 | 情海网盘 | 46.8 MB |
+| 227 | [摄影修图] 熊猫动态壁纸_1.4.7_ | 1.4.7 | 情海网盘 | 30.3 MB |
+| 228 | [摄影修图] 精灵壁纸_1.5.0 | 1.5.0 | 情海网盘 | 10.2 MB |
+| 229 | [摄影修图] 纸塘壁纸_1.6.0_修改版 | 1.6.0 | 情海网盘 | 9.5 MB |
+| 230 | [摄影修图] 纸糖壁纸破解 | 1.0.0 | 情海网盘 | 8.8 MB |
+| 231 | [摄影修图] 薄荷壁纸_1.8.98_解锁会员 | 1.8.98 | 情海网盘 | 179.3 MB |
+| 232 | [游戏] 星球视频_1.3.4 | 1.3.4 | 情海网盘 | 19.0 MB |
+| 233 | [游戏] 星球视频_9.9.9 | 9.9.9 | 情海网盘 | 23.3 MB |
+| 234 | [游戏] 江湖小说_1.8.9 | 1.8.9 | 情海网盘 | 37.7 MB |
+| 235 | [阅读] absorb | 1.8.87 | pounat | 29.4 MB |
+| 236 | [阅读] Bakabase | 2.4.0 | anobaka | 14.3 MB |
+| 237 | [阅读] BeeCount | 4.0.0 | TNT-Likely | 38.3 MB |
+| 238 | [阅读] DComicReborn | 2.5.16 | hanerx | 16.8 MB |
+| 239 | [阅读] EasyCopy | 2.9.0 | huangusaki | 12.8 MB |
+| 240 | [阅读] Fushi | 3.4.2 | hajisensai | 100.8 MB |
+| 241 | [阅读] haka_comic | 1.2.8 | raoxwup | 12.3 MB |
+| 242 | [阅读] iDuanJu | 1.0.17 | my-name-is-alan | 57.8 MB |
 | 243 | [阅读] jasmine | 1.5.5 | ComicSparks | 17.2 MB |
 | 244 | [阅读] Jerreader | 2.6.1 | WZR0821 | 22.4 MB |
 | 245 | [阅读] kmreader | 3.5 | kmworks | 13.9 MB |
@@ -3499,13 +3500,13 @@
 | 247 | [阅读] legado-ios | 0.1.20 | Aminark | 29.0 MB |
 | 248 | [阅读] LiteTale | 1.2.9 | metaMMY07 | 37.8 MB |
 | 249 | [阅读] mangayomi | 0.9.97 | kodjodevf | 112.0 MB |
-| 250 | [阅读] novelai-image-desktop | 3.2.8 | 2786886095 | 88.3 MB |
+| 250 | [阅读] novelai-image-desktop | 3.2.9 | 2786886095 | 88.3 MB |
 | 251 | [阅读] novelia-swift | 1.7.0 | Guanine000 | 15.4 MB |
 | 252 | [阅读] paper-comic-reader | 1.4.6 | Wiredframe | 6.3 MB |
 | 253 | [阅读] PicaX | 1.3.0 | youshen2 | 12.4 MB |
 | 254 | [阅读] pikapika | 1.8.24 | ComicSparks | 18.3 MB |
 | 255 | [阅读] PiPixiv | 2.8.2 | darriousliu | 21.3 MB |
-| 256 | [阅读] scancore | 3.2.1 | medium-gh | 27.9 MB |
+| 256 | [阅读] scancore | 3.2.2 | medium-gh | 27.9 MB |
 | 257 | [阅读] shirayuki | 0.1.1 | chitsanfei | 9.3 MB |
 | 258 | [阅读] wax | 1.3.3 | ComicSparks | 14.2 MB |
 | 259 | [阅读] yorin-ios | 0.22.11 | yorinapp | 43.6 MB |
@@ -3594,7 +3595,7 @@
 | 342 | [阅读] 飞韵听书看书 | 1.0.0 | 情海网盘 | 29.2 MB |
 | 343 | [阅读] 鲨鱼听书_0.3.6 | 0.3.6 | 情海网盘 | 22.7 MB |
 
-## 其他（271 个）
+## 其他（269 个）
 
 | # | 应用名 | 版本 | 开发者 | 大小 |
 |---|--------|------|--------|------|
@@ -3624,248 +3625,246 @@
 | 24 | [其他] BiliCO | 0.4.10 | Costben | 25.2 MB |
 | 25 | [其他] bitchat | 1.2.1 | CyPwn | 2.1 MB |
 | 26 | [其他] BlueWallet | 8.0.1 | BlueWallet | 28.4 MB |
-| 27 | [其他] brave-browser | 1.103.10 | brave | 289.5 MB |
-| 28 | [其他] BundleReader | 1.0 | CyPwn | 69.9 KB |
-| 29 | [其他] callrecorder | 2.93 | CyPwn | 106.3 MB |
-| 30 | [其他] CapCut++ | 12.6.0 | BYTEDANCE PTE. LTD. | 139.9 MB |
-| 31 | [其他] CAPerfHUDSwift | 1.0.2 | CyPwn | 1.0 MB |
-| 32 | [其他] carriers | 1.2.1 | yvl013 | 2.6 MB |
-| 33 | [其他] CarWithin | 1.0.10 | xmz28 | 4.4 MB |
-| 34 | [其他] Channels | 1.8.0 | Furkan Simsir | 8.7 MB |
-| 35 | [其他] chatgpt-ios-wrapper | 1.12.1 | quangtruong2003 | 1.1 MB |
-| 36 | [其他] ChatGPTw15 | 1.0 | CyPwn | 2.4 MB |
-| 37 | [其他] ChromaHue | 2.1.0 | CyPwn | 2.8 MB |
-| 38 | [其他] cl1m4x | 1.3 | CyPwn | 16.5 MB |
-| 39 | [其他] ClarityWallpaperPro7.2.6 | 7.2.6 | CyPwn | 41.9 MB |
-| 40 | [其他] Climax | 2.1 | CyPwn | 939.1 KB |
-| 41 | [其他] CloverPit | 1.4.8 | CyPwn | 139.6 MB |
-| 42 | [其他] COBO | 1.2.21 | Costben | 21.7 MB |
-| 43 | [其他] coolapk-desktop | 1.51.0 | coolapk-desktop | 8.9 MB |
-| 44 | [其他] course_helper | 1.2.6 | AneryCoft | 25.4 MB |
-| 45 | [其他] CrazyCattle3D | 1.0.0 | CyPwn | 56.7 MB |
-| 46 | [其他] Crunchyroll++ | 3.5.1 | unlimapps | 11.1 MB |
-| 47 | [其他] CryptoMiner | 0.5 | CyPwn | 65.8 MB |
-| 48 | [其他] CyPwnStore | 7.1 | CyPwn | 854.5 KB |
-| 49 | [其他] Dartotsu | 1.2.2 | aayush2622 | 84.8 MB |
-| 50 | [其他] Deezer++ | 7.15.0 | iJulioVerne | 30.6 MB |
-| 51 | [其他] Delta iPac Edition | 1 | Riley Testut & Ian Clawson | 18.8 MB |
-| 52 | [其他] Deltarune | 1.1.727 | CyPwn | 472.8 MB |
-| 53 | [其他] Deltroid | 1.5 | SideStore Team | 46.1 MB |
-| 54 | [其他] DLiPA | 1.4 | Ahmed Bafkir | 521.7 KB |
-| 55 | [其他] Doer | 1.8.8.1 | moliango | 27.2 MB |
-| 56 | [其他] DolphiniOS | 5.0.0 | OatmealDome | 17.1 MB |
-| 57 | [其他] DramaFlix | 1.1.0 | CyPwn | 11.3 MB |
-| 58 | [其他] dsh-mobile | 1.8.8 | Clarklevis1995 | 38.7 MB |
-| 59 | [其他] dsh-tether | 0.2.2 | zexadev | 6.7 MB |
-| 60 | [其他] DualgramPro | 1.22 | CyPwn | 3.4 MB |
-| 61 | [其他] DukeX | 1.0.2 | Manic EMU Development Team | 19.4 MB |
-| 62 | [其他] Dystopia | 1.0.0 | CyPwn | 14.0 MB |
-| 63 | [其他] Egern | 1.19.1 | CyPwn | 16.0 MB |
-| 64 | [其他] EhPanda | 3.1.0 | EhPanda-Team | 20.1 MB |
-| 65 | [其他] emuThreeDS | 1.0.5.2 | Antique | 30.3 MB |
-| 66 | [其他] ESign 5.0 noLogs V1.1 | 5.0.0 | CyPwn | 7.7 MB |
-| 67 | [其他] EzFN | 10.00.0 | CyPwn | 73.0 MB |
-| 68 | [其他] Fathom | 1.0.0 | Leviidev | 1.1 MB |
-| 69 | [其他] Feather | 2.9.0 | Samara | 13.6 MB |
-| 70 | [其他] FileBrowser Pro | 25.7 | CyPwn | 27.1 MB |
-| 71 | [其他] Filmr Pro | 7.5.4 | Stei App | 209.5 MB |
-| 72 | [其他] Filza Escaped | 3.7 | Bas vT | 13.9 MB |
-| 73 | [其他] FineReader PDF Pro | 15.4.2 | CyPwn | 61.4 MB |
-| 74 | [其他] Firebird Emu | 1.5 | nspire-emus | 9.5 MB |
-| 75 | [其他] Fladder | 0.12.1 | DonutWare | 35.1 MB |
-| 76 | [其他] fluxdo | 0.2.33 | Lingyan000 | 46.6 MB |
-| 77 | [其他] Fortnite+Release-7.40-CL | 7.40.2 | CyPwn | 94.3 MB |
-| 78 | [其他] FRLegends++ | 0.3.2 | CyPwn | 95.7 MB |
-| 79 | [其他] FTPManager | 8.5.4 | CyPwn | 23.1 MB |
-| 80 | [其他] Garden-Launcher-iOS | 7.10 | hanprm9-dot | 31.8 MB |
-| 81 | [其他] GBA4iOS | 2.1 | Riley Testut | 7.6 MB |
-| 82 | [其他] GoCoEdit | 23.0 | CyPwn | 14.0 MB |
-| 83 | [其他] Haaretz Eng Unlocked | 5.60 | CyPwn | 17.0 MB |
-| 84 | [其他] Haaretz Heb Unlocked | 5.2.176 | CyPwn | 29.1 MB |
-| 85 | [其他] Hanairo | 1.0.0 | youshen2 | 5.1 MB |
-| 86 | [其他] HeadsUp Satella | 5.1.41 | CyPwn | 178.5 MB |
-| 87 | [其他] HelloWeatherVIP | 3.13.15 | CyPwn | 9.8 MB |
-| 88 | [其他] HomeRoll | 1.0.35 | silentprovider423 | 3.1 MB |
-| 89 | [其他] hongguo-ios-releases | 1.3.27 | a54731037 | 7.4 MB |
-| 90 | [其他] horizon-pocket-edition-ios | 1.1.4 | shopifygav222 | 53.1 MB |
-| 91 | [其他] Husk | 3.4 | Leviidev | 135.7 MB |
-| 92 | [其他] Husk-zh-Hans | 3.0.0 | ghb997 | 172.4 MB |
-| 93 | [其他] iDeck | 0.1.3 | kuscholar | 165.8 MB |
-| 94 | [其他] iDOS | 2.1 | litchie | 5.4 MB |
-| 95 | [其他] Ignited | 1.8.6 | Lit Development | 71.1 MB |
-| 96 | [其他] iNDS | 1.10.8 | iNDS Team | 8.2 MB |
-| 97 | [其他] iota6.0 | 13.1.0 | CyPwn | 182.3 MB |
-| 98 | [其他] iPadn | 2.3.5 | mengangs | 47.7 MB |
-| 99 | [其他] iperf-ios | 1.0 | ndfred | 135.1 KB |
-| 100 | [其他] Iridium | 0.2.0 | intraducine | 381.4 MB |
-| 101 | [其他] iTablaPro | 11.6.1 | CyPwn | 40.8 MB |
-| 102 | [其他] iTorrent | 2.3.0 | XITRIX | 23.9 MB |
-| 103 | [其他] iTransmission | 1.0 | CyPwn | 3.5 MB |
-| 104 | [其他] Jaility | 1.2 | CyPwn | 1.2 MB |
-| 105 | [其他] Jump | 9.8.0 | CyPwn | 27.1 MB |
-| 106 | [其他] kartpad | 0.7.13 | chrissotraidis | 8.2 MB |
-| 107 | [其他] Keka | 1.0.1 | CyPwn | 12.9 MB |
-| 108 | [其他] KillMyOTA | 1.1 | CyPwn | 331.5 KB |
-| 109 | [其他] kioku | 0.2.13 | krmanik | 74.6 MB |
-| 110 | [其他] kok3shidoll | 2.2.1 | CyPwn | 8.7 MB |
-| 111 | [其他] Kumone | 0.3.38 | missuo | 4.2 MB |
-| 112 | [其他] LensLink | 1.18.0 | MyNamesEMurray | 6.8 MB |
-| 113 | [其他] LightNovelShelf | 1.13.3 | LightNovelShelf | 11.4 MB |
-| 114 | [其他] LinuxRunner | 1.1.3 | mxhm11cr | 30.3 MB |
-| 115 | [其他] linyu | 3.2.0 | yehu-imei | 1.8 MB |
-| 116 | [其他] LoveIwara | 0.6.1 | FoxSensei001 | 26.4 MB |
-| 117 | [其他] LSX4 | 128.9954 | lpfoj | 73.5 MB |
-| 118 | [其他] Madeira | 0.2.0 | Will Faust | 177.8 MB |
-| 119 | [其他] maid2 0 | 2.0.7 | CyPwn | 30.1 MB |
-| 120 | [其他] MAME4iOS | 2022.5 | yoshisuga | 49.9 MB |
-| 121 | [其他] ManicEMU | 2.0.2 | Manic EMU Development Team | 279.7 MB |
-| 122 | [其他] marquee-ios | 0.1.114 | nphil | 24.0 MB |
-| 123 | [其他] mattermost-mobile | 2.46.2 | mattermost | 46.5 MB |
-| 124 | [其他] Messenger++ | 584.0.0 | Michael Lema | 119.2 MB |
-| 125 | [其他] Mini vMac | 2.6 | Gryphel Project & zydeco | 652.8 KB |
-| 126 | [其他] Musly | 2.0.3 | dddevid | 13.7 MB |
-| 127 | [其他] Naiad | 1.0 | CyPwn | 16.5 MB |
-| 128 | [其他] neechan | 2.5.5 | leros1337 | 15.0 MB |
-| 129 | [其他] NeoFreeBird | 7.1.0 | orionblur | 0 B |
-| 130 | [其他] NeoStation iOS | 0.0.8 | TarbleFR | 254.7 MB |
-| 131 | [其他] NewOS | 1.0 | CyPwn | 15.7 MB |
-| 132 | [其他] Nicegram | 1.6.2 | CyPwn | 88.9 MB |
-| 133 | [其他] Notepad- | 1.0 | CyPwn | 594.1 KB |
-| 134 | [其他] OldOS | 1.0 | zzanehip | 81.2 MB |
-| 135 | [其他] Orchard | 0.2 | MakrSas | 17.6 MB |
-| 136 | [其他] oss-weather | 3.03.0 | ossappscollective | 26.3 MB |
-| 137 | [其他] PakePlus-iOS | 0.0.1 | Sjj1024 | 690.6 KB |
-| 138 | [其他] Pandolife1.1a | 2211.1 | CyPwn | 80.2 MB |
-| 139 | [其他] Paperback | 0.8.11 | Faizan Durrani | 13.0 MB |
-| 140 | [其他] PelletDodge | 0.8.5 | CyPwn | 287.6 MB |
-| 141 | [其他] PeriodicTablePRO | 1.124 | CyPwn | 14.5 MB |
-| 142 | [其他] Picasso v2 Beta | 2.0 | CyPwn | 3.6 MB |
-| 143 | [其他] PiliPlus | 2.2.1 | bggRGjQaUbCoE | 23.9 MB |
-| 144 | [其他] PixAP | 2.3.3 | Duke486 | 10.8 MB |
-| 145 | [其他] Pixelmator2.7.3 | 2.7.3 | CyPwn | 117.1 MB |
-| 146 | [其他] Pixiv-SwiftUI | 0.16.3 | Eslzzyl | 9.9 MB |
-| 147 | [其他] placard | 2.0.3 | frs0n | 6.4 MB |
-| 148 | [其他] Playport | 0.5.0 | playportdev | 394.2 MB |
-| 149 | [其他] Pokecut | 4.4.2 | CyPwn | 176.0 MB |
-| 150 | [其他] PokeMMO | 35061 | PokeMMO | 127.7 MB |
-| 151 | [其他] pokerogue-ios-android | 1.0 | 1596941391qq | 518.2 MB |
-| 152 | [其他] PostBox-Pocket | 0.8.1 | CyPwn | 5.8 MB |
-| 153 | [其他] PotatoIM | 2.47.207251 | CyPwn | 153.0 MB |
-| 154 | [其他] PowerWarriors | 18 | CyPwn | 166.1 MB |
-| 155 | [其他] PPSSPP | 1.20.4 | Henrik Rydgård | 29.7 MB |
-| 156 | [其他] ProCam | 14.7.3 | CyPwn | 65.8 MB |
-| 157 | [其他] PropCashapp | 1.0 | CyPwn | 1.6 MB |
-| 158 | [其他] pslab-app | 4.60.9 | fossasia | 38.1 MB |
-| 159 | [其他] PureLive | 3.1.19 | liuchuancong | 63.8 MB |
-| 160 | [其他] qiongtu | 0.4 | iam567 | 22.1 MB |
-| 161 | [其他] QuickCover | 1.2 | zxfccmm4 | 30.2 MB |
-| 162 | [其他] RaceControlF1 | 1.0 | CyPwn | 5.0 MB |
-| 163 | [其他] RawLab | 0.15.0 | dancancer | 123.7 MB |
-| 164 | [其他] Ready | 1.6.1 | T-Pau | 69.7 MB |
-| 165 | [其他] Reflourished-Darwin | 1.5.0 | oenderg | 1.4 GB |
-| 166 | [其他] Reloc | 1.0.5 | Reukix | 0 B |
-| 167 | [其他] remoteMousePro | 4.211 | CyPwn | 100.7 MB |
-| 168 | [其他] Remoter Pro | 6.2.1 | CyPwn | 23.6 MB |
-| 169 | [其他] Retro 0.2~88 | 0.2 | CyPwn | 104.4 MB |
-| 170 | [其他] RetroArch | 1.12.0 | libretro | 415.6 MB |
-| 171 | [其他] Rewound | 2019.7 | Louis Anslow | 5.3 MB |
-| 172 | [其他] reynard-browser | 0.24.2 | minh-ton | 110.1 MB |
-| 173 | [其他] Roam Control | 0.9.9 | seanhowarthdev | 4.4 MB |
-| 174 | [其他] RubyReel | 1.3.0 | mengangs | 17.4 MB |
-| 175 | [其他] Rush Hours | 2.2.2 | ekomlenovic | 18.2 MB |
-| 176 | [其他] Santander | 1.0 | CyPwn | 1.4 MB |
-| 177 | [其他] SantanderEscaped | 1.0 | CyPwn | 4.6 MB |
-| 178 | [其他] scenebox | 1.0.4 | donbytyqi | 28.4 MB |
-| 179 | [其他] Scrcpy Remote | 2.4 | CyPwn | 9.2 MB |
-| 180 | [其他] Screens | 4.12.11 | CyPwn | 10.8 MB |
-| 181 | [其他] ScreenSaver++1.3.1 | 1.3.1 | CyPwn | 117.1 MB |
-| 182 | [其他] ScreenshotX1.0 | 1.0 | CyPwn | 34.7 MB |
-| 183 | [其他] ScummVM | 2.6.0 | ScummVM Team | 87.8 MB |
-| 184 | [其他] Shark Arsenal | 4.0.14 | CyPwn | 76.1 MB |
-| 185 | [其他] sherpa-onnx | 1.0 | k2-fsa | 15.1 MB |
-| 186 | [其他] sidekite | 2.2.2 | zhosix | 39.2 MB |
-| 187 | [其他] Silverphase | 1.1.1 | akinal5765-byte | 88.0 MB |
-| 188 | [其他] Simple Live | 1.13.4 | June6699 | 30.5 MB |
-| 189 | [其他] Sonic | 3.5 | CyPwn | 20.0 MB |
-| 190 | [其他] SoundCloud++ | 9.1.0 | VAXMG | 159.0 MB |
-| 191 | [其他] SpotC++ | 2.6.3 | Whoeevee & Aesthyrica | 83.4 MB |
-| 192 | [其他] SpotilifeC | 1.2.3 | Julioverne | 46.8 MB |
-| 193 | [其他] SQLiteFlow | 5.8.6 | CyPwn | 4.3 MB |
-| 194 | [其他] ssts--Android | 5.8 | whykang | 7.8 MB |
-| 195 | [其他] Stapxs-QQ-Lite-2.0 | 3.5.2 | Stapxs | 18.1 MB |
-| 196 | [其他] Star Map Satella | 2.6 | CyPwn | 31.3 MB |
-| 197 | [其他] Stats | 0.3.18 | ishtiaq156 | 2.7 MB |
-| 198 | [其他] StikDebug | 3.2.2 | StikDebug | 16.1 MB |
-| 199 | [其他] StikPair | 1.2.0 | StikDebug | 7.4 MB |
-| 200 | [其他] Streamer | 1.3.0 | StreamerApp | 43.6 MB |
-| 201 | [其他] Stremio | 2.0.7 | CyPwn | 76.3 MB |
-| 202 | [其他] Summon Satella | 1.8 | CyPwn | 593.6 KB |
-| 203 | [其他] SuperMario64 | 1.0.0 | CyPwn | 29.8 MB |
-| 204 | [其他] SuperMario64 30FPS | 1.2.1 | CyPwn | 8.0 MB |
-| 205 | [其他] SuperMario64 60FPS | 1.2.1 | CyPwn | 8.8 MB |
-| 206 | [其他] Sync.ME VIP | 11.17.3 | CyPwn | 26.4 MB |
-| 207 | [其他] Tasks Create Live Activities | 1.01 | CyPwn | 281.9 KB |
-| 208 | [其他] TendieMaker | 1.0.11 | MikeBuilds | 5.9 MB |
-| 209 | [其他] Terraria | 4.5.0 | CyPwn | 180.5 MB |
-| 210 | [其他] TheMarker Heb Unlocked | 4.2.52 | CyPwn | 16.7 MB |
-| 211 | [其他] THLRedGuo | 1.0.0 | never88gone | 45.3 MB |
-| 212 | [其他] TiebaArc | 1.1.5 | Tesget512 | 9.1 MB |
-| 213 | [其他] TiebaFrosted | 1.4.1 | ashshay | 10.2 MB |
-| 214 | [其他] TiebaLite-IOS | 2.1.2 | toamdou | 3.4 MB |
-| 215 | [其他] Tiebanana | 1.2.1 | Aobanana-chan | 21.2 MB |
-| 216 | [其他] TiebaPure | 1.4.15 | infinityf4p | 8.9 MB |
-| 217 | [其他] TiebaPure-iOS16 | 1.4.5.1 | 2218164692 | 4.6 MB |
-| 218 | [其他] Tincall | 1.0.5 | chuli1122 | 15.9 MB |
-| 219 | [其他] toot-speak | 1.0.1 | allen0125 | 4.0 MB |
-| 220 | [其他] trailforks hacked | 2024.2.6 | CyPwn | 97.0 MB |
-| 221 | [其他] TransparentIcons | 1.7.2 | CyPwn | 6.5 MB |
-| 222 | [其他] True Skate | 1.5.102 | CyPwn | 115.9 MB |
-| 223 | [其他] TS.Notes | 0.1 | CyPwn | 493.3 KB |
-| 224 | [其他] Tsumiru | 1.6.6 | Suwayomi | 16.8 MB |
-| 225 | [其他] TwitchAdBlock | 32.3 | gunnerkidBT | 178.4 MB |
-| 226 | [其他] Ulysses 27.3k | 27.3 | CyPwn | 20.4 MB |
-| 227 | [其他] UniversalPaperclips | 2.1.0 | CyPwn | 16.1 MB |
-| 228 | [其他] UTM | 5.0.9 | osy | 143.7 MB |
-| 229 | [其他] UTM SE | 4.3.5 | osy | 208.1 MB |
-| 230 | [其他] VCMI | 1.7.5 | VCMI Team | 26.9 MB |
-| 231 | [其他] VeneraNext | 1.19.0 | CyrilPeng | 21.1 MB |
-| 232 | [其他] Vesc Tool | 6.06.2 | CyPwn | 86.3 MB |
-| 233 | [其他] VidList | 1.2 | CyPwn | 19.1 MB |
-| 234 | [其他] Vinegar | 2.4.2 | CyPwn | 210.5 KB |
-| 235 | [其他] Violyn 1 4 | 1.4.4 | CyPwn | 1.2 MB |
-| 236 | [其他] vision-mobile | 3.3.0 | ecency | 28.1 MB |
-| 237 | [其他] VisionMPV | 1.38.15 | sunweike | 39.4 MB |
-| 238 | [其他] VRCM | 1.1.6 | vrcm-team | 22.2 MB |
-| 239 | [其他] Wallcraft Pro | 2.8 | CyPwn | 15.0 MB |
-| 240 | [其他] wallet | 2.114.66 | gemwalletcom | 31.9 MB |
-| 241 | [其他] WazePlus | 4.100.0 | CyPwn | 55.6 MB |
-| 242 | [其他] WDBFontOverwrite | 1.10.8 | Zhuowei + Ginsudev | 5.1 MB |
-| 243 | [其他] WDBRemoveThreeAppLimit | 1.0 | Zhuowei | 31.3 KB |
-| 244 | [其他] Whitelist | 1.1.0 | CyPwn | 585.1 KB |
-| 245 | [其他] WQGuard | 1.3.6 | Kianuni | 2.7 MB |
-| 246 | [其他] WQToolkit | 1.0 | MchinaMd57764 | 4.6 MB |
-| 247 | [其他] yatse-ios | 1.0 | bpawnzZ | 3.3 MB |
-| 248 | [其他] Yattee | 2.0.0 | Yattee | 38.0 MB |
-| 249 | [其他] Yomiru | 1.7.0 | hesitation-snow | 14.9 MB |
-| 250 | [其他] YouCamPerfect | 5.76.1 | CyPwn | 124.9 MB |
-| 251 | [影音] atvTools | 1.5.0 | CyPwn | 19.9 MB |
-| 252 | [影音] KMusic | 2.3.0 | Mac-XK | 3.7 MB |
-| 253 | [影音] MD3Music | 6.2.0 | EPXiaohua | 56.8 MB |
-| 254 | [影音] SpotveeC | 3.5.3 | Whoeevee & Asdfzxcvbn | 83.0 MB |
-| 255 | [影音] TikTok++ | 47.7.0 | aJBbo | 516.1 MB |
-| 256 | [影音] VivaVideo VIP | 9.3.6 | CyPwn | 83.5 MB |
-| 257 | [游戏] AirCard-iOS | 1.3.2 | Mak5er | 4.4 MB |
-| 258 | [游戏] Candy Crush | 1.226.0 | CyPwn | 76.4 MB |
-| 259 | [社交] Instagram Rhino | 167.0 | Michael Lema | 61.9 MB |
-| 260 | [社交] Reddit++ | 2026.46.0 | Moe | 138.7 MB |
-| 261 | [系统工具] InjectionIPA | 5.0 | CyPwn | 4.2 MB |
-| 262 | [系统工具] Root | 1.0.0 | CyPwn | 2.8 MB |
-| 263 | [系统工具] XPatcher | 2.2 | Wh0ba | 348.8 KB |
-| 264 | [网络工具] Phantom VPN PhantomReset | 3.9.6 | CyPwn | 27.9 MB |
-| 265 | [网络工具] StarVPN | 3.6.0 | CyPwn | 6.2 MB |
-| 266 | [网络工具] The Free VPN | 1.10.1 | CyPwn | 97.6 MB |
-| 267 | [网络工具] VPN FAST | 1.8.6 | CyPwn | 24.2 MB |
-| 268 | [网络工具] VPN Freedom | 1.2.2 | CyPwn | 5.8 MB |
-| 269 | [网络工具] VPN Proxy Master | 2.2.8 | CyPwn | 13.2 MB |
-| 270 | [阅读] AnimeFlow | 2.7.1 | openAnimeFlow | 28.4 MB |
-| 271 | [阅读] Animeko | 6.4.1 | open-ani | 46.4 MB |
+| 27 | [其他] BundleReader | 1.0 | CyPwn | 69.9 KB |
+| 28 | [其他] callrecorder | 2.93 | CyPwn | 106.3 MB |
+| 29 | [其他] CapCut++ | 12.6.0 | BYTEDANCE PTE. LTD. | 139.9 MB |
+| 30 | [其他] CAPerfHUDSwift | 1.0.2 | CyPwn | 1.0 MB |
+| 31 | [其他] carriers | 1.2.1 | yvl013 | 2.6 MB |
+| 32 | [其他] CarWithin | 1.0.10 | xmz28 | 4.4 MB |
+| 33 | [其他] Channels | 1.8.0 | Furkan Simsir | 8.7 MB |
+| 34 | [其他] chatgpt-ios-wrapper | 1.12.1 | quangtruong2003 | 1.1 MB |
+| 35 | [其他] ChatGPTw15 | 1.0 | CyPwn | 2.4 MB |
+| 36 | [其他] ChromaHue | 2.1.0 | CyPwn | 2.8 MB |
+| 37 | [其他] cl1m4x | 1.3 | CyPwn | 16.5 MB |
+| 38 | [其他] ClarityWallpaperPro7.2.6 | 7.2.6 | CyPwn | 41.9 MB |
+| 39 | [其他] Climax | 2.1 | CyPwn | 939.1 KB |
+| 40 | [其他] CloverPit | 1.4.8 | CyPwn | 139.6 MB |
+| 41 | [其他] COBO | 1.2.21 | Costben | 21.7 MB |
+| 42 | [其他] course_helper | 1.2.6 | AneryCoft | 25.4 MB |
+| 43 | [其他] CrazyCattle3D | 1.0.0 | CyPwn | 56.7 MB |
+| 44 | [其他] Crunchyroll++ | 3.5.1 | unlimapps | 11.1 MB |
+| 45 | [其他] CryptoMiner | 0.5 | CyPwn | 65.8 MB |
+| 46 | [其他] CyPwnStore | 7.1 | CyPwn | 854.5 KB |
+| 47 | [其他] Dartotsu | 1.2.2 | aayush2622 | 84.8 MB |
+| 48 | [其他] Deezer++ | 7.15.0 | iJulioVerne | 30.6 MB |
+| 49 | [其他] Delta iPac Edition | 1 | Riley Testut & Ian Clawson | 18.8 MB |
+| 50 | [其他] Deltarune | 1.1.727 | CyPwn | 472.8 MB |
+| 51 | [其他] Deltroid | 1.5 | SideStore Team | 46.1 MB |
+| 52 | [其他] DLiPA | 1.4 | Ahmed Bafkir | 521.7 KB |
+| 53 | [其他] Doer | 1.8.8.1 | moliango | 27.2 MB |
+| 54 | [其他] DolphiniOS | 5.0.0 | OatmealDome | 17.1 MB |
+| 55 | [其他] DramaFlix | 1.1.0 | CyPwn | 11.3 MB |
+| 56 | [其他] dsh-mobile | 1.8.8 | Clarklevis1995 | 38.7 MB |
+| 57 | [其他] dsh-tether | 0.2.2 | zexadev | 6.7 MB |
+| 58 | [其他] DualgramPro | 1.22 | CyPwn | 3.4 MB |
+| 59 | [其他] DukeX | 1.0.2 | Manic EMU Development Team | 19.4 MB |
+| 60 | [其他] Dystopia | 1.0.0 | CyPwn | 14.0 MB |
+| 61 | [其他] Egern | 1.19.1 | CyPwn | 16.0 MB |
+| 62 | [其他] EhPanda | 3.1.0 | EhPanda-Team | 20.1 MB |
+| 63 | [其他] emuThreeDS | 1.0.5.2 | Antique | 30.3 MB |
+| 64 | [其他] ESign 5.0 noLogs V1.1 | 5.0.0 | CyPwn | 7.7 MB |
+| 65 | [其他] EzFN | 10.00.0 | CyPwn | 73.0 MB |
+| 66 | [其他] Fathom | 1.0.0 | Leviidev | 1.1 MB |
+| 67 | [其他] Feather | 2.9.0 | Samara | 13.6 MB |
+| 68 | [其他] FileBrowser Pro | 25.7 | CyPwn | 27.1 MB |
+| 69 | [其他] Filmr Pro | 7.5.4 | Stei App | 209.5 MB |
+| 70 | [其他] Filza Escaped | 3.7 | Bas vT | 13.9 MB |
+| 71 | [其他] FineReader PDF Pro | 15.4.2 | CyPwn | 61.4 MB |
+| 72 | [其他] Firebird Emu | 1.5 | nspire-emus | 9.5 MB |
+| 73 | [其他] Fladder | 0.12.1 | DonutWare | 35.1 MB |
+| 74 | [其他] fluxdo | 0.2.33 | Lingyan000 | 46.6 MB |
+| 75 | [其他] Fortnite+Release-7.40-CL | 7.40.2 | CyPwn | 94.3 MB |
+| 76 | [其他] FRLegends++ | 0.3.2 | CyPwn | 95.7 MB |
+| 77 | [其他] FTPManager | 8.5.4 | CyPwn | 23.1 MB |
+| 78 | [其他] Garden-Launcher-iOS | 7.10 | hanprm9-dot | 31.8 MB |
+| 79 | [其他] GBA4iOS | 2.1 | Riley Testut | 7.6 MB |
+| 80 | [其他] GoCoEdit | 23.0 | CyPwn | 14.0 MB |
+| 81 | [其他] Haaretz Eng Unlocked | 5.60 | CyPwn | 17.0 MB |
+| 82 | [其他] Haaretz Heb Unlocked | 5.2.176 | CyPwn | 29.1 MB |
+| 83 | [其他] Hanairo | 1.0.0 | youshen2 | 5.1 MB |
+| 84 | [其他] HeadsUp Satella | 5.1.41 | CyPwn | 178.5 MB |
+| 85 | [其他] HelloWeatherVIP | 3.13.15 | CyPwn | 9.8 MB |
+| 86 | [其他] HomeRoll | 1.0.35 | silentprovider423 | 3.1 MB |
+| 87 | [其他] hongguo-ios-releases | 1.3.27 | a54731037 | 7.4 MB |
+| 88 | [其他] horizon-pocket-edition-ios | 1.1.4 | shopifygav222 | 53.1 MB |
+| 89 | [其他] Husk | 3.4 | Leviidev | 135.7 MB |
+| 90 | [其他] Husk-zh-Hans | 3.0.0 | ghb997 | 172.4 MB |
+| 91 | [其他] iDeck | 0.1.3 | kuscholar | 165.8 MB |
+| 92 | [其他] iDOS | 2.1 | litchie | 5.4 MB |
+| 93 | [其他] Ignited | 1.8.6 | Lit Development | 71.1 MB |
+| 94 | [其他] iNDS | 1.10.8 | iNDS Team | 8.2 MB |
+| 95 | [其他] iota6.0 | 13.1.0 | CyPwn | 182.3 MB |
+| 96 | [其他] iPadn | 2.3.5 | mengangs | 47.7 MB |
+| 97 | [其他] iperf-ios | 1.0 | ndfred | 135.1 KB |
+| 98 | [其他] Iridium | 0.2.0 | intraducine | 381.4 MB |
+| 99 | [其他] iTablaPro | 11.6.1 | CyPwn | 40.8 MB |
+| 100 | [其他] iTorrent | 2.3.0 | XITRIX | 23.9 MB |
+| 101 | [其他] iTransmission | 1.0 | CyPwn | 3.5 MB |
+| 102 | [其他] Jaility | 1.2 | CyPwn | 1.2 MB |
+| 103 | [其他] Jump | 9.8.0 | CyPwn | 27.1 MB |
+| 104 | [其他] kartpad | 0.7.13 | chrissotraidis | 8.2 MB |
+| 105 | [其他] Keka | 1.0.1 | CyPwn | 12.9 MB |
+| 106 | [其他] KillMyOTA | 1.1 | CyPwn | 331.5 KB |
+| 107 | [其他] kioku | 0.2.13 | krmanik | 74.6 MB |
+| 108 | [其他] kok3shidoll | 2.2.1 | CyPwn | 8.7 MB |
+| 109 | [其他] Kumone | 0.3.38 | missuo | 4.2 MB |
+| 110 | [其他] LensLink | 1.18.0 | MyNamesEMurray | 6.8 MB |
+| 111 | [其他] LightNovelShelf | 1.13.3 | LightNovelShelf | 11.4 MB |
+| 112 | [其他] LinuxRunner | 1.1.3 | mxhm11cr | 30.3 MB |
+| 113 | [其他] linyu | 3.2.0 | yehu-imei | 1.8 MB |
+| 114 | [其他] LoveIwara | 0.6.1 | FoxSensei001 | 26.4 MB |
+| 115 | [其他] LSX4 | 128.9954 | lpfoj | 73.5 MB |
+| 116 | [其他] Madeira | 0.2.0 | Will Faust | 177.8 MB |
+| 117 | [其他] maid2 0 | 2.0.7 | CyPwn | 30.1 MB |
+| 118 | [其他] MAME4iOS | 2022.5 | yoshisuga | 49.9 MB |
+| 119 | [其他] ManicEMU | 2.0.2 | Manic EMU Development Team | 279.7 MB |
+| 120 | [其他] marquee-ios | 0.1.114 | nphil | 24.0 MB |
+| 121 | [其他] mattermost-mobile | 2.46.2 | mattermost | 46.5 MB |
+| 122 | [其他] Messenger++ | 584.0.0 | Michael Lema | 119.2 MB |
+| 123 | [其他] Mini vMac | 2.6 | Gryphel Project & zydeco | 652.8 KB |
+| 124 | [其他] Musly | 2.0.3 | dddevid | 13.7 MB |
+| 125 | [其他] Naiad | 1.0 | CyPwn | 16.5 MB |
+| 126 | [其他] neechan | 2.5.5 | leros1337 | 15.0 MB |
+| 127 | [其他] NeoFreeBird | 7.1.0 | orionblur | 0 B |
+| 128 | [其他] NeoStation iOS | 0.0.8 | TarbleFR | 254.7 MB |
+| 129 | [其他] NewOS | 1.0 | CyPwn | 15.7 MB |
+| 130 | [其他] Nicegram | 1.6.2 | CyPwn | 88.9 MB |
+| 131 | [其他] Notepad- | 1.0 | CyPwn | 594.1 KB |
+| 132 | [其他] OldOS | 1.0 | zzanehip | 81.2 MB |
+| 133 | [其他] Orchard | 0.2 | MakrSas | 17.6 MB |
+| 134 | [其他] oss-weather | 3.03.0 | ossappscollective | 26.3 MB |
+| 135 | [其他] PakePlus-iOS | 0.0.1 | Sjj1024 | 690.6 KB |
+| 136 | [其他] Pandolife1.1a | 2211.1 | CyPwn | 80.2 MB |
+| 137 | [其他] Paperback | 0.8.11 | Faizan Durrani | 13.0 MB |
+| 138 | [其他] PelletDodge | 0.8.5 | CyPwn | 287.6 MB |
+| 139 | [其他] PeriodicTablePRO | 1.124 | CyPwn | 14.5 MB |
+| 140 | [其他] Picasso v2 Beta | 2.0 | CyPwn | 3.6 MB |
+| 141 | [其他] PiliPlus | 2.2.1 | bggRGjQaUbCoE | 23.9 MB |
+| 142 | [其他] PixAP | 2.3.4 | Duke486 | 13.3 MB |
+| 143 | [其他] Pixelmator2.7.3 | 2.7.3 | CyPwn | 117.1 MB |
+| 144 | [其他] Pixiv-SwiftUI | 0.16.3 | Eslzzyl | 9.9 MB |
+| 145 | [其他] placard | 2.0.3 | frs0n | 6.4 MB |
+| 146 | [其他] Playport | 0.5.0 | playportdev | 394.2 MB |
+| 147 | [其他] Pokecut | 4.4.2 | CyPwn | 176.0 MB |
+| 148 | [其他] PokeMMO | 35061 | PokeMMO | 127.7 MB |
+| 149 | [其他] pokerogue-ios-android | 1.0 | 1596941391qq | 518.2 MB |
+| 150 | [其他] PostBox-Pocket | 0.8.1 | CyPwn | 5.8 MB |
+| 151 | [其他] PotatoIM | 2.47.207251 | CyPwn | 153.0 MB |
+| 152 | [其他] PowerWarriors | 18 | CyPwn | 166.1 MB |
+| 153 | [其他] PPSSPP | 1.20.4 | Henrik Rydgård | 29.7 MB |
+| 154 | [其他] ProCam | 14.7.3 | CyPwn | 65.8 MB |
+| 155 | [其他] PropCashapp | 1.0 | CyPwn | 1.6 MB |
+| 156 | [其他] pslab-app | 4.60.9 | fossasia | 38.1 MB |
+| 157 | [其他] PureLive | 3.1.19 | liuchuancong | 63.8 MB |
+| 158 | [其他] qiongtu | 0.4 | iam567 | 22.1 MB |
+| 159 | [其他] QuickCover | 1.3 | zxfccmm4 | 22.1 MB |
+| 160 | [其他] RaceControlF1 | 1.0 | CyPwn | 5.0 MB |
+| 161 | [其他] RawLab | 0.15.1 | dancancer | 123.7 MB |
+| 162 | [其他] Ready | 1.6.1 | T-Pau | 69.7 MB |
+| 163 | [其他] Reflourished-Darwin | 1.5.0 | oenderg | 1.4 GB |
+| 164 | [其他] Reloc | 1.0.5 | Reukix | 0 B |
+| 165 | [其他] remoteMousePro | 4.211 | CyPwn | 100.7 MB |
+| 166 | [其他] Remoter Pro | 6.2.1 | CyPwn | 23.6 MB |
+| 167 | [其他] Retro 0.2~88 | 0.2 | CyPwn | 104.4 MB |
+| 168 | [其他] RetroArch | 1.12.0 | libretro | 415.6 MB |
+| 169 | [其他] Rewound | 2019.7 | Louis Anslow | 5.3 MB |
+| 170 | [其他] reynard-browser | 0.24.3 | minh-ton | 110.1 MB |
+| 171 | [其他] Roam Control | 0.9.9 | seanhowarthdev | 4.4 MB |
+| 172 | [其他] RubyReel | 1.3.0 | mengangs | 17.4 MB |
+| 173 | [其他] Rush Hours | 2.2.2 | ekomlenovic | 18.2 MB |
+| 174 | [其他] Santander | 1.0 | CyPwn | 1.4 MB |
+| 175 | [其他] SantanderEscaped | 1.0 | CyPwn | 4.6 MB |
+| 176 | [其他] scenebox | 1.0.4 | donbytyqi | 28.4 MB |
+| 177 | [其他] Scrcpy Remote | 2.4 | CyPwn | 9.2 MB |
+| 178 | [其他] Screens | 4.12.11 | CyPwn | 10.8 MB |
+| 179 | [其他] ScreenSaver++1.3.1 | 1.3.1 | CyPwn | 117.1 MB |
+| 180 | [其他] ScreenshotX1.0 | 1.0 | CyPwn | 34.7 MB |
+| 181 | [其他] ScummVM | 2.6.0 | ScummVM Team | 87.8 MB |
+| 182 | [其他] Shark Arsenal | 4.0.14 | CyPwn | 76.1 MB |
+| 183 | [其他] sherpa-onnx | 1.0 | k2-fsa | 15.1 MB |
+| 184 | [其他] sidekite | 2.2.2 | zhosix | 39.2 MB |
+| 185 | [其他] Silverphase | 1.1.1 | akinal5765-byte | 88.0 MB |
+| 186 | [其他] Simple Live | 1.13.4 | June6699 | 30.5 MB |
+| 187 | [其他] Sonic | 3.5 | CyPwn | 20.0 MB |
+| 188 | [其他] SoundCloud++ | 9.1.0 | VAXMG | 159.0 MB |
+| 189 | [其他] SpotC++ | 2.6.3 | Whoeevee & Aesthyrica | 83.4 MB |
+| 190 | [其他] SpotilifeC | 1.2.3 | Julioverne | 46.8 MB |
+| 191 | [其他] SQLiteFlow | 5.8.6 | CyPwn | 4.3 MB |
+| 192 | [其他] ssts--Android | 5.8 | whykang | 7.8 MB |
+| 193 | [其他] Stapxs-QQ-Lite-2.0 | 3.5.2 | Stapxs | 18.1 MB |
+| 194 | [其他] Star Map Satella | 2.6 | CyPwn | 31.3 MB |
+| 195 | [其他] Stats | 0.3.18 | ishtiaq156 | 2.7 MB |
+| 196 | [其他] StikDebug | 3.2.2 | StikDebug | 16.1 MB |
+| 197 | [其他] StikPair | 1.2.0 | StikDebug | 7.4 MB |
+| 198 | [其他] Streamer | 1.3.0 | StreamerApp | 43.6 MB |
+| 199 | [其他] Stremio | 2.0.7 | CyPwn | 76.3 MB |
+| 200 | [其他] Summon Satella | 1.8 | CyPwn | 593.6 KB |
+| 201 | [其他] SuperMario64 | 1.0.0 | CyPwn | 29.8 MB |
+| 202 | [其他] SuperMario64 30FPS | 1.2.1 | CyPwn | 8.0 MB |
+| 203 | [其他] SuperMario64 60FPS | 1.2.1 | CyPwn | 8.8 MB |
+| 204 | [其他] Sync.ME VIP | 11.17.3 | CyPwn | 26.4 MB |
+| 205 | [其他] Tasks Create Live Activities | 1.01 | CyPwn | 281.9 KB |
+| 206 | [其他] TendieMaker | 1.0.11 | MikeBuilds | 5.9 MB |
+| 207 | [其他] Terraria | 4.5.0 | CyPwn | 180.5 MB |
+| 208 | [其他] TheMarker Heb Unlocked | 4.2.52 | CyPwn | 16.7 MB |
+| 209 | [其他] THLRedGuo | 1.0.0 | never88gone | 45.3 MB |
+| 210 | [其他] TiebaArc | 1.1.5 | Tesget512 | 9.1 MB |
+| 211 | [其他] TiebaFrosted | 1.4.1 | ashshay | 10.2 MB |
+| 212 | [其他] TiebaLite-IOS | 2.1.2 | toamdou | 3.4 MB |
+| 213 | [其他] Tiebanana | 1.2.1 | Aobanana-chan | 21.2 MB |
+| 214 | [其他] TiebaPure | 1.4.15 | infinityf4p | 8.9 MB |
+| 215 | [其他] TiebaPure-iOS16 | 1.4.5.1 | 2218164692 | 4.6 MB |
+| 216 | [其他] Tincall | 1.0.5 | chuli1122 | 15.9 MB |
+| 217 | [其他] toot-speak | 1.0.1 | allen0125 | 4.0 MB |
+| 218 | [其他] trailforks hacked | 2024.2.6 | CyPwn | 97.0 MB |
+| 219 | [其他] TransparentIcons | 1.7.2 | CyPwn | 6.5 MB |
+| 220 | [其他] True Skate | 1.5.102 | CyPwn | 115.9 MB |
+| 221 | [其他] TS.Notes | 0.1 | CyPwn | 493.3 KB |
+| 222 | [其他] Tsumiru | 1.6.6 | Suwayomi | 16.8 MB |
+| 223 | [其他] TwitchAdBlock | 32.3 | gunnerkidBT | 178.4 MB |
+| 224 | [其他] Ulysses 27.3k | 27.3 | CyPwn | 20.4 MB |
+| 225 | [其他] UniversalPaperclips | 2.1.0 | CyPwn | 16.1 MB |
+| 226 | [其他] UTM | 5.0.9 | osy | 143.7 MB |
+| 227 | [其他] UTM SE | 4.3.5 | osy | 208.1 MB |
+| 228 | [其他] VCMI | 1.7.5 | VCMI Team | 26.9 MB |
+| 229 | [其他] VeneraNext | 1.19.0 | CyrilPeng | 21.1 MB |
+| 230 | [其他] Vesc Tool | 6.06.2 | CyPwn | 86.3 MB |
+| 231 | [其他] VidList | 1.2 | CyPwn | 19.1 MB |
+| 232 | [其他] Vinegar | 2.4.2 | CyPwn | 210.5 KB |
+| 233 | [其他] Violyn 1 4 | 1.4.4 | CyPwn | 1.2 MB |
+| 234 | [其他] vision-mobile | 3.3.0 | ecency | 28.1 MB |
+| 235 | [其他] VisionMPV | 1.38.15 | sunweike | 39.4 MB |
+| 236 | [其他] VRCM | 1.1.6 | vrcm-team | 22.2 MB |
+| 237 | [其他] Wallcraft Pro | 2.8 | CyPwn | 15.0 MB |
+| 238 | [其他] wallet | 2.114.66 | gemwalletcom | 31.9 MB |
+| 239 | [其他] WazePlus | 4.100.0 | CyPwn | 55.6 MB |
+| 240 | [其他] WDBFontOverwrite | 1.10.8 | Zhuowei + Ginsudev | 5.1 MB |
+| 241 | [其他] WDBRemoveThreeAppLimit | 1.0 | Zhuowei | 31.3 KB |
+| 242 | [其他] Whitelist | 1.1.0 | CyPwn | 585.1 KB |
+| 243 | [其他] WQGuard | 1.3.6 | Kianuni | 2.7 MB |
+| 244 | [其他] WQToolkit | 1.0 | MchinaMd57764 | 4.6 MB |
+| 245 | [其他] yatse-ios | 1.0 | bpawnzZ | 3.3 MB |
+| 246 | [其他] Yattee | 2.0.0 | Yattee | 38.0 MB |
+| 247 | [其他] Yomiru | 1.7.0 | hesitation-snow | 14.9 MB |
+| 248 | [其他] YouCamPerfect | 5.76.1 | CyPwn | 124.9 MB |
+| 249 | [影音] atvTools | 1.5.0 | CyPwn | 19.9 MB |
+| 250 | [影音] KMusic | 2.3.0 | Mac-XK | 3.7 MB |
+| 251 | [影音] MD3Music | 6.2.0 | EPXiaohua | 56.8 MB |
+| 252 | [影音] SpotveeC | 3.5.3 | Whoeevee & Asdfzxcvbn | 83.0 MB |
+| 253 | [影音] TikTok++ | 47.7.0 | aJBbo | 516.1 MB |
+| 254 | [影音] VivaVideo VIP | 9.3.6 | CyPwn | 83.5 MB |
+| 255 | [游戏] AirCard-iOS | 1.3.2 | Mak5er | 4.4 MB |
+| 256 | [游戏] Candy Crush | 1.226.0 | CyPwn | 76.4 MB |
+| 257 | [社交] Instagram Rhino | 167.0 | Michael Lema | 61.9 MB |
+| 258 | [社交] Reddit++ | 2026.46.0 | Moe | 138.7 MB |
+| 259 | [系统工具] InjectionIPA | 5.0 | CyPwn | 4.2 MB |
+| 260 | [系统工具] Root | 1.0.0 | CyPwn | 2.8 MB |
+| 261 | [系统工具] XPatcher | 2.2 | Wh0ba | 348.8 KB |
+| 262 | [网络工具] Phantom VPN PhantomReset | 3.9.6 | CyPwn | 27.9 MB |
+| 263 | [网络工具] StarVPN | 3.6.0 | CyPwn | 6.2 MB |
+| 264 | [网络工具] The Free VPN | 1.10.1 | CyPwn | 97.6 MB |
+| 265 | [网络工具] VPN FAST | 1.8.6 | CyPwn | 24.2 MB |
+| 266 | [网络工具] VPN Freedom | 1.2.2 | CyPwn | 5.8 MB |
+| 267 | [网络工具] VPN Proxy Master | 2.2.8 | CyPwn | 13.2 MB |
+| 268 | [阅读] AnimeFlow | 2.7.1 | openAnimeFlow | 28.4 MB |
+| 269 | [阅读] Animeko | 6.4.1 | open-ani | 46.4 MB |
