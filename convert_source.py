@@ -28,6 +28,7 @@ SOURCES = [
     {"url": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/all-apps.json", "type": "altstore", "prefix": "altg", "label": "AltGallery"},
     {"url": "https://ipa.g201.com/data/source.json", "type": "altstore", "prefix": "g201", "label": "巨魔ProIPAStore"},
     {"url": "https://app.200699.xyz/appstore", "type": "esign", "prefix": "bdd", "label": "小笨蛋软件库"},
+    {"url": "https://xk.yeziku.cn/appstore", "type": "esign", "prefix": "yzk", "label": "叶子源"},
     {"url": "https://ccxhuan.top/appstore", "type": "esign", "prefix": "ccx", "label": "ccxhuan源"},
     {"url": "https://yxy.ioswg.com/appstore", "type": "esign", "prefix": "yxy", "label": "yxy源"},
     {"url": "https://qnq.ioswg.com/appstore", "type": "esign", "prefix": "qnq", "label": "qnq源"},
