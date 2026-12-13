@@ -502,10 +502,15 @@ def main():
     merged = merge(all_apps)
     dupes = len(all_apps) - len(merged)
 
-    # 给每个应用名加细分分类前缀（优先用源自带分类，其次关键词推断）
+    # 给每个应用名加细分分类前缀（优先用源自带分类，其次关键词推断）+ 更新日期后缀
     for app in merged:
         label = app.pop("_fine", None) or infer_fine_category(app["name"])
-        app["name"] = "[%s] %s" % (label, app["name"])
+        new_name = "[%s] %s" % (label, app["name"])
+        # 追加更新日期：只显示完整有效的 YYYY-MM-DD，跳过默认占位与异常格式
+        date = str(app.get("versionDate") or "")
+        if re.fullmatch(r"\d{4}-\d{2}-\d{2}", date) and date != "2026-01-01":
+            new_name = "%s (%s)" % (new_name, date)
+        app["name"] = new_name
 
     # 合并版
     write_json(OUT, build_source("小王的ipa资源聚合", "com.iospo.wz", merged))
