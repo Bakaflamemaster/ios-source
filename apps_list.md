@@ -1,9 +1,9 @@
 # 小王的ipa资源聚合 - 应用清单
 
-- 应用总数：3607
+- 应用总数：3610
 - 生成时间：2026-12-24
 
-## 工具（2752 个）
+## 工具（2753 个）
 
 | # | 应用名 | 版本 | 开发者 | 大小 |
 |---|--------|------|--------|------|
@@ -214,82 +214,82 @@
 | 205 | [其他] Compress (2026-11-03) | 3.5 | AppTesters | 5.5 MB |
 | 206 | [其他] ControlConfig_0.1.0修改控制中心 (2023-12-15) | 0.1.0 | 情海网盘 | 7.3 MB |
 | 207 | [其他] Converse (2026-12-14) | 1.6.40 | AppTesters | 40.3 MB |
-| 208 | [其他] CoolapkDesktop (2026-12-12) | 1.51.2 | coolapk-desktop | 8.9 MB |
-| 209 | [其他] Copy_1.2.3 (2024-01-28) | 1.2.3 | 情海网盘 | 24.7 MB |
-| 210 | [其他] Countdown (2025-02-22) | 1.6 | neoarz | 703.1 KB |
-| 211 | [其他] Cowabunga (2023-05-29) | 10.3.2 | Leminlimez | 15.5 MB |
-| 212 | [其他] Cowabunga_奶牛_10.3.2 (2024-03-31) | 10.3.2 | 情海网盘 | 15.8 MB |
-| 213 | [其他] CPU Dasher (2023-12-14) | 1.0.0 | 情海网盘 | 15.0 MB |
-| 214 | [其他] CPU Dasher 2.6.2 解锁VIP (2024-02-03) | 2.6.2 | 情海网盘 | 4.3 MB |
-| 215 | [其他] CPU Dasher Pro_2.7.1 (2024-01-06) | 2.7.1 | 情海网盘 | 19.8 MB |
-| 216 | [其他] CPU Dasher_2.5.6 (2023-12-26) | 2.5.6 | 情海网盘 | 12.1 MB |
-| 217 | [其他] CPU Dasher_2.7.5_内购破解 (2024-12-03) | 2.7.5 | 情海网盘 | 13.4 MB |
-| 218 | [其他] CPU Max_1.1.110 (2024-01-28) | 1.1.110 | 情海网盘 | 7.1 MB |
-| 219 | [其他] CPU-X1.6.1解锁专业版跑分软件 (2024-01-28) | 1.6.1 | 情海网盘 | 778.8 KB |
-| 220 | [其他] CPU-X_1.6.4 (2023-12-19) | 1.6.4 | 情海网盘 | 17.7 MB |
-| 221 | [其他] Cross DJ Pro_4.0.2 (2023-12-26) | 4.0.2 | 情海网盘 | 33.0 MB |
-| 222 | [其他] Crsel (2026-12-23) | 1.7.5 | AppTesters | 126.1 MB |
-| 223 | [其他] Cubasis3 (2026-01-20) | 3.8.2 | AppTesters | 824.2 MB |
-| 224 | [其他] Cure (2026-03-17) | 2.2 | AppTesters | 158.4 MB |
-| 225 | [其他] CuteWeather (2026-12-15) | 6.0.8 | AppTesters | 768.8 MB |
-| 226 | [其他] daisy_1.0.0_砸壳 (2024-03-02) | 1.0.0 | 情海网盘 | 17.3 MB |
-| 227 | [其他] Dancebit (2025-12-15) | 2.78 | AppTesters | 182.8 MB |
-| 228 | [其他] Darkroom (2026-05-10) | 7.1.7 | AppTesters | 303.5 MB |
-| 229 | [其他] DaVinci (2026-11-19) | 5.0.12 | AppTesters | 101.0 MB |
-| 230 | [其他] Daygram (2026-01-17) | 5.4.4 | AppTesters | 27.9 MB |
-| 231 | [其他] DayOne (2026-04-23) | 2026.8 | AppTesters | 80.4 MB |
-| 232 | [其他] Dazz (2026-12-12) | 2.18.2 | AppTesters | 117.8 MB |
-| 233 | [其他] DBLEGENDS (2025-12-19) | 6.16.0 | AppTesters | 152.5 MB |
-| 234 | [其他] decrypt.stream (2026-12-15) | 1.8.0 | decrypt.stream | 3.1 MB |
-| 235 | [其他] Dehancer (2026-11-28) | 7.3 | AppTesters | 188.9 MB |
-| 236 | [其他] delta.1.4rc_Feng汉化版 (2023-12-26) | 1.4.0 | 情海网盘 | 44.2 MB |
-| 237 | [其他] DesignLab (2026-10-26) | 5.57.6 | AppTesters | 110.6 MB |
-| 238 | [其他] Detail (2026-12-22) | 6.1.5 | AppTesters | 222.8 MB |
-| 239 | [其他] DeviceMonitor (2026-10-21) | 27.0.1 | AppTesters | 93.6 MB |
-| 240 | [其他] DiamondFinder (2026-10-28) | 9.2.7 | AppTesters | 60.8 MB |
-| 241 | [其他] Dictionary (2026-11-10) | 16.8.1 | AppTesters | 52.0 MB |
-| 242 | [其他] DictionaryAir (2026-12-23) | 2026.12.3 | AppTesters | 67.3 MB |
-| 243 | [其他] djay (2026-04-01) | 5.6.4 | AppTesters | 177.0 MB |
-| 244 | [其他] djay_5.0.3 (2023-12-26) | 5.0.3 | 情海网盘 | 150.7 MB |
-| 245 | [其他] DJDrumPad (2025-11-25) | 1.0 | AppTesters | 44.2 MB |
-| 246 | [其他] DJ多多_3.8.0 (2023-12-26) | 3.8.0 | 情海网盘 | 17.7 MB |
-| 247 | [其他] DJ多多_3.8.6_破解版 (2024-01-19) | 3.8.6 | 情海网盘 | 20.9 MB |
-| 248 | [其他] DJ多多_3.9.0_破解版 (2024-01-19) | 3.9.0 | 情海网盘 | 19.9 MB |
-| 249 | [其他] DJ多多_4.0.0_破解版 (2023-12-20) | 4.0.0 | 情海网盘 | 21.8 MB |
-| 250 | [其他] DJ多多_4.0.2_破解版 (2024-01-19) | 4.0.2 | 情海网盘 | 22.1 MB |
-| 251 | [其他] DJ多多_4.0.4_破解版 (2024-02-29) | 4.0.4 | 情海网盘 | 22.8 MB |
-| 252 | [其他] DJ多多_4.0.6_破解版 (2024-03-28) | 4.0.6 | 情海网盘 | 23.5 MB |
-| 253 | [其他] DoCast (2026-04-28) | 5.7 | AppTesters | 20.4 MB |
-| 254 | [其他] Docktransparent_0.2_透明Dock栏 (2023-12-25) | 0.2.0 | 情海网盘 | 608.6 KB |
-| 255 | [其他] Documents (2026-12-05) | 8.23.2 | AppTesters | 333.8 MB |
-| 256 | [其他] Documents Pro破解版 (2024-02-03) | 1.0.0 | 情海网盘 | 17.8 MB |
-| 257 | [其他] Documents_8.10.2 (2023-12-26) | 8.10.2 | 情海网盘 | 138.5 MB |
-| 258 | [其他] Dopamine (2026-11-03) | 3.0.13 | opa334 | 52.9 MB |
-| 259 | [其他] Doppler (2025-10-05) | 3.2 | AppTesters | 15.4 MB |
-| 260 | [其他] DoubleTake (2025-08-14) | 3.1.2 | AppTesters | 35.2 MB |
-| 261 | [其他] DouDuo (2026-12-22) | 3.1.2 | 81199000 | 23.4 MB |
-| 262 | [其他] dp (2025-12-19) | 1.11.1 | AppTesters | 275.4 MB |
-| 263 | [其他] Drafts (2026-12-19) | 56.0.2 | AppTesters | 50.1 MB |
-| 264 | [其他] DrawGesturesFigureDrawing (2026-03-27) | 7.3.3 | AppTesters | 47.6 MB |
-| 265 | [其他] Drops (2026-04-27) | 39.9 | AppTesters | 102.6 MB |
-| 266 | [其他] Dropshare (2026-12-10) | 3.69.1 | AppTesters | 69.0 MB |
-| 267 | [其他] DSMgr (2026-12-22) | 1.8.7 | kuroyukihime0 | 15.8 MB |
-| 268 | [其他] DtdSounds (2026-10-24) | 2.6 | AppTesters | 179.7 MB |
-| 269 | [其他] duet (2026-10-21) | 3.3.1 | AppTesters | 41.3 MB |
-| 270 | [其他] Duolingo (2026-12-17) | 7.152.1 | AppTesters | 205.3 MB |
-| 271 | [其他] Dylix (2026-11-22) | 1.1.4 | yangokok886 | 99.0 MB |
-| 272 | [其他] DynamicLyrics (2026-11-26) | 2.0.9 | AppTesters | 28.0 MB |
-| 273 | [其他] EasyAnatomy3D (2026-07-16) | 5.40.0 | AppTesters | 1.3 GB |
-| 274 | [其他] Eden (2025-12-16) | 5.1.8 | AppTesters | 135.4 MB |
-| 275 | [其他] Edith (2026-08-11) | 2.4.21 | AppTesters | 447.8 MB |
-| 276 | [其他] edjingMix (2026-12-21) | 9.4.14 | AppTesters | 209.6 MB |
-| 277 | [其他] ELFKS_1.1.2 (2024-10-24) | 1.1.2 | 情海网盘 | 5.2 MB |
-| 278 | [其他] Emby Pro_2.0.2 (2024-03-02) | 2.0.2 | 情海网盘 | 40.2 MB |
-| 279 | [其他] emo_2.2.3-1 (2023-12-19) | 2.2.3 | 情海网盘 | 23.1 MB |
-| 280 | [其他] Encode (2026-09-26) | 6.23.0 | AppTesters | 44.4 MB |
-| 281 | [其他] Endel (2026-12-21) | 4.49.380 | AppTesters | 178.6 MB |
-| 282 | [其他] Enki (2026-12-23) | 2.40.20 | AppTesters | 22.2 MB |
-| 283 | [其他] EPIK (2026-12-23) | 7.6.5 | AppTesters | 191.3 MB |
+| 208 | [其他] Copy_1.2.3 (2024-01-28) | 1.2.3 | 情海网盘 | 24.7 MB |
+| 209 | [其他] Countdown (2025-02-22) | 1.6 | neoarz | 703.1 KB |
+| 210 | [其他] Cowabunga (2023-05-29) | 10.3.2 | Leminlimez | 15.5 MB |
+| 211 | [其他] Cowabunga_奶牛_10.3.2 (2024-03-31) | 10.3.2 | 情海网盘 | 15.8 MB |
+| 212 | [其他] CPU Dasher (2023-12-14) | 1.0.0 | 情海网盘 | 15.0 MB |
+| 213 | [其他] CPU Dasher 2.6.2 解锁VIP (2024-02-03) | 2.6.2 | 情海网盘 | 4.3 MB |
+| 214 | [其他] CPU Dasher Pro_2.7.1 (2024-01-06) | 2.7.1 | 情海网盘 | 19.8 MB |
+| 215 | [其他] CPU Dasher_2.5.6 (2023-12-26) | 2.5.6 | 情海网盘 | 12.1 MB |
+| 216 | [其他] CPU Dasher_2.7.5_内购破解 (2024-12-03) | 2.7.5 | 情海网盘 | 13.4 MB |
+| 217 | [其他] CPU Max_1.1.110 (2024-01-28) | 1.1.110 | 情海网盘 | 7.1 MB |
+| 218 | [其他] CPU-X1.6.1解锁专业版跑分软件 (2024-01-28) | 1.6.1 | 情海网盘 | 778.8 KB |
+| 219 | [其他] CPU-X_1.6.4 (2023-12-19) | 1.6.4 | 情海网盘 | 17.7 MB |
+| 220 | [其他] Cross DJ Pro_4.0.2 (2023-12-26) | 4.0.2 | 情海网盘 | 33.0 MB |
+| 221 | [其他] Crsel (2026-12-24) | 1.7.6 | AppTesters | 126.1 MB |
+| 222 | [其他] Cubasis3 (2026-01-20) | 3.8.2 | AppTesters | 824.2 MB |
+| 223 | [其他] Cure (2026-03-17) | 2.2 | AppTesters | 158.4 MB |
+| 224 | [其他] CuteWeather (2026-12-15) | 6.0.8 | AppTesters | 768.8 MB |
+| 225 | [其他] daisy_1.0.0_砸壳 (2024-03-02) | 1.0.0 | 情海网盘 | 17.3 MB |
+| 226 | [其他] Dancebit (2025-12-15) | 2.78 | AppTesters | 182.8 MB |
+| 227 | [其他] Darkroom (2026-05-10) | 7.1.7 | AppTesters | 303.5 MB |
+| 228 | [其他] DaVinci (2026-11-19) | 5.0.12 | AppTesters | 101.0 MB |
+| 229 | [其他] Daygram (2026-01-17) | 5.4.4 | AppTesters | 27.9 MB |
+| 230 | [其他] DayOne (2026-04-23) | 2026.8 | AppTesters | 80.4 MB |
+| 231 | [其他] Dazz (2026-12-12) | 2.18.2 | AppTesters | 117.8 MB |
+| 232 | [其他] DBLEGENDS (2025-12-19) | 6.16.0 | AppTesters | 152.5 MB |
+| 233 | [其他] decrypt.stream (2026-12-15) | 1.8.0 | decrypt.stream | 3.1 MB |
+| 234 | [其他] Dehancer (2026-11-28) | 7.3 | AppTesters | 188.9 MB |
+| 235 | [其他] delta.1.4rc_Feng汉化版 (2023-12-26) | 1.4.0 | 情海网盘 | 44.2 MB |
+| 236 | [其他] DesignLab (2026-10-26) | 5.57.6 | AppTesters | 110.6 MB |
+| 237 | [其他] Detail (2026-12-22) | 6.1.5 | AppTesters | 222.8 MB |
+| 238 | [其他] DeviceMonitor (2026-10-21) | 27.0.1 | AppTesters | 93.6 MB |
+| 239 | [其他] DiamondFinder (2026-12-24) | 10.0.0 | AppTesters | 37.7 MB |
+| 240 | [其他] Dictionary (2026-11-10) | 16.8.1 | AppTesters | 52.0 MB |
+| 241 | [其他] DictionaryAir (2026-12-23) | 2026.12.3 | AppTesters | 67.3 MB |
+| 242 | [其他] djay (2026-04-01) | 5.6.4 | AppTesters | 177.0 MB |
+| 243 | [其他] djay_5.0.3 (2023-12-26) | 5.0.3 | 情海网盘 | 150.7 MB |
+| 244 | [其他] DJDrumPad (2025-11-25) | 1.0 | AppTesters | 44.2 MB |
+| 245 | [其他] DJ多多_3.8.0 (2023-12-26) | 3.8.0 | 情海网盘 | 17.7 MB |
+| 246 | [其他] DJ多多_3.8.6_破解版 (2024-01-19) | 3.8.6 | 情海网盘 | 20.9 MB |
+| 247 | [其他] DJ多多_3.9.0_破解版 (2024-01-19) | 3.9.0 | 情海网盘 | 19.9 MB |
+| 248 | [其他] DJ多多_4.0.0_破解版 (2023-12-20) | 4.0.0 | 情海网盘 | 21.8 MB |
+| 249 | [其他] DJ多多_4.0.2_破解版 (2024-01-19) | 4.0.2 | 情海网盘 | 22.1 MB |
+| 250 | [其他] DJ多多_4.0.4_破解版 (2024-02-29) | 4.0.4 | 情海网盘 | 22.8 MB |
+| 251 | [其他] DJ多多_4.0.6_破解版 (2024-03-28) | 4.0.6 | 情海网盘 | 23.5 MB |
+| 252 | [其他] DoCast (2026-04-28) | 5.7 | AppTesters | 20.4 MB |
+| 253 | [其他] Docktransparent_0.2_透明Dock栏 (2023-12-25) | 0.2.0 | 情海网盘 | 608.6 KB |
+| 254 | [其他] Documents (2026-12-05) | 8.23.2 | AppTesters | 333.8 MB |
+| 255 | [其他] Documents Pro破解版 (2024-02-03) | 1.0.0 | 情海网盘 | 17.8 MB |
+| 256 | [其他] Documents_8.10.2 (2023-12-26) | 8.10.2 | 情海网盘 | 138.5 MB |
+| 257 | [其他] Dopamine (2026-11-03) | 3.0.13 | opa334 | 52.9 MB |
+| 258 | [其他] Doppler (2025-10-05) | 3.2 | AppTesters | 15.4 MB |
+| 259 | [其他] DoubleTake (2025-08-14) | 3.1.2 | AppTesters | 35.2 MB |
+| 260 | [其他] DouDuo (2026-12-22) | 3.1.2 | 81199000 | 23.4 MB |
+| 261 | [其他] dp (2025-12-19) | 1.11.1 | AppTesters | 275.4 MB |
+| 262 | [其他] Drafts (2026-12-24) | 56.0.3 | AppTesters | 50.1 MB |
+| 263 | [其他] DrawGesturesFigureDrawing (2026-03-27) | 7.3.3 | AppTesters | 47.6 MB |
+| 264 | [其他] Drops (2026-04-27) | 39.9 | AppTesters | 102.6 MB |
+| 265 | [其他] Dropshare (2026-12-10) | 3.69.1 | AppTesters | 69.0 MB |
+| 266 | [其他] DSMgr (2026-12-22) | 1.8.7 | kuroyukihime0 | 15.8 MB |
+| 267 | [其他] DtdSounds (2026-10-24) | 2.6 | AppTesters | 179.7 MB |
+| 268 | [其他] duet (2026-12-24) | 3.3.2 | AppTesters | 41.4 MB |
+| 269 | [其他] Duolingo (2026-12-17) | 7.152.1 | AppTesters | 205.3 MB |
+| 270 | [其他] Dylix (2026-11-22) | 1.1.4 | yangokok886 | 99.0 MB |
+| 271 | [其他] DynamicLyrics (2026-11-26) | 2.0.9 | AppTesters | 28.0 MB |
+| 272 | [其他] EasyAnatomy3D (2026-07-16) | 5.40.0 | AppTesters | 1.3 GB |
+| 273 | [其他] Eden (2025-12-16) | 5.1.8 | AppTesters | 135.4 MB |
+| 274 | [其他] Edith (2026-08-11) | 2.4.21 | AppTesters | 447.8 MB |
+| 275 | [其他] edjingMix (2026-12-21) | 9.4.14 | AppTesters | 209.6 MB |
+| 276 | [其他] ELFKS_1.1.2 (2024-10-24) | 1.1.2 | 情海网盘 | 5.2 MB |
+| 277 | [其他] Emby Pro_2.0.2 (2024-03-02) | 2.0.2 | 情海网盘 | 40.2 MB |
+| 278 | [其他] emo_2.2.3-1 (2023-12-19) | 2.2.3 | 情海网盘 | 23.1 MB |
+| 279 | [其他] Encode (2026-09-26) | 6.23.0 | AppTesters | 44.4 MB |
+| 280 | [其他] Endel (2026-12-21) | 4.49.380 | AppTesters | 178.6 MB |
+| 281 | [其他] Enki (2026-12-23) | 2.40.20 | AppTesters | 22.2 MB |
+| 282 | [其他] EPIK (2026-12-23) | 7.6.5 | AppTesters | 191.3 MB |
+| 283 | [其他] Erosion-CN (2026-12-24) | 1.0.17 | Kianuni | 7.1 MB |
 | 284 | [其他] EscapeOS (2026-11-11) | 0.3.2 | pwnapplehat | 7.3 MB |
 | 285 | [其他] ESign (2026-10-20) | 5.0.2 | esign.yyyue.xyz | 7.2 MB |
 | 286 | [其他] Euforia (2025-11-21) | 1.2.16 | AppTesters | 58.2 MB |
@@ -365,11 +365,11 @@
 | 356 | [其他] Genie_6.0.0 (2023-12-24) | 6.0.0 | 情海网盘 | 55.2 MB |
 | 357 | [其他] Genie_6.1.0 (2024-02-24) | 6.1.0 | 情海网盘 | 54.3 MB |
 | 358 | [其他] GeniusScan (2025-12-19) | 8.6.2 | AppTesters | 50.8 MB |
-| 359 | [其他] GentlerStreak (2026-12-16) | 6.1.1 | AppTesters | 234.7 MB |
+| 359 | [其他] GentlerStreak (2026-12-24) | 6.2 | AppTesters | 236.9 MB |
 | 360 | [其他] Geranium (2026-07-22) | 1.1.3 | 酷卡源 | 5.8 MB |
 | 361 | [其他] GestaltEdit (2026-12-22) | 3.0.2 | frs0n | 6.9 MB |
 | 362 | [其他] Getipa (2026-12-20) | 1.5.7 | 公众号少年歌行pro | 3.1 MB |
-| 363 | [其他] Ghost Remote (2026-12-22) | 1.7.4 | OwnGoal Studio | 7.1 MB |
+| 363 | [其他] Ghost Remote (2026-12-24) | 1.7.4 | OwnGoal Studio | 7.2 MB |
 | 364 | [其他] GigaBody (2026-04-18) | 0.86.1 | AppTesters | 72.6 MB |
 | 365 | [其他] Glitch (2025-09-28) | 2.75 | AppTesters | 130.4 MB |
 | 366 | [其他] GlobalRefresh (2026-11-20) | 1.1.2 | Yoroin | 7.5 MB |
@@ -448,7 +448,7 @@
 | 439 | [其他] infusePro7.7解锁会员 (2024-02-19) | 7.7.0 | 情海网盘 | 39.7 MB |
 | 440 | [其他] Inktica (2025-11-25) | 1.50.133 | AppTesters | 17.3 MB |
 | 441 | [其他] InOut (2025-10-22) | 4.2 | AppTesters | 7.0 MB |
-| 442 | [其他] Inpreview (2026-09-28) | 7.1.0 | AppTesters | 128.7 MB |
+| 442 | [其他] Inpreview (2026-12-24) | 7.2.0 | AppTesters | 84.9 MB |
 | 443 | [其他] InShot (2026-11-04) | 2.1.0 | AppTesters | 165.4 MB |
 | 444 | [其他] Instories (2026-05-13) | 5.110.0 | AppTesters | 162.1 MB |
 | 445 | [其他] Instories_5.41.0平面设计 (2023-12-15) | 5.41.0 | 情海网盘 | 191.5 MB |
@@ -622,7 +622,7 @@
 | 613 | [其他] Moonlight_9.0.2 (2024-12-05) | 9.0.2 | 情海网盘 | 1.6 MB |
 | 614 | [其他] Moonly (2026-12-17) | 2.9.8 | AppTesters | 129.2 MB |
 | 615 | [其他] Moovit (2026-12-13) | 5.207.0 | AppTesters | 119.7 MB |
-| 616 | [其他] Mori (2026-12-16) | 4.9.0 | coflyn | 2.2 MB |
+| 616 | [其他] Mori (2026-12-24) | 4.10.0 | coflyn | 2.2 MB |
 | 617 | [其他] Moshi (2026-04-22) | 2.8.2 | AppTesters | 25.6 MB |
 | 618 | [其他] Most (2026-12-15) | 3.6.1 | AppTesters | 228.9 MB |
 | 619 | [其他] Motionleap (2026-11-26) | 1.9.39 | AppTesters | 180.7 MB |
@@ -849,7 +849,7 @@
 | 840 | [其他] schemeshare_1.0 (2024-12-13) | 1.0.0 | 情海网盘 | 19.2 MB |
 | 841 | [其他] Scoreboard (2026-03-14) | 1.8.5 | AppTesters | 14.7 MB |
 | 842 | [其他] Scriptable_1.6.12 (2024-03-02) | 1.6.12 | 情海网盘 | 8.1 MB |
-| 843 | [其他] SCRL (2026-12-23) | 9.70.1 | AppTesters | 87.2 MB |
+| 843 | [其他] SCRL (2026-12-24) | 9.70.2 | AppTesters | 87.2 MB |
 | 844 | [其他] SeniorsWorkout (2025-12-13) | 6.4.4 | AppTesters | 337.1 MB |
 | 845 | [其他] ServerBox (2026-12-23) | 1.0.2205 | lollipopkit | 71.9 MB |
 | 846 | [其他] ServerCat 1.7.2解锁订阅 (2024-01-08) | 1.7.2 | 情海网盘 | 15.5 MB |
@@ -865,146 +865,146 @@
 | 856 | [其他] SHScan_64_3.8.56 (2024-01-28) | 3.8.56 | 情海网盘 | 39.8 MB |
 | 857 | [其他] ShutEye (2026-12-24) | 3.6.8 | AppTesters | 653.4 MB |
 | 858 | [其他] Sid Meier's Civilization® VI (2026-07-22) | 1.4.7 | 酷卡源 | 2.9 GB |
-| 859 | [其他] SideInstaller (2026-12-20) | 2.6.0 | FrizzleM | 12.4 MB |
-| 860 | [其他] SigStick (2025-10-09) | 5.32.2 | AppTesters | 56.5 MB |
-| 861 | [其他] SimpleKFD15 (2023-12-14) | 1.0.0 | 情海网盘 | 2.4 MB |
-| 862 | [其他] SimpleKFD_iPad_v104 (2024-01-06) | 1.0.0 | 情海网盘 | 22.4 MB |
-| 863 | [其他] SimpleLive_1.4.8 (2024-02-08) | 1.4.8 | 情海网盘 | 17.4 MB |
-| 864 | [其他] SimplePi (2025-09-25) | 4.0.1 | AppTesters | 10.1 MB |
-| 865 | [其他] simpleweather (2026-12-08) | 3.55 | AppTesters | 224.9 MB |
-| 866 | [其他] SimplyDraw (2026-12-22) | 1.33.0 | AppTesters | 68.2 MB |
-| 867 | [其他] SimplyGuitar (2026-12-16) | 10.33.1 | AppTesters | 150.5 MB |
-| 868 | [其他] SimplyPiano (2026-12-11) | 9.11.13 | AppTesters | 158.8 MB |
-| 869 | [其他] SimplySing (2026-12-21) | 3.3.3 | AppTesters | 146.3 MB |
-| 870 | [其他] SixPackAbsAbsWorkout (2026-04-23) | 1.49.0 | AppTesters | 190.1 MB |
-| 871 | [其他] Sketchar (2026-12-11) | 11.1 | AppTesters | 152.7 MB |
-| 872 | [其他] SkyGuide (2026-12-18) | 13.2 | AppTesters | 314.6 MB |
-| 873 | [其他] SleepCycle (2026-12-20) | 6.26.500 | AppTesters | 213.1 MB |
-| 874 | [其他] SleepMonitor (2026-05-14) | 2.7.6 | AppTesters | 328.3 MB |
-| 875 | [其他] SleepTown_3.3.8 (2024-03-02) | 3.3.8 | 情海网盘 | 44.7 MB |
-| 876 | [其他] Sleepwave (2025-11-25) | 3.2.22 | AppTesters | 156.4 MB |
-| 877 | [其他] Sleepzy (2026-12-15) | 3.46.14 | AppTesters | 134.6 MB |
-| 878 | [其他] SlideShow (2026-11-23) | 5.6.49 | AppTesters | 116.7 MB |
-| 879 | [其他] SlideShowMakerPublic (2025-10-17) | 3.0 | AppTesters | 139.1 MB |
-| 880 | [其他] Slopes (2026-12-23) | 2026.25 | AppTesters | 98.1 MB |
-| 881 | [其他] Smallpdf (2025-10-12) | 1.53.60 | AppTesters | 103.3 MB |
-| 882 | [其他] Smart Chat_1.20 (2023-12-19) | 1.20.0 | 情海网盘 | 79.5 MB |
-| 883 | [其他] SmartReceipts (2025-12-17) | 5.13.1 | AppTesters | 135.3 MB |
-| 884 | [其他] smpro (2025-10-01) | 5.7 | AppTesters | 270.0 MB |
-| 885 | [其他] SMPro_5.1_解锁版 (2024-03-21) | 5.1.0 | 情海网盘 | 252.3 MB |
-| 886 | [其他] SMPro_5.3 (2024-03-21) | 5.3.0 | 情海网盘 | 275.9 MB |
-| 887 | [其他] SMPRO_5.5_破解版 (2024-03-23) | 5.5.0 | 情海网盘 | 287.3 MB |
-| 888 | [其他] SnapBG (2026-04-17) | 2.3.3 | AppTesters | 40.9 MB |
-| 889 | [其他] SnapCalc (2026-12-15) | 1.47.14 | AppTesters | 52.9 MB |
-| 890 | [其他] Snapchat_12.73.0.39-1 (2024-02-24) | 12.73.0 | 情海网盘 | 107.3 MB |
-| 891 | [其他] SnapCut (2026-09-12) | 1.1.1 | AppTesters | 234.8 MB |
-| 892 | [其他] SnapEdit (2026-12-18) | 6.34 | AppTesters | 104.2 MB |
-| 893 | [其他] SnoreLab (2026-12-17) | 6.6.4 | AppTesters | 123.2 MB |
-| 894 | [其他] SNOW (2026-12-17) | 15.6.0 | AppTesters | 186.4 MB |
-| 895 | [其他] SNOW_12.4.7 (2023-12-25) | 12.4.7 | 情海网盘 | 103.1 MB |
-| 896 | [其他] SocialStats (2025-09-12) | 4.0.0 | AppTesters | 22.2 MB |
-| 897 | [其他] SODA (2026-12-18) | 10.6.0 | AppTesters | 186.4 MB |
-| 898 | [其他] Sofa (2026-12-05) | 5.5 | AppTesters | 215.0 MB |
-| 899 | [其他] SofaTime (2026-05-22) | 7.1.1 | AppTesters | 73.5 MB |
-| 900 | [其他] SolarWatch (2025-12-30) | 2026.15 | AppTesters | 49.3 MB |
-| 901 | [其他] SolidStarts (2025-12-23) | 3.6.10 | AppTesters | 80.3 MB |
-| 902 | [其他] SongInfos (2025-10-31) | 1.35.1 | AppTesters | 20.8 MB |
-| 903 | [其他] SoundLab (2026-12-19) | 2.11.10 | AppTesters | 131.5 MB |
-| 904 | [其他] Soundscape (2025-12-16) | 9.5.9 | AppTesters | 60.2 MB |
-| 905 | [其他] Speak4Me (2025-12-20) | 6.2.3 | AppTesters | 81.7 MB |
-| 906 | [其他] SpeakTranslate (2026-12-04) | 6.0.64 | AppTesters | 38.3 MB |
-| 907 | [其他] Speedometer (2026-09-06) | 9.1.3 | AppTesters | 40.0 MB |
-| 908 | [其他] Speedtest (2026-04-30) | 7.0.2 | AppTesters | 52.6 MB |
-| 909 | [其他] Speedtest_5.1.0 (2024-03-02) | 5.1.0 | 情海网盘 | 58.4 MB |
-| 910 | [其他] Speedtest_5.2.3_全局去广告 (2024-01-20) | 5.2.3 | 情海网盘 | 49.4 MB |
-| 911 | [其他] Spiik (2025-12-31) | 1.0.111 | AppTesters | 19.7 MB |
-| 912 | [其他] Splash (2025-11-25) | 2.1.9 | AppTesters | 210.6 MB |
-| 913 | [其他] Splice (2026-12-13) | 4.28.76 | AppTesters | 101.7 MB |
-| 914 | [其他] Spoke (2025-12-30) | 2.4.8 | AppTesters | 133.7 MB |
-| 915 | [其他] SpotilifeC.v1.2.3_v8.6.42 (2024-01-08) | 1.2.3 | 情海网盘 | 46.8 MB |
-| 916 | [其他] SpotilifeC_8.6.42 (2024-03-01) | 8.6.42 | 情海网盘 | 46.8 MB |
-| 917 | [其他] SquareDude (2026-10-21) | 1.7 | AppTesters | 22.9 MB |
-| 918 | [其他] Star Rover-5.3.1 (2024-01-19) | 5.3.1 | 情海网盘 | 46.0 MB |
-| 919 | [其他] StatusMagic1.0汉化版 (2023-12-14) | 1.0.0 | 情海网盘 | 1.2 MB |
-| 920 | [其他] Stay (2026-12-14) | 2.9.28 | AppTesters | 38.8 MB |
-| 921 | [其他] Stellarium (2026-06-08) | 1.16.1 | AppTesters | 329.1 MB |
-| 922 | [其他] Stemz (2026-12-08) | 6.00.09 | AppTesters | 301.5 MB |
-| 923 | [其他] Steps (2025-08-24) | 6.1 | AppTesters | 8.4 MB |
-| 924 | [其他] Steps Beasts_1.1.0 (2024-12-05) | 1.1.0 | 情海网盘 | 17.5 MB |
-| 925 | [其他] Steps4Dogs (2025-10-31) | 1.0.9 | AppTesters | 28.0 MB |
-| 926 | [其他] StepsApp (2026-07-07) | 8.11.1 | AppTesters | 219.7 MB |
-| 927 | [其他] Stepz (2026-12-14) | 4.10.37 | AppTesters | 31.5 MB |
-| 928 | [其他] Stiiitch (2025-11-03) | 2.3.2 | AppTesters | 37.2 MB |
-| 929 | [其他] StikNES (2025-02-22) | 5.2 | StikNES Team | 478.5 KB |
-| 930 | [其他] Stippl (2025-08-23) | 2.0.81 | AppTesters | 74.4 MB |
-| 931 | [其他] Stndrd (2026-12-21) | 4.2.0 | AppTesters | 95.7 MB |
-| 932 | [其他] stoic (2025-12-31) | 2025.49 | AppTesters | 139.5 MB |
-| 933 | [其他] StoryFont (2025-09-28) | 3.1.7 | AppTesters | 38.2 MB |
-| 934 | [其他] Streaks (2026-02-01) | 11.2.0 | AppTesters | 301.0 MB |
-| 935 | [其他] StressWatch (2026-12-23) | 3.4.13 | AppTesters | 357.5 MB |
-| 936 | [其他] StretchingExercises (2026-07-07) | 1.1.19 | AppTesters | 91.7 MB |
-| 937 | [其他] Studio_8.7.1砸壳 (2024-02-03) | 8.7.1 | 情海网盘 | 65.1 MB |
-| 938 | [其他] Sumato (2025-12-23) | 1.6.1 | AppTesters | 26.5 MB |
-| 939 | [其他] Summarify | 3.12.0 | AppTesters | 22.7 MB |
-| 940 | [其他] SummaryAI (2025-12-19) | 2.9.3 | AppTesters | 107.7 MB |
-| 941 | [其他] Sunlitt (2025-12-17) | 4.9.8 | AppTesters | 109.9 MB |
-| 942 | [其他] Super-砸壳 (2024-02-14) | 1.0.0 | 情海网盘 | 79.7 MB |
-| 943 | [其他] Super_4.9.1 (2024-01-20) | 4.9.1 | 情海网盘 | 85.2 MB |
-| 944 | [其他] superagent (2026-12-22) | 4.7.13 | AppTesters | 31.9 MB |
-| 945 | [其他] Swift C001APK (2026-12-22) | 3.0.0 | AsrielXuwu | 10.8 MB |
-| 946 | [其他] SwiftyCompiler (2026-05-11) | 9.19 | AppTesters | 31.1 MB |
-| 947 | [其他] SwipeMix (2026-09-03) | 2.14.0 | AppTesters | 75.0 MB |
-| 948 | [其他] swipewipe (2026-12-15) | 3.5.10 | AppTesters | 113.1 MB |
-| 949 | [其他] Tailor_2.1.1 (2024-11-20) | 2.1.1 | 情海网盘 | 15.0 MB |
-| 950 | [其他] Taio 1.68.0 解锁会员 (2024-01-08) | 1.68.0 | 情海网盘 | 13.7 MB |
-| 951 | [其他] TapTap_4.25.1 (2024-07-26) | 4.25.1 | 情海网盘 | 38.7 MB |
-| 952 | [其他] Tarteel (2026-06-10) | 5.78.0 | AppTesters | 143.9 MB |
-| 953 | [其他] TATA直 (2024-01-06) | 1.0.0 | 情海网盘 | 45.7 MB |
-| 954 | [其他] Taurine (2023-09-23) | 1.1.7 | Odyssey Team | 30.8 MB |
-| 955 | [其他] TDrive (2026-11-02) | 3.1.9 | ndgthuan | 34.6 MB |
-| 956 | [其他] Telepromptercom (2025-11-25) | 9.0.9 | AppTesters | 43.5 MB |
-| 957 | [其他] Temply (2025-12-18) | 9.0 | AppTesters | 83.3 MB |
-| 958 | [其他] TeraBox (2026-04-15) | 4.15.5 | AppTesters | 198.9 MB |
-| 959 | [其他] TestFlight_3.5.2 (2024-10-24) | 3.5.2 | 情海网盘 | 3.7 MB |
-| 960 | [其他] Textastic (2026-10-22) | 10.9.10 | AppTesters | 15.2 MB |
-| 961 | [其他] Textastic_10.0.3_代码编辑器-2 (2023-12-20) | 10.0.3 | 情海网盘 | 8.2 MB |
-| 962 | [其他] TheAtlantic (2026-05-25) | 7.7.7 | AppTesters | 16.7 MB |
-| 963 | [其他] Thenics (2026-02-03) | 6.1.5 | AppTesters | 84.6 MB |
-| 964 | [其他] Thenx (2026-09-28) | 6.8.3 | AppTesters | 143.2 MB |
-| 965 | [其他] TheWay (2025-12-17) | 1.17.2 | AppTesters | 77.4 MB |
-| 966 | [其他] TheWeather (2026-11-23) | 2.0.19 | AppTesters | 222.5 MB |
-| 967 | [其他] Things (2026-03-28) | 3.22.9 | AppTesters | 22.3 MB |
-| 968 | [其他] Thor_1.3.4 (2024-03-01) | 1.3.4 | 情海网盘 | 16.5 MB |
-| 969 | [其他] Threads (2026-11-19) | 456.0.0 | AppTesters | 112.7 MB |
-| 970 | [其他] TickTick (2026-05-23) | 8.0.90 | AppTesters | 102.3 MB |
-| 971 | [其他] TideGuide (2025-09-24) | 7.0.3 | AppTesters | 138.5 MB |
-| 972 | [其他] tiimo (2026-07-07) | 3.60.0 | AppTesters | 112.4 MB |
-| 973 | [其他] TimeCut (2024-01-06) | 1.0.0 | 情海网盘 | 87.2 MB |
-| 974 | [其他] Timer (2026-12-19) | 3.25 | AppTesters | 181.6 MB |
-| 975 | [其他] Timeshifter (2026-06-01) | 2.4.1 | AppTesters | 27.9 MB |
-| 976 | [其他] Timetable (2025-08-24) | 1.6.4 | AppTesters | 38.6 MB |
-| 977 | [其他] TinyDecisions (2026-08-07) | 26.7.1 | AppTesters | 74.8 MB |
-| 978 | [其他] TiviMax (2026-04-23) | 3.6.1 | AppTesters | 27.3 MB |
-| 979 | [其他] Todoist (2026-05-29) | 26.5.19 | AppTesters | 136.9 MB |
-| 980 | [其他] Todo清单_2.02 (2024-02-03) | 2.02.0 | 情海网盘 | 35.8 MB |
-| 981 | [其他] TONfilters (2026-10-28) | 1.16.7 | AppTesters | 111.8 MB |
-| 982 | [其他] Tooboo (2025-11-16) | 1.4.26 | AppTesters | 39.1 MB |
-| 983 | [其他] ToonMe (2026-04-17) | 0.11.33 | AppTesters | 133.4 MB |
-| 984 | [其他] ToonMe_0.10.66 (2024-01-13) | 0.10.66 | 情海网盘 | 83.2 MB |
-| 985 | [其他] ToonSquid (2026-06-05) | 2.0.24 | AppTesters | 29.0 MB |
-| 986 | [其他] TP Connect_2.1.4 (2024-10-24) | 2.1.4 | 情海网盘 | 7.0 MB |
-| 987 | [其他] TP-LINK商云_7.2.6 (2024-10-24) | 7.2.6 | 情海网盘 | 101.6 MB |
-| 988 | [其他] Trace (2026-06-09) | 6.87 | AppTesters | 369.7 MB |
-| 989 | [其他] Transcribe_1.6.9 (2024-12-05) | 1.6.9 | 情海网盘 | 42.8 MB |
-| 990 | [其他] TranslateNow (2026-10-02) | 2026.9.48 | AppTesters | 96.0 MB |
-| 991 | [其他] TravelBoast (2026-07-07) | 2.44 | AppTesters | 444.1 MB |
-| 992 | [其他] Tripsy (2026-12-17) | 3.10.15 | AppTesters | 88.6 MB |
-| 993 | [其他] Truecaller (2026-05-20) | 26.19.5 | AppTesters | 86.3 MB |
-| 994 | [其他] TT语音-6.38.1 (2024-02-07) | 6.38.1 | 情海网盘 | 150.9 MB |
-| 995 | [其他] TubePod (2025-08-24) | 3.7 | AppTesters | 53.5 MB |
-| 996 | [其他] TuneInRadio (2026-05-05) | 41.5.0 | AppTesters | 76.0 MB |
-| 997 | [其他] TunerPro (2026-11-23) | 4.01.11 | AppTesters | 289.7 MB |
-| 998 | [其他] TuneTally (2025-10-22) | 1.13.1 | AppTesters | 14.7 MB |
+| 859 | [其他] SigStick (2025-10-09) | 5.32.2 | AppTesters | 56.5 MB |
+| 860 | [其他] SimpleKFD15 (2023-12-14) | 1.0.0 | 情海网盘 | 2.4 MB |
+| 861 | [其他] SimpleKFD_iPad_v104 (2024-01-06) | 1.0.0 | 情海网盘 | 22.4 MB |
+| 862 | [其他] SimpleLive_1.4.8 (2024-02-08) | 1.4.8 | 情海网盘 | 17.4 MB |
+| 863 | [其他] SimplePi (2025-09-25) | 4.0.1 | AppTesters | 10.1 MB |
+| 864 | [其他] simpleweather (2026-12-08) | 3.55 | AppTesters | 224.9 MB |
+| 865 | [其他] SimplyDraw (2026-12-22) | 1.33.0 | AppTesters | 68.2 MB |
+| 866 | [其他] SimplyGuitar (2026-12-16) | 10.33.1 | AppTesters | 150.5 MB |
+| 867 | [其他] SimplyPiano (2026-12-11) | 9.11.13 | AppTesters | 158.8 MB |
+| 868 | [其他] SimplySing (2026-12-21) | 3.3.3 | AppTesters | 146.3 MB |
+| 869 | [其他] SixPackAbsAbsWorkout (2026-04-23) | 1.49.0 | AppTesters | 190.1 MB |
+| 870 | [其他] Sketchar (2026-12-11) | 11.1 | AppTesters | 152.7 MB |
+| 871 | [其他] SkyGuide (2026-12-18) | 13.2 | AppTesters | 314.6 MB |
+| 872 | [其他] SleepCycle (2026-12-20) | 6.26.500 | AppTesters | 213.1 MB |
+| 873 | [其他] SleepMonitor (2026-05-14) | 2.7.6 | AppTesters | 328.3 MB |
+| 874 | [其他] SleepTown_3.3.8 (2024-03-02) | 3.3.8 | 情海网盘 | 44.7 MB |
+| 875 | [其他] Sleepwave (2025-11-25) | 3.2.22 | AppTesters | 156.4 MB |
+| 876 | [其他] Sleepzy (2026-12-15) | 3.46.14 | AppTesters | 134.6 MB |
+| 877 | [其他] SlideShow (2026-11-23) | 5.6.49 | AppTesters | 116.7 MB |
+| 878 | [其他] SlideShowMakerPublic (2025-10-17) | 3.0 | AppTesters | 139.1 MB |
+| 879 | [其他] Slopes (2026-12-24) | 2026.26 | AppTesters | 98.1 MB |
+| 880 | [其他] Smallpdf (2025-10-12) | 1.53.60 | AppTesters | 103.3 MB |
+| 881 | [其他] Smart Chat_1.20 (2023-12-19) | 1.20.0 | 情海网盘 | 79.5 MB |
+| 882 | [其他] SmartReceipts (2025-12-17) | 5.13.1 | AppTesters | 135.3 MB |
+| 883 | [其他] smpro (2025-10-01) | 5.7 | AppTesters | 270.0 MB |
+| 884 | [其他] SMPro_5.1_解锁版 (2024-03-21) | 5.1.0 | 情海网盘 | 252.3 MB |
+| 885 | [其他] SMPro_5.3 (2024-03-21) | 5.3.0 | 情海网盘 | 275.9 MB |
+| 886 | [其他] SMPRO_5.5_破解版 (2024-03-23) | 5.5.0 | 情海网盘 | 287.3 MB |
+| 887 | [其他] SnapBG (2026-04-17) | 2.3.3 | AppTesters | 40.9 MB |
+| 888 | [其他] SnapCalc (2026-12-15) | 1.47.14 | AppTesters | 52.9 MB |
+| 889 | [其他] Snapchat_12.73.0.39-1 (2024-02-24) | 12.73.0 | 情海网盘 | 107.3 MB |
+| 890 | [其他] SnapCut (2026-09-12) | 1.1.1 | AppTesters | 234.8 MB |
+| 891 | [其他] SnapEdit (2026-12-18) | 6.34 | AppTesters | 104.2 MB |
+| 892 | [其他] SnoreLab (2026-12-17) | 6.6.4 | AppTesters | 123.2 MB |
+| 893 | [其他] SNOW (2026-12-17) | 15.6.0 | AppTesters | 186.4 MB |
+| 894 | [其他] SNOW_12.4.7 (2023-12-25) | 12.4.7 | 情海网盘 | 103.1 MB |
+| 895 | [其他] SocialStats (2025-09-12) | 4.0.0 | AppTesters | 22.2 MB |
+| 896 | [其他] SODA (2026-12-18) | 10.6.0 | AppTesters | 186.4 MB |
+| 897 | [其他] Sofa (2026-12-05) | 5.5 | AppTesters | 215.0 MB |
+| 898 | [其他] SofaTime (2026-05-22) | 7.1.1 | AppTesters | 73.5 MB |
+| 899 | [其他] SolarWatch (2025-12-30) | 2026.15 | AppTesters | 49.3 MB |
+| 900 | [其他] SolidStarts (2025-12-23) | 3.6.10 | AppTesters | 80.3 MB |
+| 901 | [其他] SongInfos (2025-10-31) | 1.35.1 | AppTesters | 20.8 MB |
+| 902 | [其他] SoundLab (2026-12-19) | 2.11.10 | AppTesters | 131.5 MB |
+| 903 | [其他] Soundscape (2025-12-16) | 9.5.9 | AppTesters | 60.2 MB |
+| 904 | [其他] Speak4Me (2025-12-20) | 6.2.3 | AppTesters | 81.7 MB |
+| 905 | [其他] SpeakTranslate (2026-12-04) | 6.0.64 | AppTesters | 38.3 MB |
+| 906 | [其他] Speedometer (2026-09-06) | 9.1.3 | AppTesters | 40.0 MB |
+| 907 | [其他] Speedtest (2026-04-30) | 7.0.2 | AppTesters | 52.6 MB |
+| 908 | [其他] Speedtest_5.1.0 (2024-03-02) | 5.1.0 | 情海网盘 | 58.4 MB |
+| 909 | [其他] Speedtest_5.2.3_全局去广告 (2024-01-20) | 5.2.3 | 情海网盘 | 49.4 MB |
+| 910 | [其他] Spiik (2025-12-31) | 1.0.111 | AppTesters | 19.7 MB |
+| 911 | [其他] Splash (2025-11-25) | 2.1.9 | AppTesters | 210.6 MB |
+| 912 | [其他] Splice (2026-12-13) | 4.28.76 | AppTesters | 101.7 MB |
+| 913 | [其他] Spoke (2025-12-30) | 2.4.8 | AppTesters | 133.7 MB |
+| 914 | [其他] SpotilifeC.v1.2.3_v8.6.42 (2024-01-08) | 1.2.3 | 情海网盘 | 46.8 MB |
+| 915 | [其他] SpotilifeC_8.6.42 (2024-03-01) | 8.6.42 | 情海网盘 | 46.8 MB |
+| 916 | [其他] SquareDude (2026-10-21) | 1.7 | AppTesters | 22.9 MB |
+| 917 | [其他] Star Rover-5.3.1 (2024-01-19) | 5.3.1 | 情海网盘 | 46.0 MB |
+| 918 | [其他] StatusMagic1.0汉化版 (2023-12-14) | 1.0.0 | 情海网盘 | 1.2 MB |
+| 919 | [其他] Stay (2026-12-14) | 2.9.28 | AppTesters | 38.8 MB |
+| 920 | [其他] Stellarium (2026-06-08) | 1.16.1 | AppTesters | 329.1 MB |
+| 921 | [其他] Stemz (2026-12-08) | 6.00.09 | AppTesters | 301.5 MB |
+| 922 | [其他] Steps (2025-08-24) | 6.1 | AppTesters | 8.4 MB |
+| 923 | [其他] Steps Beasts_1.1.0 (2024-12-05) | 1.1.0 | 情海网盘 | 17.5 MB |
+| 924 | [其他] Steps4Dogs (2025-10-31) | 1.0.9 | AppTesters | 28.0 MB |
+| 925 | [其他] StepsApp (2026-07-07) | 8.11.1 | AppTesters | 219.7 MB |
+| 926 | [其他] Stepz (2026-12-14) | 4.10.37 | AppTesters | 31.5 MB |
+| 927 | [其他] Stiiitch (2025-11-03) | 2.3.2 | AppTesters | 37.2 MB |
+| 928 | [其他] StikNES (2025-02-22) | 5.2 | StikNES Team | 478.5 KB |
+| 929 | [其他] Stippl (2025-08-23) | 2.0.81 | AppTesters | 74.4 MB |
+| 930 | [其他] Stndrd (2026-12-21) | 4.2.0 | AppTesters | 95.7 MB |
+| 931 | [其他] stoic (2025-12-31) | 2025.49 | AppTesters | 139.5 MB |
+| 932 | [其他] StoryFont (2025-09-28) | 3.1.7 | AppTesters | 38.2 MB |
+| 933 | [其他] Streaks (2026-02-01) | 11.2.0 | AppTesters | 301.0 MB |
+| 934 | [其他] StressWatch (2026-12-23) | 3.4.13 | AppTesters | 357.5 MB |
+| 935 | [其他] StretchingExercises (2026-07-07) | 1.1.19 | AppTesters | 91.7 MB |
+| 936 | [其他] Studio_8.7.1砸壳 (2024-02-03) | 8.7.1 | 情海网盘 | 65.1 MB |
+| 937 | [其他] Sumato (2025-12-23) | 1.6.1 | AppTesters | 26.5 MB |
+| 938 | [其他] Summarify | 3.12.0 | AppTesters | 22.7 MB |
+| 939 | [其他] SummaryAI (2025-12-19) | 2.9.3 | AppTesters | 107.7 MB |
+| 940 | [其他] Sunlitt (2025-12-17) | 4.9.8 | AppTesters | 109.9 MB |
+| 941 | [其他] Super-砸壳 (2024-02-14) | 1.0.0 | 情海网盘 | 79.7 MB |
+| 942 | [其他] Super_4.9.1 (2024-01-20) | 4.9.1 | 情海网盘 | 85.2 MB |
+| 943 | [其他] superagent (2026-12-24) | 4.7.14 | AppTesters | 31.9 MB |
+| 944 | [其他] Swift C001APK (2026-12-22) | 3.0.0 | AsrielXuwu | 10.8 MB |
+| 945 | [其他] SwiftyCompiler (2026-05-11) | 9.19 | AppTesters | 31.1 MB |
+| 946 | [其他] SwipeMix (2026-09-03) | 2.14.0 | AppTesters | 75.0 MB |
+| 947 | [其他] swipewipe (2026-12-15) | 3.5.10 | AppTesters | 113.1 MB |
+| 948 | [其他] Tailor_2.1.1 (2024-11-20) | 2.1.1 | 情海网盘 | 15.0 MB |
+| 949 | [其他] Taio 1.68.0 解锁会员 (2024-01-08) | 1.68.0 | 情海网盘 | 13.7 MB |
+| 950 | [其他] TapTap_4.25.1 (2024-07-26) | 4.25.1 | 情海网盘 | 38.7 MB |
+| 951 | [其他] Tarteel (2026-06-10) | 5.78.0 | AppTesters | 143.9 MB |
+| 952 | [其他] TATA直 (2024-01-06) | 1.0.0 | 情海网盘 | 45.7 MB |
+| 953 | [其他] Taurine (2023-09-23) | 1.1.7 | Odyssey Team | 30.8 MB |
+| 954 | [其他] TDrive (2026-11-02) | 3.1.9 | ndgthuan | 34.6 MB |
+| 955 | [其他] Telepromptercom (2025-11-25) | 9.0.9 | AppTesters | 43.5 MB |
+| 956 | [其他] Temply (2025-12-18) | 9.0 | AppTesters | 83.3 MB |
+| 957 | [其他] TeraBox (2026-04-15) | 4.15.5 | AppTesters | 198.9 MB |
+| 958 | [其他] TestFlight_3.5.2 (2024-10-24) | 3.5.2 | 情海网盘 | 3.7 MB |
+| 959 | [其他] Textastic (2026-10-22) | 10.9.10 | AppTesters | 15.2 MB |
+| 960 | [其他] Textastic_10.0.3_代码编辑器-2 (2023-12-20) | 10.0.3 | 情海网盘 | 8.2 MB |
+| 961 | [其他] TheAtlantic (2026-05-25) | 7.7.7 | AppTesters | 16.7 MB |
+| 962 | [其他] Thenics (2026-02-03) | 6.1.5 | AppTesters | 84.6 MB |
+| 963 | [其他] Thenx (2026-09-28) | 6.8.3 | AppTesters | 143.2 MB |
+| 964 | [其他] TheWay (2025-12-17) | 1.17.2 | AppTesters | 77.4 MB |
+| 965 | [其他] TheWeather (2026-11-23) | 2.0.19 | AppTesters | 222.5 MB |
+| 966 | [其他] Things (2026-03-28) | 3.22.9 | AppTesters | 22.3 MB |
+| 967 | [其他] Thor_1.3.4 (2024-03-01) | 1.3.4 | 情海网盘 | 16.5 MB |
+| 968 | [其他] Threads (2026-11-19) | 456.0.0 | AppTesters | 112.7 MB |
+| 969 | [其他] TickTick (2026-05-23) | 8.0.90 | AppTesters | 102.3 MB |
+| 970 | [其他] TideGuide (2025-09-24) | 7.0.3 | AppTesters | 138.5 MB |
+| 971 | [其他] tiimo (2026-07-07) | 3.60.0 | AppTesters | 112.4 MB |
+| 972 | [其他] TimeCut (2024-01-06) | 1.0.0 | 情海网盘 | 87.2 MB |
+| 973 | [其他] Timer (2026-12-19) | 3.25 | AppTesters | 181.6 MB |
+| 974 | [其他] Timeshifter (2026-06-01) | 2.4.1 | AppTesters | 27.9 MB |
+| 975 | [其他] Timetable (2025-08-24) | 1.6.4 | AppTesters | 38.6 MB |
+| 976 | [其他] TinyDecisions (2026-08-07) | 26.7.1 | AppTesters | 74.8 MB |
+| 977 | [其他] TiviMax (2026-04-23) | 3.6.1 | AppTesters | 27.3 MB |
+| 978 | [其他] Todoist (2026-05-29) | 26.5.19 | AppTesters | 136.9 MB |
+| 979 | [其他] Todo清单_2.02 (2024-02-03) | 2.02.0 | 情海网盘 | 35.8 MB |
+| 980 | [其他] TONfilters (2026-10-28) | 1.16.7 | AppTesters | 111.8 MB |
+| 981 | [其他] Tooboo (2025-11-16) | 1.4.26 | AppTesters | 39.1 MB |
+| 982 | [其他] ToonMe (2026-04-17) | 0.11.33 | AppTesters | 133.4 MB |
+| 983 | [其他] ToonMe_0.10.66 (2024-01-13) | 0.10.66 | 情海网盘 | 83.2 MB |
+| 984 | [其他] ToonSquid (2026-06-05) | 2.0.24 | AppTesters | 29.0 MB |
+| 985 | [其他] TP Connect_2.1.4 (2024-10-24) | 2.1.4 | 情海网盘 | 7.0 MB |
+| 986 | [其他] TP-LINK商云_7.2.6 (2024-10-24) | 7.2.6 | 情海网盘 | 101.6 MB |
+| 987 | [其他] Trace (2026-06-09) | 6.87 | AppTesters | 369.7 MB |
+| 988 | [其他] Transcribe_1.6.9 (2024-12-05) | 1.6.9 | 情海网盘 | 42.8 MB |
+| 989 | [其他] TranslateNow (2026-10-02) | 2026.9.48 | AppTesters | 96.0 MB |
+| 990 | [其他] TravelBoast (2026-07-07) | 2.44 | AppTesters | 444.1 MB |
+| 991 | [其他] Tripsy (2026-12-17) | 3.10.15 | AppTesters | 88.6 MB |
+| 992 | [其他] Truecaller (2026-05-20) | 26.19.5 | AppTesters | 86.3 MB |
+| 993 | [其他] TT语音-6.38.1 (2024-02-07) | 6.38.1 | 情海网盘 | 150.9 MB |
+| 994 | [其他] TubePod (2025-08-24) | 3.7 | AppTesters | 53.5 MB |
+| 995 | [其他] TuneInRadio (2026-05-05) | 41.5.0 | AppTesters | 76.0 MB |
+| 996 | [其他] TunerPro (2026-11-23) | 4.01.11 | AppTesters | 289.7 MB |
+| 997 | [其他] TuneTally (2025-10-22) | 1.13.1 | AppTesters | 14.7 MB |
+| 998 | [其他] TwinDesk (2026-12-24) | 3.4.1 | Inuka Asith | 5.4 MB |
 | 999 | [其他] Twitch_15.7 (2024-02-03) | 15.7.0 | 情海网盘 | 57.7 MB |
 | 1000 | [其他] Twitch_16.2 (2024-02-03) | 16.2.0 | 情海网盘 | 78.2 MB |
 | 1001 | [其他] Twitch_16.3 (2024-02-03) | 16.3.0 | 情海网盘 | 76.7 MB |
@@ -2133,7 +2133,7 @@
 | 2124 | [生活] 韵达快递_8.6.1 (2024-01-03) | 8.6.1 | 情海网盘 | 43.4 MB |
 | 2125 | [生活] 鸟哥天气_2.0.6 (2024-08-17) | 2.0.6 | 情海网盘 | 21.5 MB |
 | 2126 | [社交] ASJWhats (2026-11-23) | 1.2 | asjrx | 170.9 MB |
-| 2127 | [社交] astral (2026-12-24) | 0.51.0 | astral-app | 101.3 MB |
+| 2127 | [社交] astral (2026-12-24) | 0.55.1 | astral-app | 101.6 MB |
 | 2128 | [社交] bifu (2026-12-19) | 1.2.0 | ashshay | 9.2 MB |
 | 2129 | [社交] conduit (2026-12-21) | 4.3.5 | cogwheel0 | 56.6 MB |
 | 2130 | [社交] Discord_174.0_Enmity (2024-01-28) | 174.0.0 | 情海网盘 | 83.1 MB |
@@ -2314,102 +2314,102 @@
 | 2305 | [系统工具] Drift (2026-12-17) | 3.5.9 | soci-art | 12.3 MB |
 | 2306 | [系统工具] Eagle (2026-11-02) | 1.0.7 | leonardob8777-bit | 13.7 MB |
 | 2307 | [系统工具] EeveePrebuiltAltstoreRepo (2026-12-23) | 9.2.10 | jimmysofat6864 | 132.0 MB |
-| 2308 | [系统工具] Erosion-CN (2026-12-24) | 1.0.16 | Kianuni | 7.1 MB |
-| 2309 | [系统工具] ESign-ipa-signer (2026-11-20) | 1.0 | Esign-ipa | 14.9 MB |
-| 2310 | [系统工具] ES文件管理_2.5.4 (2024-03-02) | 2.5.4 | 情海网盘 | 88.5 MB |
-| 2311 | [系统工具] Expo-Go-Builds (2026-11-01) | 1.0 | Vaibhavsh0120 | 30.6 MB |
-| 2312 | [系统工具] Facebook-iOS-SSL-pinning-bypass (2026-12-12) | 544.0.0 | culturally | 215.2 MB |
-| 2313 | [系统工具] FE文件管理器Pro (2024-02-03) | 1.0.0 | 情海网盘 | 27.9 MB |
-| 2314 | [系统工具] FileManager (2026-10-28) | 1.0 | xsxs18-dev | 2.7 MB |
-| 2315 | [系统工具] FileSwitcherX多功能工具_0.6汉化版 (2024-02-03) | 0.6.0 | 情海网盘 | 152.5 KB |
-| 2316 | [系统工具] Filza-27 (2026-12-12) | 4.0 | AldeabAhmed | 13.5 MB |
-| 2317 | [系统工具] Filza.Deco_1.0_文件管理器_iOS15.0-iOS16.1.2 (2023-12-14) | 1.0.0 | 情海网盘 | 10.3 MB |
-| 2318 | [系统工具] Filza_3.9.7-文件管理器 (2023-12-26) | 3.9.7 | 情海网盘 | 13.4 MB |
-| 2319 | [系统工具] FilzaWorse (2026-11-09) | 1.0 | Torrekie | 20.2 MB |
-| 2320 | [系统工具] FlashGauge (2026-12-08) | 1.1.0 | StarrySkyehk | 1.3 MB |
-| 2321 | [系统工具] floe-agent (2026-12-22) | 1.9.11 | JiangNanGenius | 724.8 MB |
-| 2322 | [系统工具] ForgeSign-iOS (2026-11-20) | 2.8.9 | Mesutcydev | 4.4 MB |
-| 2323 | [系统工具] GDecrypted (2026-12-22) | 1.2.0 | 404turkh | 37.5 MB |
-| 2324 | [系统工具] geoport-ios (2026-12-15) | 5.2 | GeoPortApp | 17.2 MB |
-| 2325 | [系统工具] GestaltMoon (2026-12-22) | 6.0 | eliyaabouei-cloud | 7.0 MB |
-| 2326 | [系统工具] GestaltTweak (2026-08-20) | 1.5.3 | Rok574 | 774.4 KB |
-| 2327 | [系统工具] GestaltX (2026-12-23) | 2.0.1 | Lucas04-nhr | 7.7 MB |
-| 2328 | [系统工具] GGGateway (2026-12-18) | 0.2.4 | GoldenglowMeow | 4.1 MB |
-| 2329 | [系统工具] Halo-CE-IOS (2026-10-19) | 0.2.118 | SnailBBQ | 12.5 MB |
-| 2330 | [系统工具] Harbour (2026-05-02) | 4.2.9 | rrroyal | 8.2 MB |
-| 2331 | [系统工具] HermesEnabler (2026-12-22) | 1.7.1 | pookjw | 1.0 MB |
-| 2332 | [系统工具] huawei-watch-sideload-ios (2026-12-21) | 1.5.4 | burak4arslan | 2.9 MB |
-| 2333 | [系统工具] iDesk (2026-12-14) | 1.0.0 | Kryvanta | 8.2 MB |
-| 2334 | [系统工具] ImmortalizerTS (2025-07-09) | 1.0 | sergealagon | 84.8 KB |
-| 2335 | [系统工具] InjectWeChat (2026-07-22) | 1.1 | 酷卡源 | 6.0 MB |
-| 2336 | [系统工具] inst计算器_2.1.0 (2024-08-22) | 2.1.0 | 情海网盘 | 6.0 MB |
-| 2337 | [系统工具] iOS-MetalHUD-Injector (2026-11-21) | 1.5.5 | wurezhwe | 1.6 MB |
-| 2338 | [系统工具] iOS逆向助手_2.5.1 (2024-09-29) | 2.5.1 | 情海网盘 | 14.1 MB |
-| 2339 | [系统工具] ipa-apps (2026-12-08) | 0.1.6 | SuShuheng | 6.3 MB |
-| 2340 | [系统工具] IPA-Decrypt (2026-12-24) | 1.2.8 | Re13orn | 95.6 MB |
-| 2341 | [系统工具] IPA-for-self (2024-02-06) | 1.0.1 | WangGuibin | 35.9 MB |
-| 2342 | [系统工具] iPadHDMICapture (2023-06-09) | 1.0 | TomJinW | 108.1 KB |
-| 2343 | [系统工具] IPAFetch (2026-12-23) | 0.6.3 | Therenery | 167.6 KB |
-| 2344 | [系统工具] IPAID (2026-11-15) | 2.0 | shplash | 4.6 MB |
-| 2345 | [系统工具] ipatool-rs (2026-12-22) | 0.5.2 | Kosthi | 5.7 MB |
-| 2346 | [系统工具] IPCCReplacer (2026-07-22) | 305 | 酷卡源 | 1.7 MB |
-| 2347 | [系统工具] iRime输入法_4.5.0 (2023-12-18) | 4.5.0 | 情海网盘 | 150.0 MB |
-| 2348 | [系统工具] JD助手 (2024-01-28) | 1.0.0 | 情海网盘 | 17.1 MB |
-| 2349 | [系统工具] jetpilot (2026-12-23) | 0.9.7 | csjoyxy | 478.7 KB |
-| 2350 | [系统工具] JingJie (2026-11-15) | 1.1 | NuGe1145 | 1.1 MB |
-| 2351 | [系统工具] kamui-escape (2026-11-10) | 2.5.2 | Asuka4scape-team | 1.2 MB |
-| 2352 | [系统工具] Kazumi-LiquidGlass (2026-12-13) | 2.5.0 | MichaelXiao-GIS | 27.9 MB |
-| 2353 | [系统工具] KFD字体修改工具14Pro-14Promax专用 (2024-02-14) | 1.0.0 | 情海网盘 | 7.5 MB |
-| 2354 | [系统工具] KFD字体工具_普通设备 (2023-12-14) | 1.0.0 | 情海网盘 | 5.3 MB |
-| 2355 | [系统工具] KhoIPA (2026-06-08) | 1.0.0 | drphe | 4.3 MB |
-| 2356 | [系统工具] KickUnblock (2026-12-04) | 1.0 | ismaeltechwastaken | 2.8 MB |
-| 2357 | [系统工具] KillMyOTA-1.0-屏蔽系统更新 (2023-12-14) | 1.0.0 | 情海网盘 | 344.5 KB |
-| 2358 | [系统工具] LCSign (2026-12-13) | 1.5 | huami | 20.6 MB |
-| 2359 | [系统工具] legizmo手表配对15.1.1以下系统 (2024-01-28) | 15.1.1 | 情海网盘 | 442.9 KB |
-| 2360 | [系统工具] Livebox (2026-12-19) | 2.9.6 | noneedtobesad7-sketch | 3.0 MB |
-| 2361 | [系统工具] LiveContainer-Extended (2026-12-16) | 5.0.4 | nquangdungg | 27.5 MB |
-| 2362 | [系统工具] LiveContainerSwift (2026-12-24) | 6.0.0 | ruri1208 | 3.9 MB |
-| 2363 | [系统工具] magpie-remote (2026-12-23) | 0.6.0 | zxfccmm4 | 14.3 MB |
-| 2364 | [系统工具] MDZ-Reimagined-iOS (2026-12-23) | 3.0.0 | DarrenB276 | 65.5 MB |
-| 2365 | [系统工具] MemoryToolkit-Release (2026-12-13) | 1.9.6 | susu123oss | 15.9 MB |
-| 2366 | [系统工具] MGInspector (2025-04-16) | 1.0.1 | iamdega | 1.4 MB |
-| 2367 | [系统工具] mhabit (2026-12-23) | 1.27.30 | FriesI23 | 16.9 MB |
-| 2368 | [系统工具] ModMyIPA (2022-10-26) | 1.0.2 | powenn | 2.3 MB |
-| 2369 | [系统工具] mond (2026-11-11) | 1.0 | rooootdev | 3.3 MB |
-| 2370 | [系统工具] mondLocalized (2026-11-26) | 1.0 | ISvetUNot | 3.4 MB |
-| 2371 | [系统工具] MP3转换器_5.10 (2023-12-21) | 5.10.0 | 情海网盘 | 72.3 MB |
-| 2372 | [系统工具] MT-Manager-UNOFFICIAL-iOS-Editon (2026-12-23) | 1.2.2 | lgyz6767 | 3.8 MB |
-| 2373 | [系统工具] Native-Core (2026-11-10) | 2.5.1 | iosfreeM | 9.3 MB |
-| 2374 | [系统工具] nitro-boost-control (2026-12-12) | 2.0.8 | tony-wang1992 | 91.2 KB |
-| 2375 | [系统工具] Note-s (2026-12-13) | 2.4.9 | anonymousdev-1 | 16.6 MB |
-| 2376 | [系统工具] octopus (2026-11-14) | 0.4.80 | JohnJailbreak | 1.3 MB |
-| 2377 | [系统工具] OneXray (2026-12-23) | 26.12.4 | YuanDevTeam | 88.8 MB |
-| 2378 | [系统工具] Ouro (2026-12-24) | 0.4.2 | mengangs | 14.3 MB |
-| 2379 | [系统工具] parcel-assistant (2026-11-21) | 1.3.0 | Mac-XK | 1.3 MB |
-| 2380 | [系统工具] PeakLLM (2026-12-17) | 1.1.0 | jbjfnb666 | 10.3 MB |
-| 2381 | [系统工具] placard (2026-12-17) | 2.1.0 | LinkPass888 | 4.0 MB |
-| 2382 | [系统工具] PlankFilza 文件管理工具 (2024-02-14) | 1.0.0 | 情海网盘 | 12.4 MB |
-| 2383 | [系统工具] Poki (2026-12-20) | 0.5.6 | JosssphZhou | 149.1 MB |
-| 2384 | [系统工具] PwEevee (2026-10-06) | 50.0.0 | codeboy2012 | 154.3 MB |
-| 2385 | [系统工具] pwnsh (2026-12-14) | 1.2.0 | alolaxd | 10.8 MB |
-| 2386 | [系统工具] RawLab (2026-12-23) | 0.18.3 | dancancer | 138.1 MB |
-| 2387 | [系统工具] Recon-Bolt-Revived (2026-12-23) | 2.7 | TMaume | 20.1 MB |
-| 2388 | [系统工具] Regitela (2026-12-19) | 1.1.1 | ichitaso | 4.0 MB |
-| 2389 | [系统工具] remotecompanion (2026-10-01) | 3.7.0 | saihgupr | 487.7 KB |
-| 2390 | [系统工具] RickTrollStore (2024-08-20) | 1.0.0 | kome1208 | 32.0 MB |
-| 2391 | [系统工具] Rootd (2025-12-23) | 3.1.28 | AppTesters | 50.7 MB |
-| 2392 | [系统工具] rootlessJB4工具 (2024-02-14) | 1.0.0 | 情海网盘 | 36.1 MB |
-| 2393 | [系统工具] ryP0 (2026-11-12) | 2.3.2 | Sami-Wali | 15.8 MB |
-| 2394 | [系统工具] Samae (2026-12-22) | 2.7.1 | Mikasa-san | 8.2 MB |
-| 2395 | [系统工具] Santander文件查看器 (2023-12-14) | 1.0.0 | 情海网盘 | 1.6 MB |
-| 2396 | [系统工具] ScreenShotX_1.0_手机套壳工具 (2023-12-19) | 1.0.0 | 情海网盘 | 37.8 MB |
-| 2397 | [系统工具] Scriptable_1.6.12旧版支持14系统 (2023-12-26) | 1.6.12 | 情海网盘 | 8.1 MB |
-| 2398 | [系统工具] Shu文件管理器_1.2.4全权限 (2023-12-14) | 1.2.4 | 情海网盘 | 12.8 MB |
+| 2308 | [系统工具] ESign-ipa-signer (2026-11-20) | 1.0 | Esign-ipa | 14.9 MB |
+| 2309 | [系统工具] ES文件管理_2.5.4 (2024-03-02) | 2.5.4 | 情海网盘 | 88.5 MB |
+| 2310 | [系统工具] Expo-Go-Builds (2026-11-01) | 1.0 | Vaibhavsh0120 | 30.6 MB |
+| 2311 | [系统工具] Facebook-iOS-SSL-pinning-bypass (2026-12-12) | 544.0.0 | culturally | 215.2 MB |
+| 2312 | [系统工具] FE文件管理器Pro (2024-02-03) | 1.0.0 | 情海网盘 | 27.9 MB |
+| 2313 | [系统工具] FileManager (2026-10-28) | 1.0 | xsxs18-dev | 2.7 MB |
+| 2314 | [系统工具] FileSwitcherX多功能工具_0.6汉化版 (2024-02-03) | 0.6.0 | 情海网盘 | 152.5 KB |
+| 2315 | [系统工具] Filza-27 (2026-12-12) | 4.0 | AldeabAhmed | 13.5 MB |
+| 2316 | [系统工具] Filza.Deco_1.0_文件管理器_iOS15.0-iOS16.1.2 (2023-12-14) | 1.0.0 | 情海网盘 | 10.3 MB |
+| 2317 | [系统工具] Filza_3.9.7-文件管理器 (2023-12-26) | 3.9.7 | 情海网盘 | 13.4 MB |
+| 2318 | [系统工具] FilzaWorse (2026-11-09) | 1.0 | Torrekie | 20.2 MB |
+| 2319 | [系统工具] FlashGauge (2026-12-08) | 1.1.0 | StarrySkyehk | 1.3 MB |
+| 2320 | [系统工具] floe-agent (2026-12-22) | 1.9.11 | JiangNanGenius | 724.8 MB |
+| 2321 | [系统工具] ForgeSign-iOS (2026-11-20) | 2.8.9 | Mesutcydev | 4.4 MB |
+| 2322 | [系统工具] GDecrypted (2026-12-22) | 1.2.0 | 404turkh | 37.5 MB |
+| 2323 | [系统工具] geoport-ios (2026-12-23) | 5.3 | GeoPortApp | 17.7 MB |
+| 2324 | [系统工具] GestaltMoon (2026-12-22) | 6.0 | eliyaabouei-cloud | 7.0 MB |
+| 2325 | [系统工具] GestaltTweak (2026-08-20) | 1.5.3 | Rok574 | 774.4 KB |
+| 2326 | [系统工具] GestaltX (2026-12-23) | 2.0.1 | Lucas04-nhr | 7.7 MB |
+| 2327 | [系统工具] GGGateway (2026-12-18) | 0.2.4 | GoldenglowMeow | 4.1 MB |
+| 2328 | [系统工具] Halo-CE-IOS (2026-10-19) | 0.2.118 | SnailBBQ | 12.5 MB |
+| 2329 | [系统工具] Harbour (2026-05-02) | 4.2.9 | rrroyal | 8.2 MB |
+| 2330 | [系统工具] HermesEnabler (2026-12-22) | 1.7.1 | pookjw | 1.0 MB |
+| 2331 | [系统工具] huawei-watch-sideload-ios (2026-12-21) | 1.5.4 | burak4arslan | 2.9 MB |
+| 2332 | [系统工具] iDesk (2026-12-14) | 1.0.0 | Kryvanta | 8.2 MB |
+| 2333 | [系统工具] ImmortalizerTS (2025-07-09) | 1.0 | sergealagon | 84.8 KB |
+| 2334 | [系统工具] InjectWeChat (2026-07-22) | 1.1 | 酷卡源 | 6.0 MB |
+| 2335 | [系统工具] inst计算器_2.1.0 (2024-08-22) | 2.1.0 | 情海网盘 | 6.0 MB |
+| 2336 | [系统工具] iOS-MetalHUD-Injector (2026-11-21) | 1.5.5 | wurezhwe | 1.6 MB |
+| 2337 | [系统工具] iOS逆向助手_2.5.1 (2024-09-29) | 2.5.1 | 情海网盘 | 14.1 MB |
+| 2338 | [系统工具] ipa-apps (2026-12-08) | 0.1.6 | SuShuheng | 6.3 MB |
+| 2339 | [系统工具] IPA-Decrypt (2026-12-24) | 1.2.8 | Re13orn | 95.6 MB |
+| 2340 | [系统工具] IPA-for-self (2024-02-06) | 1.0.1 | WangGuibin | 35.9 MB |
+| 2341 | [系统工具] iPadHDMICapture (2023-06-09) | 1.0 | TomJinW | 108.1 KB |
+| 2342 | [系统工具] IPAFetch (2026-12-23) | 0.6.3 | Therenery | 167.6 KB |
+| 2343 | [系统工具] IPAID (2026-11-15) | 2.0 | shplash | 4.6 MB |
+| 2344 | [系统工具] ipatool-rs (2026-12-22) | 0.5.2 | Kosthi | 5.7 MB |
+| 2345 | [系统工具] IPCCReplacer (2026-07-22) | 305 | 酷卡源 | 1.7 MB |
+| 2346 | [系统工具] iRime输入法_4.5.0 (2023-12-18) | 4.5.0 | 情海网盘 | 150.0 MB |
+| 2347 | [系统工具] JD助手 (2024-01-28) | 1.0.0 | 情海网盘 | 17.1 MB |
+| 2348 | [系统工具] jetpilot (2026-12-23) | 0.9.7 | csjoyxy | 478.7 KB |
+| 2349 | [系统工具] JingJie (2026-11-15) | 1.1 | NuGe1145 | 1.1 MB |
+| 2350 | [系统工具] kamui-escape (2026-11-10) | 2.5.2 | Asuka4scape-team | 1.2 MB |
+| 2351 | [系统工具] Kazumi-LiquidGlass (2026-12-13) | 2.5.0 | MichaelXiao-GIS | 27.9 MB |
+| 2352 | [系统工具] KFD字体修改工具14Pro-14Promax专用 (2024-02-14) | 1.0.0 | 情海网盘 | 7.5 MB |
+| 2353 | [系统工具] KFD字体工具_普通设备 (2023-12-14) | 1.0.0 | 情海网盘 | 5.3 MB |
+| 2354 | [系统工具] KhoIPA (2026-06-08) | 1.0.0 | drphe | 4.3 MB |
+| 2355 | [系统工具] KickUnblock (2026-12-04) | 1.0 | ismaeltechwastaken | 2.8 MB |
+| 2356 | [系统工具] KillMyOTA-1.0-屏蔽系统更新 (2023-12-14) | 1.0.0 | 情海网盘 | 344.5 KB |
+| 2357 | [系统工具] LCSign (2026-12-13) | 1.5 | huami | 20.6 MB |
+| 2358 | [系统工具] legizmo手表配对15.1.1以下系统 (2024-01-28) | 15.1.1 | 情海网盘 | 442.9 KB |
+| 2359 | [系统工具] Livebox (2026-12-19) | 2.9.6 | noneedtobesad7-sketch | 3.0 MB |
+| 2360 | [系统工具] LiveContainer-Extended (2026-12-16) | 5.0.4 | nquangdungg | 27.5 MB |
+| 2361 | [系统工具] LiveContainerSwift (2026-12-24) | 6.0.0 | ruri1208 | 3.9 MB |
+| 2362 | [系统工具] magpie-remote (2026-12-23) | 0.6.0 | zxfccmm4 | 14.3 MB |
+| 2363 | [系统工具] MDZ-Reimagined-iOS (2026-12-23) | 3.0.0 | DarrenB276 | 65.5 MB |
+| 2364 | [系统工具] MemoryToolkit-Release (2026-12-13) | 1.9.6 | susu123oss | 15.9 MB |
+| 2365 | [系统工具] MGInspector (2025-04-16) | 1.0.1 | iamdega | 1.4 MB |
+| 2366 | [系统工具] mhabit (2026-12-23) | 1.27.30 | FriesI23 | 16.9 MB |
+| 2367 | [系统工具] ModMyIPA (2022-10-26) | 1.0.2 | powenn | 2.3 MB |
+| 2368 | [系统工具] mond (2026-11-11) | 1.0 | rooootdev | 3.3 MB |
+| 2369 | [系统工具] mondLocalized (2026-11-26) | 1.0 | ISvetUNot | 3.4 MB |
+| 2370 | [系统工具] MP3转换器_5.10 (2023-12-21) | 5.10.0 | 情海网盘 | 72.3 MB |
+| 2371 | [系统工具] MT-Manager-UNOFFICIAL-iOS-Editon (2026-12-23) | 1.2.2 | lgyz6767 | 3.8 MB |
+| 2372 | [系统工具] Native-Core (2026-11-10) | 2.5.1 | iosfreeM | 9.3 MB |
+| 2373 | [系统工具] nitro-boost-control (2026-12-12) | 2.0.8 | tony-wang1992 | 91.2 KB |
+| 2374 | [系统工具] Note-s (2026-12-13) | 2.4.9 | anonymousdev-1 | 16.6 MB |
+| 2375 | [系统工具] octopus (2026-11-14) | 0.4.80 | JohnJailbreak | 1.3 MB |
+| 2376 | [系统工具] OneXray (2026-12-23) | 26.12.4 | YuanDevTeam | 88.8 MB |
+| 2377 | [系统工具] Ouro (2026-12-24) | 0.4.2 | mengangs | 14.3 MB |
+| 2378 | [系统工具] parcel-assistant (2026-11-21) | 1.3.0 | Mac-XK | 1.3 MB |
+| 2379 | [系统工具] PeakLLM (2026-12-17) | 1.1.0 | jbjfnb666 | 10.3 MB |
+| 2380 | [系统工具] placard (2026-12-17) | 2.1.0 | LinkPass888 | 4.0 MB |
+| 2381 | [系统工具] PlankFilza 文件管理工具 (2024-02-14) | 1.0.0 | 情海网盘 | 12.4 MB |
+| 2382 | [系统工具] Poki (2026-12-20) | 0.5.6 | JosssphZhou | 149.1 MB |
+| 2383 | [系统工具] PwEevee (2026-10-06) | 50.0.0 | codeboy2012 | 154.3 MB |
+| 2384 | [系统工具] pwnsh (2026-12-14) | 1.2.0 | alolaxd | 10.8 MB |
+| 2385 | [系统工具] RawLab (2026-12-24) | 0.18.4 | dancancer | 138.1 MB |
+| 2386 | [系统工具] Recon-Bolt-Revived (2026-12-23) | 2.7 | TMaume | 20.1 MB |
+| 2387 | [系统工具] Regitela (2026-12-19) | 1.1.1 | ichitaso | 4.0 MB |
+| 2388 | [系统工具] remotecompanion (2026-10-01) | 3.7.0 | saihgupr | 487.7 KB |
+| 2389 | [系统工具] RickTrollStore (2024-08-20) | 1.0.0 | kome1208 | 32.0 MB |
+| 2390 | [系统工具] Rootd (2025-12-23) | 3.1.28 | AppTesters | 50.7 MB |
+| 2391 | [系统工具] rootlessJB4工具 (2024-02-14) | 1.0.0 | 情海网盘 | 36.1 MB |
+| 2392 | [系统工具] ryP0 (2026-11-12) | 2.3.2 | Sami-Wali | 15.8 MB |
+| 2393 | [系统工具] Samae (2026-12-22) | 2.7.1 | Mikasa-san | 8.2 MB |
+| 2394 | [系统工具] Santander文件查看器 (2023-12-14) | 1.0.0 | 情海网盘 | 1.6 MB |
+| 2395 | [系统工具] ScreenShotX_1.0_手机套壳工具 (2023-12-19) | 1.0.0 | 情海网盘 | 37.8 MB |
+| 2396 | [系统工具] Scriptable_1.6.12旧版支持14系统 (2023-12-26) | 1.6.12 | 情海网盘 | 8.1 MB |
+| 2397 | [系统工具] Shu文件管理器_1.2.4全权限 (2023-12-14) | 1.2.4 | 情海网盘 | 12.8 MB |
+| 2398 | [系统工具] SideInstaller (2026-12-24) | 2.7.0 | FrizzleM | 12.9 MB |
 | 2399 | [系统工具] SideStore-zh-Hans (2026-09-23) | 0.7.0 | SheldonJoO | 26.7 MB |
 | 2400 | [系统工具] signer (2026-12-20) | 0.3.0 | llamajose | 9.1 MB |
 | 2401 | [系统工具] Speaka (2026-11-19) | 9.9.112 | JohnJailbreak | 728.1 KB |
 | 2402 | [系统工具] Swipterm (2026-12-24) | 1.0 | swipt-automation | 29.4 MB |
-| 2403 | [系统工具] swiss-knife (2026-12-23) | 1.0 | werpon2k16 | 60.3 MB |
+| 2403 | [系统工具] swiss-knife (2026-12-24) | 1.0 | werpon2k16 | 60.3 MB |
 | 2404 | [系统工具] t-location (2026-12-07) | 1.6.0 | truongkma | 11.7 MB |
 | 2405 | [系统工具] TaioPro_1.68.0_MD 编辑工具砸壳 (2024-02-03) | 1.68.0 | 情海网盘 | 13.7 MB |
 | 2406 | [系统工具] Terminal_Jailed (2026-12-17) | 1.0.0 | jbjfnb666 | 1.1 GB |
@@ -2525,8 +2525,8 @@
 | 2516 | [网络工具] iosdm (2026-11-22) | 1.0 | amiamii1983 | 1.2 MB |
 | 2517 | [网络工具] IP-COM WiFi_1.1.8 (2024-10-24) | 1.1.8 | 情海网盘 | 23.4 MB |
 | 2518 | [网络工具] iSSH_2_2.14.6 (2023-12-20) | 2.14.6 | 情海网盘 | 5.6 MB |
-| 2519 | [网络工具] jarvis-apps (2026-12-24) | 1.1.34 | carlosramosdomiciano | 8.0 MB |
-| 2520 | [网络工具] lantern (2026-12-17) | 11.0.1 | getlantern | 88.4 MB |
+| 2519 | [网络工具] jarvis-apps (2026-12-24) | 1.1.39 | carlosramosdomiciano | 8.2 MB |
+| 2520 | [网络工具] lantern (2026-12-24) | 11.0.2 | getlantern | 92.3 MB |
 | 2521 | [网络工具] LiquidGlassHelper (2026-12-22) | 1.0.6 | zhosix | 1.9 MB |
 | 2522 | [网络工具] LocalDevVPN (2026-08-15) | 1.1.6 | SiamSadik | 5.4 MB |
 | 2523 | [网络工具] Lowex (2026-11-06) | 1.7.25 | Kiwareu | 4.1 MB |
@@ -2543,7 +2543,7 @@
 | 2534 | [网络工具] Speedtest测速_5.2.1_去广告 (2023-12-14) | 5.2.1 | 情海网盘 | 60.2 MB |
 | 2535 | [网络工具] Surge5.8.3 (2024-01-20) | 5.8.3 | 情海网盘 | 39.0 MB |
 | 2536 | [网络工具] Surge_5.8.31_破解版 (2023-12-14) | 5.8.31 | 情海网盘 | 39.0 MB |
-| 2537 | [网络工具] t-box-for-torbox (2026-12-23) | 0.11.0 | maniac75 | 2.8 MB |
+| 2537 | [网络工具] t-box-for-torbox (2026-12-24) | 1.0.0 | maniac75 | 2.9 MB |
 | 2538 | [网络工具] Tenda WiFi_4.4 (2024-10-24) | 4.4.0 | 情海网盘 | 48.6 MB |
 | 2539 | [网络工具] TORVPN (2026-12-17) | 13.0 | AppTesters | 169.6 MB |
 | 2540 | [网络工具] Trio (2026-12-11) | 1.3.6 | rolandanan | 4.2 MB |
@@ -2744,23 +2744,24 @@
 | 2735 | [阅读] PicaComic_禁漫2.3.2 (2023-12-31) | 2.3.2 | 情海网盘 | 77.3 MB |
 | 2736 | [阅读] Tachimanga (2026-12-14) | 5.6 | AppTesters | 129.8 MB |
 | 2737 | [阅读] 京东读书_3.29.0 (2024-02-19) | 3.29.0 | 情海网盘 | 75.2 MB |
-| 2738 | [阅读] 数番茄_1.2.10 (2024-12-05) | 1.2.10 | 情海网盘 | 5.2 MB |
-| 2739 | [阅读] 番茄小说 (2025-06-18) | 6.7.3 | 小王子源 | 193.0 MB |
-| 2740 | [阅读] 番茄畅听_3.4.5解锁VIP (2023-12-19) | 3.4.5 | 情海网盘 | 81.1 MB |
-| 2741 | [阅读] 番茄畅听_4.7.5 (2024-02-03) | 4.7.5 | 情海网盘 | 85.4 MB |
-| 2742 | [阅读] 番茄畅听_4.7.5_VIP (2024-03-01) | 4.7.5 | 情海网盘 | 89.6 MB |
-| 2743 | [阅读] 番茄畅听_5.1.8 (2023-12-26) | 5.1.8 | 情海网盘 | 105.1 MB |
-| 2744 | [阅读] 番茄畅听_5.2.3_破解版 (2023-12-20) | 5.2.3 | 情海网盘 | 113.8 MB |
-| 2745 | [阅读] 番茄畅听_5.2.5 (2024-01-04) | 5.2.5 | 情海网盘 | 114.2 MB |
-| 2746 | [阅读] 番茄畅听_5.2.6 (2024-01-19) | 5.2.6 | 情海网盘 | 118.2 MB |
-| 2747 | [阅读] 番茄畅听登陆破解会员4.7.5 (2023-12-15) | 4.7.5 | 情海网盘 | 85.3 MB |
-| 2748 | [阅读] 番茄读书VIP (2023-12-26) | 1.0.0 | 情海网盘 | 57.8 MB |
-| 2749 | [阅读] 百度文库_8.2.41_CrackerXI (2023-12-21) | 8.2.41 | 情海网盘 | 64.8 MB |
-| 2750 | [阅读] 起点读书_5.9.268 (2024-01-11) | 5.9.268 | 情海网盘 | 113.0 MB |
-| 2751 | [阅读] 起点读书_5.9.280 (2024-02-08) | 5.9.280 | 情海网盘 | 71.1 MB |
-| 2752 | [阅读] 起点读书_5.9.295 (2024-01-28) | 5.9.295 | 情海网盘 | 77.7 MB |
+| 2738 | [阅读] 小浣熊阅读 (2026-12-24) | 0.1.27 | Aminark | 30.8 MB |
+| 2739 | [阅读] 数番茄_1.2.10 (2024-12-05) | 1.2.10 | 情海网盘 | 5.2 MB |
+| 2740 | [阅读] 番茄小说 (2025-06-18) | 6.7.3 | 小王子源 | 193.0 MB |
+| 2741 | [阅读] 番茄畅听_3.4.5解锁VIP (2023-12-19) | 3.4.5 | 情海网盘 | 81.1 MB |
+| 2742 | [阅读] 番茄畅听_4.7.5 (2024-02-03) | 4.7.5 | 情海网盘 | 85.4 MB |
+| 2743 | [阅读] 番茄畅听_4.7.5_VIP (2024-03-01) | 4.7.5 | 情海网盘 | 89.6 MB |
+| 2744 | [阅读] 番茄畅听_5.1.8 (2023-12-26) | 5.1.8 | 情海网盘 | 105.1 MB |
+| 2745 | [阅读] 番茄畅听_5.2.3_破解版 (2023-12-20) | 5.2.3 | 情海网盘 | 113.8 MB |
+| 2746 | [阅读] 番茄畅听_5.2.5 (2024-01-04) | 5.2.5 | 情海网盘 | 114.2 MB |
+| 2747 | [阅读] 番茄畅听_5.2.6 (2024-01-19) | 5.2.6 | 情海网盘 | 118.2 MB |
+| 2748 | [阅读] 番茄畅听登陆破解会员4.7.5 (2023-12-15) | 4.7.5 | 情海网盘 | 85.3 MB |
+| 2749 | [阅读] 番茄读书VIP (2023-12-26) | 1.0.0 | 情海网盘 | 57.8 MB |
+| 2750 | [阅读] 百度文库_8.2.41_CrackerXI (2023-12-21) | 8.2.41 | 情海网盘 | 64.8 MB |
+| 2751 | [阅读] 起点读书_5.9.268 (2024-01-11) | 5.9.268 | 情海网盘 | 113.0 MB |
+| 2752 | [阅读] 起点读书_5.9.280 (2024-02-08) | 5.9.280 | 情海网盘 | 71.1 MB |
+| 2753 | [阅读] 起点读书_5.9.295 (2024-01-28) | 5.9.295 | 情海网盘 | 77.7 MB |
 
-## 游戏（182 个）
+## 游戏（183 个）
 
 | # | 应用名 | 版本 | 开发者 | 大小 |
 |---|--------|------|--------|------|
@@ -2820,7 +2821,7 @@
 | 54 | [其他] Masketeers (2025-08-23) | 4.35.0 | AppTesters | 187.3 MB |
 | 55 | [其他] Melee-PC (2026-12-21) | 0.5.0 | 999sian | 9.9 MB |
 | 56 | [其他] MergeCooking (2026-05-18) | 1.40.0 | AppTesters | 296.3 MB |
-| 57 | [其他] NusaNX (2026-12-23) | 0.5 | optimalabsistem | 12.1 MB |
+| 57 | [其他] NusaNX (2026-12-24) | 0.5.1 | optimalabsistem | 13.2 MB |
 | 58 | [其他] PapasCluckeriaToGo (2026-02-02) | 1.0.1 | AppTesters | 31.4 MB |
 | 59 | [其他] PapasDonuteriaToGo (2026-02-02) | 1.0.1 | AppTesters | 44.8 MB |
 | 60 | [其他] PapasFreezeriaToGo (2026-02-02) | 1.2.0 | AppTesters | 51.2 MB |
@@ -2865,7 +2866,7 @@
 | 99 | [游戏] CarMechanicShopSimulator3D (2026-12-05) | 1.5.0 | AppTesters | 153.0 MB |
 | 100 | [游戏] CarParking (2026-04-09) | 4.9.8 | AppTesters | 1.8 GB |
 | 101 | [游戏] Cartouche (2026-12-22) | 0.24.0 | cartouche-app | 27.2 MB |
-| 102 | [游戏] Cataclysm-DDA-iOS (2026-12-23) | 1.0 | tranducvuong03 | 326.9 MB |
+| 102 | [游戏] Cataclysm-DDA-iOS (2026-12-24) | 1.0 | tranducvuong03 | 327.0 MB |
 | 103 | [游戏] cemu-ios-muffin (2026-09-13) | 3.13 | MuffinEMU | 58.0 MB |
 | 104 | [游戏] Delta (2024-07-11) | 1.6 | rileytestut | 83.7 MB |
 | 105 | [游戏] Delta_1.3.2(游戏模拟器) (2023-12-26) | 1.3.2 | 情海网盘 | 20.5 MB |
@@ -2875,7 +2876,7 @@
 | 109 | [游戏] GameCase (2026-11-13) | 1.0.21 | Tiaoge-tou | 29.7 MB |
 | 110 | [游戏] Gamma_1.0.0_游戏模拟器 (2024-05-16) | 1.0.0 | 情海网盘 | 14.1 MB |
 | 111 | [游戏] GoldenEye-Recomp-ios (2026-09-11) | 1.0.2 | rebelancap | 13.0 MB |
-| 112 | [游戏] halo3-ios-port-beta (2026-12-04) | 3.2 | IGVartolu | 7.2 MB |
+| 112 | [游戏] halo3-ios-port-beta (2026-12-22) | 3.3 | IGVartolu | 11.2 MB |
 | 113 | [游戏] HOLLOW-KNIGHT-GAMES-IOS (2026-10-23) | 1.1.0 | huzaifahshahid71-ops | 19.1 MB |
 | 114 | [游戏] ico-pc (2026-12-23) | 0.12.7 | nathanialf | 11.2 MB |
 | 115 | [游戏] iFBAs_1.0.3_游戏模拟器 (2024-05-23) | 1.0.3 | 情海网盘 | 138.0 MB |
@@ -2885,69 +2886,70 @@
 | 119 | [游戏] ios-gpu-check (2026-11-01) | 1.0 | xiongnemo | 111.1 KB |
 | 120 | [游戏] ish (2026-08-22) | 1.0 | ish-app | 4.4 MB |
 | 121 | [游戏] L4D2_IOS (2026-11-08) | 1.0.12 | trishatiqui1224-ai | 55.7 MB |
-| 122 | [游戏] MCLA-4iOS (2026-10-09) | 1.0.4 | KoreanSeats1 | 23.6 MB |
-| 123 | [游戏] Midnight3Metal (2026-12-09) | 0.3 | Prams43 | 8.4 MB |
-| 124 | [游戏] Minecraft (2025-12-09) | 1.21.124 | AppTesters | 558.5 MB |
-| 125 | [游戏] Minecraft - 我的世界 (2026-11-21) | 1.26.13 | 小王子源 | 520.0 MB |
-| 126 | [游戏] mobilecli (2026-12-17) | 1.0.29 | mobile-next | 9.5 MB |
-| 127 | [游戏] Muffin-EMU (2026-11-21) | 11.8 | MuffinEMU | 127.3 MB |
-| 128 | [游戏] nestvane (2026-12-22) | 2.8.8 | atomsprout | 1.4 GB |
-| 129 | [游戏] nfsmw-ios (2026-11-18) | 0.6.2 | bep1s69 | 37.7 MB |
-| 130 | [游戏] NYTGames (2026-01-23) | 6.10.0 | AppTesters | 50.2 MB |
-| 131 | [游戏] Ocarina-ReTuned (2026-10-31) | 2.6.0 | OTPR26 | 38.4 MB |
-| 132 | [游戏] OfflineGames (2025-12-19) | 1.51 | AppTesters | 194.3 MB |
-| 133 | [游戏] opend2k (2026-12-19) | 0.0.7 | OpenD2K | 91.5 MB |
-| 134 | [游戏] oSBM (2026-07-24) | 1.1 | RohanBhattacharyya | 21.7 MB |
-| 135 | [游戏] phoneME-iOS (2026-09-04) | 0.3.10 | phd051199 | 5.7 MB |
-| 136 | [游戏] PoPEscape2 | 1.4.6 | AppTesters | 160.5 MB |
-| 137 | [游戏] portquarry (2026-12-21) | 0.8.2 | atomsprout | 3.4 MB |
-| 138 | [游戏] PPSSPP_1.17.1_游戏模拟器 (2024-05-16) | 1.17.1 | 情海网盘 | 27.8 MB |
-| 139 | [游戏] PPSSPP_游戏模拟器_黄金版 (2024-05-25) | 1.0.0 | 情海网盘 | 17.5 MB |
-| 140 | [游戏] Provenance (2026-03-14) | 3.3.0 | Provenance-Emu | 745.3 MB |
-| 141 | [游戏] Resident-Evil-4-Native-Port (2026-12-04) | 1.0 | st4rwhx | 11.4 MB |
-| 142 | [游戏] RetroArch_1.18.0_游戏模拟器 (2024-05-16) | 1.18.0 | 情海网盘 | 218.8 MB |
-| 143 | [游戏] Retroman_2.1.5_游戏模拟器_内购破解 (2024-07-15) | 2.1.5 | 情海网盘 | 3.3 MB |
-| 144 | [游戏] RPCS3-iOS-Releases (2026-10-23) | 0.12 | XITRIX | 34.3 MB |
-| 145 | [游戏] S5LBox (2026-10-19) | 1.1.0 | j0shua-SYSON | 2.4 MB |
-| 146 | [游戏] skate3-ios-setup (2026-09-24) | 2.7.1 | andrewnakas | 32.0 MB |
-| 147 | [游戏] skyrim-ios (2026-12-16) | 0.2 | Arefaris | 51.9 MB |
-| 148 | [游戏] speedbreaker (2026-12-04) | 0.2.8 | SpeedBreakerProject | 26.5 MB |
-| 149 | [游戏] speedbreaker-carbon (2026-12-05) | 0.1.4 | SpeedBreakerProject | 17.8 MB |
-| 150 | [游戏] SteamAnyAspectRatioMods (2026-12-23) | 2.5.0 | TLin-Y | 11.2 MB |
-| 151 | [游戏] StickWarSaga (2025-12-17) | 2025.5.2288 | AppTesters | 310.9 MB |
-| 152 | [游戏] Theft4 (2026-10-14) | 0.3.2 | KoreanSeats1 | 49.2 MB |
-| 153 | [游戏] TrollStoreGameSeagull (2024-02-01) | 2.1 | donato-fiore | 86.1 MB |
-| 154 | [游戏] Veeb (2026-10-01) | 0.1.0 | veebteam | 19.3 MB |
-| 155 | [游戏] voloball (2026-11-06) | 0.2.10 | deforxdev | 118.7 MB |
-| 156 | [游戏] 三国英雄传奇 (2026-11-04) | 1.1.0 | 小王子源 | 597.0 MB |
-| 157 | [游戏] 体育明星：放置球队经理 (2026-11-04) | 1.0.2 | 小王子源 | 132.0 MB |
-| 158 | [游戏] 合成时代：石器庇护所 (2026-11-04) | 2635.0.1 | 小王子源 | 668.0 MB |
-| 159 | [游戏] 培养噬魂者_韩服 (2026-11-04) | 1.18.0 | 小王子源 | 78.2 MB |
-| 160 | [游戏] 宠物拯救传奇 (2026-11-04) | 4.17.4.0 | 小王子源 | 182.0 MB |
-| 161 | [游戏] 帮派乱斗派对：趣味竞技场 (2026-11-04) | 2.0.15 | 小王子源 | 152.0 MB |
-| 162 | [游戏] 开心消消乐® (2026-07-22) | 1.118.139 | 酷卡源 | 221.0 MB |
-| 163 | [游戏] 悟饭游戏厅_破解 (2023-12-20) | 1.0.0 | 情海网盘 | 92.0 MB |
-| 164 | [游戏] 房东模拟器_3.6.0 (2024-01-06) | 3.6.0 | 情海网盘 | 137.6 MB |
-| 165 | [游戏] 手动挡停车场 2 (2026-11-04) | 1.0 | 小王子源 | 2.8 GB |
-| 166 | [游戏] 星露谷物语 - 整合包 (2026-11-21) | 1.0 | 小王子源 | 70.0 MB |
-| 167 | [游戏] 最后希望：丧尸战争 (2026-11-04) | 4.21 | 小王子源 | 441.0 MB |
-| 168 | [游戏] 死神：灵魂谜题 (2026-11-04) | 1.4.5 | 小王子源 | 113.0 MB |
-| 169 | [游戏] 海盗突袭：加勒比海战 (2026-11-04) | 1.51.12 | 小王子源 | 128.0 MB |
-| 170 | [游戏] 游戏存档工具 (2026-08-04) | 1.0.2 | 酷卡源 | 1.0 MB |
-| 171 | [游戏] 田园之地：农场生活 (2026-11-04) | 3.28.13 | 小王子源 | 142.0 MB |
-| 172 | [游戏] 精英汽车_巴西 (2026-11-04) | 8.1 | 小王子源 | 385.0 MB |
-| 173 | [游戏] 糖果粉碎纸牌 (2026-11-04) | 1.31.85 | 小王子源 | 207.0 MB |
-| 174 | [游戏] 英雄先生 (2026-11-04) | 2.36.0 | 小王子源 | 114.0 MB |
-| 175 | [游戏] 虚空收割者：放置 RPG (2026-11-04) | 1.4.1 | 小王子源 | 151.0 MB |
-| 176 | [游戏] 西部大逃亡 (2026-11-04) | 1.0.30 | 小王子源 | 226.0 MB |
-| 177 | [游戏] 越野之路 2 (2026-11-04) | 1.3.2 | 小王子源 | 857.0 MB |
-| 178 | [游戏] 足坛超级巨星 (2026-11-04) | 1.4.20 | 小王子源 | 59.9 MB |
-| 179 | [游戏] 足球超级英雄 (2026-11-04) | 0.42 | 小王子源 | 205.0 MB |
-| 180 | [游戏] 过关斩将2 (2026-10-30) | 1.0.0 | 朱志强（小小，原作） · ZRH（iOS 适配） | 11.2 MB |
-| 181 | [游戏] 黎明之刃：RPG地牢猎人 (2026-11-04) | 1.0 | 小王子源 | 429.0 MB |
-| 182 | [网络工具] BloonsTD6 (2026-05-05) | 54.3 | AppTesters | 71.2 MB |
+| 122 | [游戏] Madeira (2026-12-24) | 0.3.3 | willfaust | 394.3 MB |
+| 123 | [游戏] MCLA-4iOS (2026-10-09) | 1.0.4 | KoreanSeats1 | 23.6 MB |
+| 124 | [游戏] Midnight3Metal (2026-12-09) | 0.3 | Prams43 | 8.4 MB |
+| 125 | [游戏] Minecraft (2025-12-09) | 1.21.124 | AppTesters | 558.5 MB |
+| 126 | [游戏] Minecraft - 我的世界 (2026-11-21) | 1.26.13 | 小王子源 | 520.0 MB |
+| 127 | [游戏] mobilecli (2026-12-17) | 1.0.29 | mobile-next | 9.5 MB |
+| 128 | [游戏] Muffin-EMU (2026-11-21) | 11.8 | MuffinEMU | 127.3 MB |
+| 129 | [游戏] nestvane (2026-12-22) | 2.8.8 | atomsprout | 1.4 GB |
+| 130 | [游戏] nfsmw-ios (2026-11-18) | 0.6.2 | bep1s69 | 37.7 MB |
+| 131 | [游戏] NYTGames (2026-01-23) | 6.10.0 | AppTesters | 50.2 MB |
+| 132 | [游戏] Ocarina-ReTuned (2026-10-31) | 2.6.0 | OTPR26 | 38.4 MB |
+| 133 | [游戏] OfflineGames (2025-12-19) | 1.51 | AppTesters | 194.3 MB |
+| 134 | [游戏] opend2k (2026-12-19) | 0.0.7 | OpenD2K | 91.5 MB |
+| 135 | [游戏] oSBM (2026-07-24) | 1.1 | RohanBhattacharyya | 21.7 MB |
+| 136 | [游戏] phoneME-iOS (2026-09-04) | 0.3.10 | phd051199 | 5.7 MB |
+| 137 | [游戏] PoPEscape2 | 1.4.6 | AppTesters | 160.5 MB |
+| 138 | [游戏] portquarry (2026-12-21) | 0.8.2 | atomsprout | 3.4 MB |
+| 139 | [游戏] PPSSPP_1.17.1_游戏模拟器 (2024-05-16) | 1.17.1 | 情海网盘 | 27.8 MB |
+| 140 | [游戏] PPSSPP_游戏模拟器_黄金版 (2024-05-25) | 1.0.0 | 情海网盘 | 17.5 MB |
+| 141 | [游戏] Provenance (2026-03-14) | 3.3.0 | Provenance-Emu | 745.3 MB |
+| 142 | [游戏] Resident-Evil-4-Native-Port (2026-12-04) | 1.0 | st4rwhx | 11.4 MB |
+| 143 | [游戏] RetroArch_1.18.0_游戏模拟器 (2024-05-16) | 1.18.0 | 情海网盘 | 218.8 MB |
+| 144 | [游戏] Retroman_2.1.5_游戏模拟器_内购破解 (2024-07-15) | 2.1.5 | 情海网盘 | 3.3 MB |
+| 145 | [游戏] RPCS3-iOS-Releases (2026-10-23) | 0.12 | XITRIX | 34.3 MB |
+| 146 | [游戏] S5LBox (2026-10-19) | 1.1.0 | j0shua-SYSON | 2.4 MB |
+| 147 | [游戏] skate3-ios-setup (2026-09-24) | 2.7.1 | andrewnakas | 32.0 MB |
+| 148 | [游戏] skyrim-ios (2026-12-16) | 0.2 | Arefaris | 51.9 MB |
+| 149 | [游戏] speedbreaker (2026-12-04) | 0.2.8 | SpeedBreakerProject | 26.5 MB |
+| 150 | [游戏] speedbreaker-carbon (2026-12-05) | 0.1.4 | SpeedBreakerProject | 17.8 MB |
+| 151 | [游戏] SteamAnyAspectRatioMods (2026-12-23) | 2.5.0 | TLin-Y | 11.2 MB |
+| 152 | [游戏] StickWarSaga (2025-12-17) | 2025.5.2288 | AppTesters | 310.9 MB |
+| 153 | [游戏] Theft4 (2026-10-14) | 0.3.2 | KoreanSeats1 | 49.2 MB |
+| 154 | [游戏] TrollStoreGameSeagull (2024-02-01) | 2.1 | donato-fiore | 86.1 MB |
+| 155 | [游戏] Veeb (2026-10-01) | 0.1.0 | veebteam | 19.3 MB |
+| 156 | [游戏] voloball (2026-11-06) | 0.2.10 | deforxdev | 118.7 MB |
+| 157 | [游戏] 三国英雄传奇 (2026-11-04) | 1.1.0 | 小王子源 | 597.0 MB |
+| 158 | [游戏] 体育明星：放置球队经理 (2026-11-04) | 1.0.2 | 小王子源 | 132.0 MB |
+| 159 | [游戏] 合成时代：石器庇护所 (2026-11-04) | 2635.0.1 | 小王子源 | 668.0 MB |
+| 160 | [游戏] 培养噬魂者_韩服 (2026-11-04) | 1.18.0 | 小王子源 | 78.2 MB |
+| 161 | [游戏] 宠物拯救传奇 (2026-11-04) | 4.17.4.0 | 小王子源 | 182.0 MB |
+| 162 | [游戏] 帮派乱斗派对：趣味竞技场 (2026-11-04) | 2.0.15 | 小王子源 | 152.0 MB |
+| 163 | [游戏] 开心消消乐® (2026-07-22) | 1.118.139 | 酷卡源 | 221.0 MB |
+| 164 | [游戏] 悟饭游戏厅_破解 (2023-12-20) | 1.0.0 | 情海网盘 | 92.0 MB |
+| 165 | [游戏] 房东模拟器_3.6.0 (2024-01-06) | 3.6.0 | 情海网盘 | 137.6 MB |
+| 166 | [游戏] 手动挡停车场 2 (2026-11-04) | 1.0 | 小王子源 | 2.8 GB |
+| 167 | [游戏] 星露谷物语 - 整合包 (2026-11-21) | 1.0 | 小王子源 | 70.0 MB |
+| 168 | [游戏] 最后希望：丧尸战争 (2026-11-04) | 4.21 | 小王子源 | 441.0 MB |
+| 169 | [游戏] 死神：灵魂谜题 (2026-11-04) | 1.4.5 | 小王子源 | 113.0 MB |
+| 170 | [游戏] 海盗突袭：加勒比海战 (2026-11-04) | 1.51.12 | 小王子源 | 128.0 MB |
+| 171 | [游戏] 游戏存档工具 (2026-08-04) | 1.0.2 | 酷卡源 | 1.0 MB |
+| 172 | [游戏] 田园之地：农场生活 (2026-11-04) | 3.28.13 | 小王子源 | 142.0 MB |
+| 173 | [游戏] 精英汽车_巴西 (2026-11-04) | 8.1 | 小王子源 | 385.0 MB |
+| 174 | [游戏] 糖果粉碎纸牌 (2026-11-04) | 1.31.85 | 小王子源 | 207.0 MB |
+| 175 | [游戏] 英雄先生 (2026-11-04) | 2.36.0 | 小王子源 | 114.0 MB |
+| 176 | [游戏] 虚空收割者：放置 RPG (2026-11-04) | 1.4.1 | 小王子源 | 151.0 MB |
+| 177 | [游戏] 西部大逃亡 (2026-11-04) | 1.0.30 | 小王子源 | 226.0 MB |
+| 178 | [游戏] 越野之路 2 (2026-11-04) | 1.3.2 | 小王子源 | 857.0 MB |
+| 179 | [游戏] 足坛超级巨星 (2026-11-04) | 1.4.20 | 小王子源 | 59.9 MB |
+| 180 | [游戏] 足球超级英雄 (2026-11-04) | 0.42 | 小王子源 | 205.0 MB |
+| 181 | [游戏] 过关斩将2 (2026-10-30) | 1.0.0 | 朱志强（小小，原作） · ZRH（iOS 适配） | 11.2 MB |
+| 182 | [游戏] 黎明之刃：RPG地牢猎人 (2026-11-04) | 1.0 | 小王子源 | 429.0 MB |
+| 183 | [网络工具] BloonsTD6 (2026-05-05) | 54.3 | AppTesters | 71.2 MB |
 
-## 影音（373 个）
+## 影音（377 个）
 
 | # | 应用名 | 版本 | 开发者 | 大小 |
 |---|--------|------|--------|------|
@@ -2960,372 +2962,376 @@
 | 7 | [其他] GuoDuo (2026-12-21) | 2.0 | 81199000 | 14.9 MB |
 | 8 | [其他] Hackers (2026-12-02) | 5.6.4 | Weiran Zhang | 10.9 MB |
 | 9 | [其他] HGhubX (2026-12-23) | 3.9.3 | zxsos | 7.8 MB |
-| 10 | [其他] Jellume (2026-12-23) | 1.30.3 | Altria | 20.9 MB |
+| 10 | [其他] Jellume (2026-12-24) | 1.30.4 | Altria | 20.9 MB |
 | 11 | [其他] LiLite (2026-12-16) | 1.0.80 | liuliuya2333 | 38.3 MB |
 | 12 | [其他] MeloX (2026-12-12) | 1.6.1 | youshen2 | 33.0 MB |
 | 13 | [其他] MoviePilot (2026-12-22) | 2.1.5 | jxxghp | 29.6 MB |
 | 14 | [其他] MoviePilotLite (2026-12-04) | 1.3.3 | singleton-altman | 36.0 MB |
-| 15 | [其他] MyDouyin (2026-12-23) | 0.4.13 | margbug01 | 16.9 MB |
+| 15 | [其他] MyDouyin (2026-12-24) | 0.4.14 | margbug01 | 17.0 MB |
 | 16 | [其他] Nuvio (2026-11-21) | 1.0.1 | NuvioMedia | 66.7 MB |
 | 17 | [其他] Pikapika (2026-12-19) | 1.8.32 | ComicSparks | 21.2 MB |
-| 18 | [其他] PiliNara (2026-12-09) | 2.2.1 | Starfallan | 25.5 MB |
+| 18 | [其他] PiliNara (2026-12-24) | 2.2.2 | Starfallan | 25.6 MB |
 | 19 | [其他] PixAP (2026-12-22) | 3.0.0 | Duke486 | 17.5 MB |
 | 20 | [其他] Shirox (2026-10-08) | 1.0.6 | xibrox | 26.1 MB |
 | 21 | [其他] Spotube (2026-12-08) | 6.2.0 | team-spotube | 45.5 MB |
-| 22 | [其他] ZFeed (2026-12-16) | 0.0.5 | mcxen | 15.6 MB |
-| 23 | [其他] 红果独立版 (2026-12-16) | 0.2.2 | OOIUa | 4.3 MB |
-| 24 | [影音] 2345影视_1.0.1 (2024-05-31) | 1.0.1 | 情海网盘 | 44.5 MB |
-| 25 | [影音] 3Speak.tv - Acela (2022-12-08) | 1.0.3 | sagarkothari88 | 837.6 KB |
-| 26 | [影音] AerioTV (2026-11-16) | 1.8.45 | jonzey231 | 23.8 MB |
-| 27 | [影音] AlohaMusic (2026-12-22) | 1.26.1222 | iSkyJIE | 15.8 MB |
-| 28 | [影音] amperfy (2020-03-19) | 0.3.2 | BLeeEZ | 17.4 MB |
-| 29 | [影音] animeko (2026-12-23) | 6.5.0 | open-ani | 46.2 MB |
-| 30 | [影音] Aplayer_5.1_Alook播放器 (2023-12-25) | 5.1.0 | 情海网盘 | 23.1 MB |
-| 31 | [影音] AppRhyme播放器_1.0.3 (2024-07-03) | 1.0.3 | 情海网盘 | 20.3 MB |
-| 32 | [影音] Apps2Samsung (2026-11-19) | 3.3.3 | Apps2Samsung | 43.5 MB |
-| 33 | [影音] APTV 1.2.10解锁Pro (2024-02-19) | 1.2.10 | 情海网盘 | 42.8 MB |
-| 34 | [影音] APTV Pro (2024-02-03) | 1.0.0 | 情海网盘 | 38.6 MB |
-| 35 | [影音] APTV1.2.11 解锁 Pro 修复自签可用 (2024-01-05) | 1.2.11 | 情海网盘 | 43.0 MB |
-| 36 | [影音] APTV_1.0.11 (2024-03-02) | 1.0.11 | 情海网盘 | 20.6 MB |
-| 37 | [影音] APTV_1.0.7 (2024-03-02) | 1.0.7 | 情海网盘 | 21.6 MB |
-| 38 | [影音] APTV_1.2.10 pro (2024-03-02) | 1.2.10 | 情海网盘 | 43.6 MB |
-| 39 | [影音] APTV_1.2.12_破解版 (2024-04-13) | 1.2.12 | 情海网盘 | 44.7 MB |
-| 40 | [影音] ATV-Bilibili-demo (2026-12-21) | 1.0 | yichengchen | 4.4 MB |
-| 41 | [影音] Bangumi (2026-12-02) | 8.42.4 | czy0729 | 28.8 MB |
-| 42 | [影音] BBPlayer-iOS (2026-12-10) | 1.3.3 | dusttrustrs | 32.1 MB |
-| 43 | [影音] Beans Music (2026-09-06) | 1.6.6 | XIaodou0416 | 8.4 MB |
-| 44 | [影音] BiliArknights-IPA-Patcher (2026-12-20) | 2.0.2 | MiohalationM | 6.0 MB |
-| 45 | [影音] BiliBiliMApp (2026-11-19) | 3.2.0 | TouchFriend | 270.7 MB |
-| 46 | [影音] bilimusic (2026-12-20) | 1.12.2 | NaivG | 24.7 MB |
-| 47 | [影音] BiliMusic-Desktop (2026-12-23) | 0.6.4 | licpp | 13.5 MB |
-| 48 | [影音] blazify-ios (2026-12-13) | 0.6.0 | rajendra7169 | 8.2 MB |
-| 49 | [影音] ByeTunes (2026-12-07) | 3.0 | EduAlexxis | 15.7 MB |
-| 50 | [影音] Cmby (2026-11-30) | 0.7.0 | CeRu-007 | 44.4 MB |
-| 51 | [影音] Corew (2026-12-11) | 0.2.1 | raxwqx | 713.2 KB |
-| 52 | [影音] Cosmos-Music-Player (2026-12-20) | 1.3.2 | clquwu | 8.2 MB |
-| 53 | [影音] debrify (2026-11-24) | 0.11.3 | varunsalian | 60.2 MB |
-| 54 | [影音] DouTV (2026-12-15) | 0.4.24 | s949492225 | 3.9 MB |
-| 55 | [影音] Enji (2026-12-22) | 0.7.4 | MCDFsteve | 8.3 MB |
-| 56 | [影音] ExPiliPlus (2026-12-06) | 1.0.3 | sanshanhyo | 30.7 MB |
-| 57 | [影音] FL Studio Mobile_4.4.5_音频音乐剪辑 (2023-12-15) | 4.4.5 | 情海网盘 | 225.7 MB |
-| 58 | [影音] flow-music (2026-12-10) | 0.7.0 | 906351854 | 1.1 MB |
-| 59 | [影音] FocuBili (2026-12-03) | 1.9.1 | L1Xu4n | 21.0 MB |
-| 60 | [影音] fon (2026-12-24) | 1.0 | esasabiyatov-afk | 1.4 MB |
-| 61 | [影音] go-music-dl (2026-12-23) | 1.1.12 | guohuiyuan | 15.0 MB |
-| 62 | [影音] GSE IPTV (2024-03-01) | 1.0.0 | 情海网盘 | 45.7 MB |
-| 63 | [影音] Han1mePlus (2026-12-06) | 1.2.7 | 1wc10086 | 19.1 MB |
-| 64 | [影音] Harbor-iOS (2026-12-19) | 1.5.0 | dynnx | 38.4 MB |
-| 65 | [影音] heybox-ios (2026-12-24) | 0.16.5 | dzt4y8b8mm-rgb | 1.9 MB |
-| 66 | [影音] Infuse Pro播放器_7.4.4 (2023-12-26) | 7.4.4 | 情海网盘 | 42.0 MB |
-| 67 | [影音] Infuse-7.4.5-ios最好用播放器 (2023-12-14) | 7.4.5 | 情海网盘 | 38.5 MB |
-| 68 | [影音] iPlay5 (2026-11-27) | 0.14.6 | reefbarman | 5.8 MB |
-| 69 | [影音] iPlay_1.0_小点播放器 (2023-12-20) | 1.0.0 | 情海网盘 | 38.3 MB |
-| 70 | [影音] i短剧 (2026-12-23) | 1.0.38 | my-name-is-alan | 53.2 MB |
-| 71 | [影音] jellyfin-ios (2020-05-01) | 1.1.0 | jellyfin | 186.3 MB |
-| 72 | [影音] kgka_music_thirdparty (2026-12-14) | 3.22.5 | huanbuer2-svg | 12.7 MB |
-| 73 | [影音] KikoFlu (2026-08-30) | 3.8.2 | pa-jesusf | 12.8 MB |
-| 74 | [影音] Lily-ios (2026-12-22) | 1.1.0 | Visxoz | 14.4 MB |
-| 75 | [影音] Listen1 纯净听歌 内置四大平台音乐资源 (2024-01-08) | 1.0.0 | 情海网盘 | 5.1 MB |
-| 76 | [影音] LIVI (2026-12-10) | 10.8.0 | f-io | 38.8 MB |
-| 77 | [影音] localwave (2026-11-05) | 1.0.0 | olegpustovit | 99.0 MB |
-| 78 | [影音] LyricFlow (2026-12-23) | 17.59 | nununununununununununununu | 14.5 MB |
-| 79 | [影音] MarcoMovie (2026-12-20) | 0.8.20 | Pilipala9919 | 63.1 MB |
-| 80 | [影音] MBHaxe (2026-11-26) | 1.4.2 | RandomityGuy | 58.7 MB |
-| 81 | [影音] MediaBloom-iOS (2026-12-22) | 2.4.2 | AdriFOG | 54.1 MB |
-| 82 | [影音] Melomi (2026-11-14) | 1.3.0 | 小王子源 | 24.7 MB |
-| 83 | [影音] meow (2026-12-21) | 1.6.7 | upchr | 104.9 MB |
-| 84 | [影音] Metrolist (2026-12-24) | 1.0 | MetrolistGroup | 40.9 MB |
-| 85 | [影音] Monolith (2026-11-22) | 1.5.3 | naveed-gung | 10.7 MB |
-| 86 | [影音] Moonfin-Core (2026-12-17) | 3.2.0 | Moonfin-Client | 69.8 MB |
-| 87 | [影音] MoviePilot-App (2026-12-22) | 2.1.5 | jxxghp | 29.6 MB |
-| 88 | [影音] navigator (2026-12-21) | 0.3.1 | AyaanZaveri | 33.1 MB |
-| 89 | [影音] NeoBili (2026-12-20) | 1.4.1 | Fab1e2000 | 63.6 MB |
-| 90 | [影音] NipaPlay-Reload (2026-12-10) | 2.0.0 | AimesSoft | 60.4 MB |
-| 91 | [影音] nPlayer Plus_3.12.17_媒体播放器 (2023-12-20) | 3.12.17 | 情海网盘 | 67.1 MB |
-| 92 | [影音] OmoFun_1.0.3_动漫神器 (2023-12-19) | 1.0.3 | 情海网盘 | 79.4 MB |
-| 93 | [影音] onda (2026-12-23) | 1.53.0 | Foglio24 | 47.0 MB |
-| 94 | [影音] OnsideTV (2026-02-03) | 2.3 | mongoosemonke504 | 3.1 MB |
-| 95 | [影音] OpalPlayer (2026-12-06) | 0.9.10 | OpalPlayer | 23.6 MB |
-| 96 | [影音] open-apex-drama (2026-12-23) | 1.10.3 | Sxuan-Coder | 20.9 MB |
-| 97 | [影音] Palladium (2026-12-08) | 1.5.2 | tfourj | 42.1 MB |
-| 98 | [影音] PhotoToFolder (2026-12-16) | 3.21.0 | zhu101111 | 14.7 MB |
-| 99 | [影音] pier-apple-tv (2026-12-19) | 1.5.0 | dynnx | 38.1 MB |
-| 100 | [影音] pier-ios (2026-12-19) | 1.5.0 | dynnx | 38.4 MB |
-| 101 | [影音] PiliPod (2026-12-15) | 0.4.1 | BPTPW | 8.5 MB |
-| 102 | [影音] Plozz (2026-12-23) | 1.0 | brandomoore | 81.9 MB |
-| 103 | [影音] PPTV聚力 (2024-01-06) | 1.0.0 | 情海网盘 | 74.3 MB |
-| 104 | [影音] PTV_9.9.9无限制订阅版 (2024-01-06) | 9.9.9 | 情海网盘 | 20.9 MB |
-| 105 | [影音] QQ音乐_11.5.5+去广告 (2024-02-01) | 11.5.5 | 情海网盘 | 237.1 MB |
-| 106 | [影音] QQ音乐_12.7.0_去广告 (2024-01-06) | 12.7.0 | 情海网盘 | 208.0 MB |
-| 107 | [影音] QQ音乐_解锁音质 (2026-11-21) | 20.4.0 | 小王子源 | 558.0 MB |
-| 108 | [影音] QQ音乐破解9.9.5版本 (2024-01-06) | 9.9.5 | 情海网盘 | 83.7 MB |
-| 109 | [影音] Record Maker_2.0.1_套壳视频 (2024-11-24) | 2.0.1 | 情海网盘 | 107.4 MB |
-| 110 | [影音] rewind (2026-12-16) | 1.4.0 | sqmrak | 6.8 MB |
-| 111 | [影音] rush_hour_ios_android (2026-11-10) | 2.2.2 | ekomlenovic | 18.2 MB |
-| 112 | [影音] shiyin-music (2026-12-22) | 3.1.3 | bamboostrip | 17.8 MB |
-| 113 | [影音] Simple Live_1.4.5_直播聚合-1 (2023-12-18) | 1.4.5 | 情海网盘 | 17.2 MB |
-| 114 | [影音] Smart IPTV_5.3 (2024-03-01) | 5.3.0 | 情海网盘 | 33.8 MB |
-| 115 | [影音] songloft-player-flutter (2026-12-21) | 1.0 | songloft-org | 30.2 MB |
-| 116 | [影音] Sonicove (2026-11-27) | 1.7.49 | xuni-xiaoyu | 9.7 MB |
-| 117 | [影音] Spool (2026-12-19) | 1.9.0 | emoonadev | 3.9 MB |
-| 118 | [影音] strmify (2026-12-07) | 1.21.0 | vjdev1212 | 30.6 MB |
-| 119 | [影音] Swiftfin (2022-01-20) | 70 | jellyfin | 23.0 MB |
-| 120 | [影音] SwiftPili (2026-12-22) | 1.0 | haikiseven | 67.6 MB |
-| 121 | [影音] syncplay-mobile (2026-12-17) | 0.28.0 | yuroyami | 88.8 MB |
-| 122 | [影音] TiPss_3.0.0_国际版短视频 (2024-05-08) | 3.0.0 | 情海网盘 | 31.6 MB |
-| 123 | [影音] TrollAgent (2026-11-05) | 1.0 | zrrt | 139.2 MB |
-| 124 | [影音] tubehaus (2026-12-20) | 3.0.1 | biolend83 | 25.1 MB |
-| 125 | [影音] uz影视_1.6.32_配置码1111 (2024-12-05) | 1.6.32 | 情海网盘 | 25.2 MB |
-| 126 | [影音] Video star vip (2024-03-01) | 1.0.0 | 情海网盘 | 154.5 MB |
-| 127 | [影音] Videoleap_2.20.1_破解版 (2023-12-25) | 2.20.1 | 情海网盘 | 320.4 MB |
-| 128 | [影音] Videoleap_破解版1.23.1 (2023-12-18) | 1.23.1 | 情海网盘 | 187.8 MB |
-| 129 | [影音] VidGrab (2026-10-13) | 1.3.6 | iamjhe08 | 29.8 MB |
-| 130 | [影音] VlogNow_视频剪辑 (2023-12-15) | 1.0.0 | 情海网盘 | 210.8 MB |
-| 131 | [影音] xplayer (2026-11-21) | 2.7.0 | TNT-Likely | 20.5 MB |
-| 132 | [影音] YouTube Music 5.46.2 (2024-03-01) | 5.46.2 | 情海网盘 | 58.0 MB |
-| 133 | [影音] YouTube Music 5.46.2_增强 (2024-03-02) | 5.46.2 | 情海网盘 | 61.1 MB |
-| 134 | [影音] YouTube Music 6.25.2 (2024-03-02) | 6.25.2 | 情海网盘 | 60.3 MB |
-| 135 | [影音] YouTube Music 6.26.3 (2024-03-02) | 6.26.3 | 情海网盘 | 65.7 MB |
-| 136 | [影音] YouTube Music Pro_6.31.2_增强 (2023-12-26) | 6.31.2 | 情海网盘 | 64.6 MB |
-| 137 | [影音] YouTube Music6.33.3解锁会员 (2024-01-04) | 6.33.3 | 情海网盘 | 66.6 MB |
-| 138 | [影音] YouTube Music6.37.1解锁会员 (2024-02-24) | 6.37.1 | 情海网盘 | 77.3 MB |
-| 139 | [影音] YouTube Music6.39.4解锁会员 (2024-02-19) | 6.39.4 | 情海网盘 | 78.7 MB |
-| 140 | [影音] YouTube Music_5.55.1 (2024-02-08) | 5.55.1 | 情海网盘 | 60.3 MB |
-| 141 | [影音] YouTube Music_6.19.2 (2024-02-03) | 6.19.2 | 情海网盘 | 66.6 MB |
-| 142 | [影音] YouTube Music_6.33.3 (2024-01-08) | 6.33.3 | 情海网盘 | 72.8 MB |
-| 143 | [影音] YouTube Music_6.44.2 (2024-03-21) | 6.44.2 | 情海网盘 | 72.4 MB |
-| 144 | [影音] YouTube Music_6.44.3 (2024-03-30) | 6.44.3 | 情海网盘 | 89.3 MB |
-| 145 | [影音] YouTube Music_6.45.4_旗舰版 (2024-03-30) | 6.45.4 | 情海网盘 | 77.6 MB |
-| 146 | [影音] Youtubemusic_6.01.2 (2024-02-08) | 6.01.2 | 情海网盘 | 56.2 MB |
-| 147 | [影音] ytkace (2026-12-22) | 1.3.1 | itzzace | 140.1 MB |
-| 148 | [影音] YunX-Z-Downloader (2026-12-11) | 2.1.2 | gzdx0615-cmd | 9.9 MB |
-| 149 | [影音] ZettaStreamIOS (2026-11-05) | 1.1.0 | Stiven-Gjekaj | 26.3 MB |
-| 150 | [影音] 万能播放器_1.3.10 (2023-12-24) | 1.3.10 | 情海网盘 | 18.9 MB |
-| 151 | [影音] 三号动漫_1.1.2 (2024-04-06) | 1.1.2 | 情海网盘 | 43.3 MB |
-| 152 | [影音] 人人视频 (2025-04-18) | 1.2 | 小王子源 | 30.0 MB |
-| 153 | [影音] 动漫之家 (2024-03-01) | 1.0.0 | 情海网盘 | 76.4 MB |
-| 154 | [影音] 动漫之家_2.0.7 (2024-03-02) | 2.0.7 | 情海网盘 | 77.3 MB |
-| 155 | [影音] 动漫之家X_2.0.7 (2023-12-26) | 2.0.7 | 情海网盘 | 76.4 MB |
-| 156 | [影音] 哔哩哔哩7.5.0-可缓存视频导出视频 去广告 (2024-01-07) | 7.5.0 | 情海网盘 | 135.2 MB |
-| 157 | [影音] 嘶哩嘶哩_2.8.8_动漫无广告 (2023-12-15) | 2.8.8 | 情海网盘 | 43.8 MB |
-| 158 | [影音] 多多影视 (2024-07-04) | 1.0.0 | 情海网盘 | 31.1 MB |
-| 159 | [影音] 大师兄影视_3.5.0变身-联系我们 输入666 提交即可 (2024-03-11) | 3.5.0 | 情海网盘 | 37.3 MB |
-| 160 | [影音] 大师兄影视_3.6.5变身-666 (2024-05-23) | 3.6.5 | 情海网盘 | 33.5 MB |
-| 161 | [影音] 大师兄影身 (2026-03-28) | 5.2.0 | 小王子源 | 34.0 MB |
-| 162 | [影音] 央视频_2.8.7 (2024-02-04) | 2.8.7 | 情海网盘 | 43.7 MB |
-| 163 | [影音] 套路视频社交_6.8.0 (2023-12-26) | 6.8.0 | 情海网盘 | 140.1 MB |
-| 164 | [影音] 奶牛视频_1.0_解锁付费视频 (2024-01-06) | 1.0.0 | 情海网盘 | 20.0 MB |
-| 165 | [影音] 小点播放器 (2023-12-14) | 1.0.0 | 情海网盘 | 6.3 MB |
-| 166 | [影音] 小蓝视频1.0.0（破解会员） (2024-02-19) | 1.0.0 | 情海网盘 | 75.3 MB |
-| 167 | [影音] 开心追剧_1.2.0 (2024-01-05) | 1.2.0 | 情海网盘 | 30.0 MB |
-| 168 | [影音] 影视猫_1.1.4_空壳 (2024-12-05) | 1.1.4 | 情海网盘 | 35.8 MB |
-| 169 | [影音] 影视视频_1.2.7 (2024-08-22) | 1.2.7 | 情海网盘 | 9.3 MB |
-| 170 | [影音] 快手直播伴侣_4.5.20 (2024-01-06) | 4.5.20 | 情海网盘 | 63.7 MB |
-| 171 | [影音] 搜狐视频-5.6.0.1 (2024-01-06) | 5.6.0 | 情海网盘 | 32.8 MB |
-| 172 | [影音] 新泡泡影视_变身 123456 (2024-01-05) | 1.0.0 | 情海网盘 | 20.0 MB |
-| 173 | [影音] 早晨的露水_1.2_影视 (2024-11-24) | 1.2.0 | 情海网盘 | 13.3 MB |
-| 174 | [影音] 最右5.11.1去广告无水印视频 (2024-01-06) | 5.11.1 | 情海网盘 | 87.8 MB |
-| 175 | [影音] 李白浏览器_1.3_支持网页视频下载 (2024-06-11) | 1.3.0 | 情海网盘 | 19.0 MB |
-| 176 | [影音] 橘子影视 (2026-08-26) | 6.2.0 | 小王子源 | 35.0 MB |
-| 177 | [影音] 次元城动漫_3.2.3 (2024-03-01) | 3.2.3 | 情海网盘 | 24.1 MB |
-| 178 | [影音] 比赛直播 (2024-01-06) | 1.0.0 | 情海网盘 | 60.2 MB |
-| 179 | [影音] 水仙直播_5.0.2 (2024-01-08) | 5.0.2 | 情海网盘 | 53.4 MB |
-| 180 | [影音] 油管音乐 (2024-03-01) | 1.0.0 | 情海网盘 | 80.7 MB |
-| 181 | [影音] 泡泡影视_打开应用-问题反馈-输入泡泡666 (2024-01-30) | 1.0.0 | 情海网盘 | 29.7 MB |
-| 182 | [影音] 泡泡视频 (2023-12-14) | 1.0.0 | 情海网盘 | 31.8 MB |
-| 183 | [影音] 泡泡视频_1.0.1 (2024-01-08) | 1.0.1 | 情海网盘 | 18.3 MB |
-| 184 | [影音] 波点音乐_1.3.5_广告加速 (2024-07-16) | 1.3.5 | 情海网盘 | 50.1 MB |
-| 185 | [影音] 波点音乐_3.0.1砸壳(新人送三个月会员) (2024-01-04) | 3.0.1 | 情海网盘 | 111.7 MB |
-| 186 | [影音] 波点音乐_4.1.3 (2024-05-14) | 4.1.3 | 情海网盘 | 143.4 MB |
-| 187 | [影音] 波点音乐_4.3.1_广告加速 (2024-07-16) | 4.3.1 | 情海网盘 | 136.9 MB |
-| 188 | [影音] 爱影视_8.9.1 (2024-07-04) | 8.9.1 | 情海网盘 | 50.7 MB |
-| 189 | [影音] 猫影视_1.1.2 (2024-07-03) | 1.1.2 | 情海网盘 | 21.0 MB |
-| 190 | [影音] 电影猎手 (2024-12-05) | 1.0.0 | 情海网盘 | 16.4 MB |
-| 191 | [影音] 电视直播-可看电视可投屏 (2024-01-06) | 1.0.0 | 情海网盘 | 21.9 MB |
-| 192 | [影音] 番茄畅听 (2025-06-18) | 5.92 | 小王子源 | 193.0 MB |
-| 193 | [影音] 番茄畅听音乐版_5.1.9 (2024-05-14) | 5.1.9 | 情海网盘 | 42.2 MB |
-| 194 | [影音] 稀饭动漫_2.5.0 (2024-03-01) | 2.5.0 | 情海网盘 | 44.9 MB |
-| 195 | [影音] 红果短剧 (2025-01-26) | 6.5.7 | 小王子源 | 0 B |
-| 196 | [影音] 红果短剧_6.1.1 (2024-01-19) | 6.1.1 | 情海网盘 | 107.9 MB |
-| 197 | [影音] 红果短剧_广告加速 (2023-12-15) | 1.0.0 | 情海网盘 | 100.3 MB |
-| 198 | [影音] 聚合直播 (2023-12-14) | 1.0.0 | 情海网盘 | 17.2 MB |
-| 199 | [影音] 胖胖影视_1.0.0 (2024-05-23) | 1.0.0 | 情海网盘 | 40.1 MB |
-| 200 | [影音] 腾讯视频8.10.05去广告 (2024-01-04) | 8.10.05 | 情海网盘 | 204.6 MB |
-| 201 | [影音] 腾讯视频8.10.10去广告 (2024-07-04) | 8.10.10 | 情海网盘 | 207.3 MB |
-| 202 | [影音] 腾讯视频8.10.25去广告 (2024-02-21) | 8.10.25 | 情海网盘 | 19.6 MB |
-| 203 | [影音] 腾讯视频8.7.40全权限去广告 (2024-01-28) | 8.7.40 | 情海网盘 | 180.5 MB |
-| 204 | [影音] 腾讯视频8.9.56去广告 (2023-12-14) | 8.9.56 | 情海网盘 | 202.8 MB |
-| 205 | [影音] 腾讯视频8.9.95去广告 (2023-12-20) | 8.9.95 | 情海网盘 | 203.7 MB |
-| 206 | [影音] 腾讯视频_8.10.55_去广告 (2024-03-29) | 8.10.55 | 情海网盘 | 217.6 MB |
-| 207 | [影音] 腾讯视频净化版_8.10.10 (2024-01-15) | 8.10.10 | 情海网盘 | 209.5 MB |
-| 208 | [影音] 芒果TV净化版_8.0.1 (2024-01-15) | 8.0.1 | 情海网盘 | 134.1 MB |
-| 209 | [影音] 芝麻影视_1.0.7_去广告 (2024-11-24) | 1.0.7 | 情海网盘 | 32.5 MB |
-| 210 | [影音] 荐片播放器 (2024-01-06) | 1.0.0 | 情海网盘 | 34.6 MB |
-| 211 | [影音] 荟聚动漫 (2024-02-19) | 1.0.0 | 情海网盘 | 77.4 MB |
-| 212 | [影音] 荟聚动漫NoAds (2023-12-26) | 1.0.0 | 情海网盘 | 77.4 MB |
-| 213 | [影音] 虎牙直播_10.9.0 (2024-01-06) | 10.9.0 | 情海网盘 | 137.0 MB |
-| 214 | [影音] 虎牙直播_砸壳11.11.0 (2024-01-11) | 11.11.0 | 情海网盘 | 167.5 MB |
-| 215 | [影音] 虚拟视频➕伪装计算机多功能插件 (2026-07-22) | 1 | 酷卡源 | 1.0 MB |
-| 216 | [影音] 西瓜视频净化版_8.1.8 (2024-01-15) | 8.1.8 | 情海网盘 | 164.7 MB |
-| 217 | [影音] 视频专业版_5.5.1 (2024-01-03) | 5.5.1 | 情海网盘 | 70.3 MB |
-| 218 | [影音] 视频无水印解析_1.0 (2024-01-06) | 1.0.0 | 情海网盘 | 114.5 KB |
-| 219 | [影音] 视频水印宝_2.7.8 (2023-12-19) | 2.7.8 | 情海网盘 | 27.3 MB |
-| 220 | [影音] 视频盒子 (2024-03-26) | 1.0.0 | 情海网盘 | 12.9 MB |
-| 221 | [影音] 视频解压工具 (2023-12-26) | 1.0.0 | 情海网盘 | 5.5 MB |
-| 222 | [影音] 视频转换器 (2023-12-14) | 1.0.0 | 情海网盘 | 15.4 MB |
-| 223 | [影音] 视频配音_1.2.0 (2024-01-06) | 1.2.0 | 情海网盘 | 12.8 MB |
-| 224 | [影音] 起点读书_5.9.268_去广告视频加速 (2024-01-05) | 5.9.268 | 情海网盘 | 113.0 MB |
-| 225 | [影音] 趣听音乐 (2023-12-14) | 1.0.0 | 情海网盘 | 13.6 MB |
-| 226 | [影音] 趣听音乐1.1.4 (2024-02-03) | 1.1.4 | 情海网盘 | 13.7 MB |
-| 227 | [影音] 趣听音乐_1.0.9 (2024-01-06) | 1.0.9 | 情海网盘 | 26.4 MB |
-| 228 | [影音] 趣听音乐_1.1.1_破解版 (2024-02-04) | 1.1.1 | 情海网盘 | 26.6 MB |
-| 229 | [影音] 趣听音乐_9.9.0砸壳 (2024-02-03) | 9.9.0 | 情海网盘 | 26.2 MB |
-| 230 | [影音] 追剧日历_1.5.0 (2024-12-05) | 1.5.0 | 情海网盘 | 19.0 MB |
-| 231 | [影音] 追剧猫_3.2.0_紧急更新 (2024-12-05) | 3.2.0 | 情海网盘 | 44.7 MB |
-| 232 | [影音] 酷我音乐纯净版_1.0.2 (2024-06-06) | 1.0.2 | 情海网盘 | 56.3 MB |
-| 233 | [影音] 酷狗音乐-12.1.4_砸壳 (2024-01-23) | 12.1.4 | 情海网盘 | 207.6 MB |
-| 234 | [影音] 酷狗音乐_12.2.6 (2024-05-14) | 12.2.6 | 情海网盘 | 202.2 MB |
-| 235 | [影音] 酷狗音乐_12.5.0 (2024-10-24) | 12.5.0 | 情海网盘 | 213.3 MB |
-| 236 | [影音] 铃声大师_1.5 (2023-12-14) | 1.5.0 | 情海网盘 | 45.6 MB |
-| 237 | [影音] 银杏视频（去广告） (2023-12-26) | 1.0.0 | 情海网盘 | 11.5 MB |
-| 238 | [影音] 韩剧Tv (2026-09-22) | 1.3.10 | 小王子源 | 45.0 MB |
-| 239 | [影音] 麦咭TV_4.2.12 (2024-01-06) | 4.2.12 | 情海网盘 | 103.8 MB |
-| 240 | [影音] 麻画影视_1.0.3 (2024-10-24) | 1.0.3 | 情海网盘 | 31.6 MB |
-| 241 | [摄影修图] Wallcraft壁纸v2.8_解锁Pro (2023-12-26) | 2.8.0 | 情海网盘 | 15.0 MB |
-| 242 | [摄影修图] WallpaperSetter 1.0.1壁纸设置器 (2024-01-05) | 1.0.1 | 情海网盘 | 143.6 KB |
-| 243 | [摄影修图] 元气壁纸_1.0.4 (2024-05-27) | 1.0.4 | 情海网盘 | 10.9 MB |
-| 244 | [摄影修图] 克拉壁纸_7.2.6 (2024-01-28) | 7.2.6 | 情海网盘 | 19.8 MB |
-| 245 | [摄影修图] 克拉壁纸_7.5.4 (2023-12-26) | 7.5.4 | 情海网盘 | 44.4 MB |
-| 246 | [摄影修图] 克拉壁纸_7.5.5_破解版 (2024-03-30) | 7.5.5 | 情海网盘 | 48.4 MB |
-| 247 | [摄影修图] 克拉壁纸破解vip (2024-01-06) | 1.0.0 | 情海网盘 | 19.8 MB |
-| 248 | [摄影修图] 动态壁纸_1.9.4 (2024-01-06) | 1.9.4 | 情海网盘 | 26.4 MB |
-| 249 | [摄影修图] 壁纸_4.5.5 (2024-03-01) | 4.5.5 | 情海网盘 | 9.2 MB |
-| 250 | [摄影修图] 壁纸制作_1.5.2 (2024-03-01) | 1.5.2 | 情海网盘 | 25.2 MB |
-| 251 | [摄影修图] 我的Live壁纸2.41.0版(完全解锁) (2024-01-03) | 2.41.0 | 情海网盘 | 121.5 MB |
-| 252 | [摄影修图] 最美壁纸_4.4.2 (2024-02-03) | 4.4.2 | 情海网盘 | 52.7 MB |
-| 253 | [摄影修图] 最美壁纸_4.4.2_破解版 (2023-12-26) | 4.4.2 | 情海网盘 | 56.9 MB |
-| 254 | [摄影修图] 最美壁纸_5.0.5 (2024-03-01) | 5.0.5 | 情海网盘 | 46.8 MB |
-| 255 | [摄影修图] 熊猫动态壁纸_1.4.7_ (2023-12-14) | 1.4.7 | 情海网盘 | 30.3 MB |
-| 256 | [摄影修图] 精灵壁纸_1.5.0 (2024-02-04) | 1.5.0 | 情海网盘 | 10.2 MB |
-| 257 | [摄影修图] 纸塘壁纸_1.6.0_修改版 (2023-12-26) | 1.6.0 | 情海网盘 | 9.5 MB |
-| 258 | [摄影修图] 纸糖壁纸破解 (2023-12-26) | 1.0.0 | 情海网盘 | 8.8 MB |
-| 259 | [摄影修图] 薄荷壁纸_1.8.98_解锁会员 (2024-11-28) | 1.8.98 | 情海网盘 | 179.3 MB |
-| 260 | [游戏] 星球视频_1.3.4 (2024-05-18) | 1.3.4 | 情海网盘 | 19.0 MB |
-| 261 | [游戏] 星球视频_9.9.9 (2024-02-03) | 9.9.9 | 情海网盘 | 23.3 MB |
-| 262 | [游戏] 江湖小说_1.8.9 (2024-01-28) | 1.8.9 | 情海网盘 | 37.7 MB |
-| 263 | [阅读] absorb (2026-12-23) | 1.16.0 | pounat | 48.5 MB |
-| 264 | [阅读] AniPad (2026-12-23) | 1.2.1 | er1nz | 107.4 MB |
-| 265 | [阅读] Asabunko (2026-10-24) | 3.0.0 | Stiven-Gjekaj | 5.8 MB |
-| 266 | [阅读] Bakabase (2026-12-21) | 2.5.0 | anobaka | 14.4 MB |
-| 267 | [阅读] BeeCount (2026-11-14) | 4.0.0 | TNT-Likely | 38.3 MB |
-| 268 | [阅读] DComicReborn (2026-11-22) | 2.5.16 | hanerx | 16.8 MB |
-| 269 | [阅读] EasyCopy (2026-11-15) | 2.9.0 | huangusaki | 12.8 MB |
-| 270 | [阅读] EirenYu (2026-12-12) | 2.0.0 | Brainer-00 | 14.8 MB |
-| 271 | [阅读] Fushi (2026-12-24) | 3.4.2 | hajisensai | 105.5 MB |
-| 272 | [阅读] haka_comic (2026-12-07) | 1.2.9 | raoxwup | 12.2 MB |
-| 273 | [阅读] jasmine (2023-11-01) | 1.5.5 | ComicSparks | 17.2 MB |
-| 274 | [阅读] Jerreader (2026-12-22) | 3.0.0 | WZR0821 | 40.1 MB |
-| 275 | [阅读] jmcomic-app (2026-12-24) | 2.4 | denia-dev | 3.4 MB |
-| 276 | [阅读] kmreader (2026-02-19) | 3.5 | kmworks | 13.9 MB |
-| 277 | [阅读] LANreader (2026-12-24) | 3.11.10 | Doraemoe | 11.9 MB |
-| 278 | [阅读] LiteTale (2026-12-20) | 1.3.2 | metaMMY07 | 38.1 MB |
-| 279 | [阅读] mangayomi (2026-11-20) | 0.9.97 | kodjodevf | 112.0 MB |
-| 280 | [阅读] novelai-image-desktop (2026-12-23) | 3.4.5 | 2786886095 | 88.4 MB |
-| 281 | [阅读] novelia-swift (2026-12-11) | 1.7.1 | Guanine000 | 14.6 MB |
-| 282 | [阅读] paper-comic-reader (2026-12-04) | 1.4.6 | Wiredframe | 6.3 MB |
-| 283 | [阅读] PicaX (2026-12-18) | 1.4.2 | youshen2 | 23.9 MB |
-| 284 | [阅读] PiPixiv (2026-12-20) | 2.9.2 | darriousliu | 23.6 MB |
-| 285 | [阅读] scancore (2026-12-23) | 4.0.0 | medium-gh | 35.1 MB |
-| 286 | [阅读] shirayuki (2026-10-22) | 0.0.4 | chitsanfei | 5.2 MB |
-| 287 | [阅读] trollstore-lite-tv (2026-11-25) | 2.1.6 | comicchang | 551.1 KB |
-| 288 | [阅读] wax (2025-02-24) | 1.3.3 | ComicSparks | 14.2 MB |
-| 289 | [阅读] yorin-ios (2026-12-22) | 0.22.31 | yorinapp | 59.9 MB |
-| 290 | [阅读] Yuedu-reader (2026-05-31) | 1.0.4 | CHANG-JUI-LIN | 21.7 MB |
-| 291 | [阅读] zaimanhua (2026-11-17) | 2.6.1 | funkeyyou | 26.3 MB |
-| 292 | [阅读] Zangetsu (2026-11-30) | 2.3.7 | Spyou | 48.1 MB |
-| 293 | [阅读] 一天阅读1.3.6_无广告 (2024-02-03) | 1.3.6 | 情海网盘 | 22.6 MB |
-| 294 | [阅读] 一天阅读_1.3.5 (2024-02-19) | 1.3.5 | 情海网盘 | 23.0 MB |
-| 295 | [阅读] 七猫小说7.6.2 (2024-01-06) | 7.6.2 | 情海网盘 | 41.0 MB |
-| 296 | [阅读] 七猫小说_5.6 (2023-12-14) | 5.6.0 | 情海网盘 | 37.4 MB |
-| 297 | [阅读] 七猫小说_6.20 (2024-03-02) | 6.20.0 | 情海网盘 | 35.2 MB |
-| 298 | [阅读] 七猫小说_6.20_Pro (2024-01-06) | 6.20.0 | 情海网盘 | 36.4 MB |
-| 299 | [阅读] 七猫小说_6.20去除全部广告 (2023-12-15) | 6.20.0 | 情海网盘 | 36.6 MB |
-| 300 | [阅读] 七猫小说_7.32 (2024-01-12) | 7.32.0 | 情海网盘 | 55.3 MB |
-| 301 | [阅读] 七猫小说_破解会员 (2023-12-26) | 1.0.0 | 情海网盘 | 37.9 MB |
-| 302 | [阅读] 七猫小说Pro_7.14 (2024-02-03) | 7.14.0 | 情海网盘 | 42.5 MB |
-| 303 | [阅读] 全民阅读_1.0.7 (2024-01-06) | 1.0.7 | 情海网盘 | 88.5 MB |
-| 304 | [阅读] 卤蛋畅听书 (2024-01-20) | 1.0.0 | 情海网盘 | 15.6 MB |
-| 305 | [阅读] 可达阅读器_2.1.4 (2024-10-06) | 2.1.4 | 情海网盘 | 59.7 MB |
-| 306 | [阅读] 咪咪阅读 (2024-02-19) | 1.0.0 | 情海网盘 | 100.3 MB |
-| 307 | [阅读] 咪咪阅读Crack (2023-12-26) | 1.0.0 | 情海网盘 | 100.3 MB |
-| 308 | [阅读] 喵喵阅读_1.2.2 (2024-01-28) | 1.2.2 | 情海网盘 | 26.2 MB |
-| 309 | [阅读] 夜猫阅读_1.0.0 (2024-02-19) | 1.0.0 | 情海网盘 | 26.6 MB |
-| 310 | [阅读] 小说阅读器_1.9 (2024-01-28) | 1.9.0 | 情海网盘 | 35.6 MB |
-| 311 | [阅读] 得间小说-解锁vip (2024-02-07) | 1.0.0 | 情海网盘 | 46.7 MB |
-| 312 | [阅读] 得间小说_4.9.6 (2023-12-15) | 4.9.6 | 情海网盘 | 47.2 MB |
-| 313 | [阅读] 新语听书_4.2.23 (2024-01-28) | 4.2.23 | 情海网盘 | 72.5 MB |
-| 314 | [阅读] 新语听书_4.2.24 (2024-02-19) | 4.2.24 | 情海网盘 | 71.2 MB |
-| 315 | [阅读] 新语听书_v4.2.23 (2024-01-11) | 4.2.23 | 情海网盘 | 73.0 MB |
-| 316 | [阅读] 星文阅读_1.0 (2024-01-06) | 1.0.0 | 情海网盘 | 10.1 MB |
-| 317 | [阅读] 有妖气漫画 (2024-01-06) | 1.0.0 | 情海网盘 | 51.6 MB |
-| 318 | [阅读] 极简阅读_2.1.0 (2024-02-12) | 2.1.0 | 情海网盘 | 38.6 MB |
-| 319 | [阅读] 氧气听书_5.5.4_解锁VIP章节 (2024-01-06) | 5.5.4 | 情海网盘 | 31.8 MB |
-| 320 | [阅读] 河马阅读器_1.4.8 (2024-02-24) | 1.4.8 | 情海网盘 | 30.7 MB |
-| 321 | [阅读] 淘淘阅读_1.9.9 (2023-12-26) | 1.9.9 | 情海网盘 | 24.8 MB |
-| 322 | [阅读] 淘淘阅读_1.9.9点添加书源-搜索 (2023-12-15) | 1.9.9 | 情海网盘 | 24.8 MB |
-| 323 | [阅读] 淘淘阅读_2.0.0 (2024-01-05) | 2.0.0 | 情海网盘 | 24.8 MB |
-| 324 | [阅读] 源阅读 (2024-02-19) | 1.0.0 | 情海网盘 | 27.2 MB |
-| 325 | [阅读] 源阅读1.5.0 (2024-01-06) | 1.5.0 | 情海网盘 | 29.4 MB |
-| 326 | [阅读] 源阅读_1.4.9 (2024-02-07) | 1.4.9 | 情海网盘 | 29.0 MB |
-| 327 | [阅读] 源阅读_1.5.0 (2024-02-07) | 1.5.0 | 情海网盘 | 29.6 MB |
-| 328 | [阅读] 源阅读_ipa.store (2023-12-26) | 1.0.0 | 情海网盘 | 27.2 MB |
-| 329 | [阅读] 漫画大全_1.05 (2024-02-08) | 1.05.0 | 情海网盘 | 95.3 MB |
-| 330 | [阅读] 漫画脸相机 (2023-12-26) | 1.0.0 | 情海网盘 | 17.9 MB |
-| 331 | [阅读] 电子书阅读器 (2024-01-06) | 1.0.0 | 情海网盘 | 55.3 MB |
-| 332 | [阅读] 番茄小说 破解会员 (2024-01-06) | 1.0.0 | 情海网盘 | 67.7 MB |
-| 333 | [阅读] 番茄小说-破解会员 (2023-12-26) | 1.0.0 | 情海网盘 | 57.8 MB |
-| 334 | [阅读] 番茄小说_5.2.1 (2024-02-07) | 5.2.1 | 情海网盘 | 66.8 MB |
-| 335 | [阅读] 番茄小说_5.3.1VIP (2024-01-06) | 5.3.1 | 情海网盘 | 57.8 MB |
-| 336 | [阅读] 番茄小说_5.3.9 (2024-02-03) | 5.3.9 | 情海网盘 | 62.1 MB |
-| 337 | [阅读] 番茄小说_5.4.1 (2024-02-07) | 5.4.1 | 情海网盘 | 61.0 MB |
-| 338 | [阅读] 番茄小说_5.4.7 (2024-02-03) | 5.4.7 | 情海网盘 | 67.8 MB |
-| 339 | [阅读] 番茄小说_5.4.7-VIP破解版 (2023-12-18) | 5.4.7 | 情海网盘 | 69.9 MB |
-| 340 | [阅读] 番茄小说_5.5.0 (2024-02-07) | 5.5.0 | 情海网盘 | 68.0 MB |
-| 341 | [阅读] 番茄小说_5.5.7_VIP (2023-12-26) | 5.5.7 | 情海网盘 | 76.7 MB |
-| 342 | [阅读] 番茄小说_5.8.0 (2024-02-03) | 5.8.0 | 情海网盘 | 73.4 MB |
-| 343 | [阅读] 番茄小说_5.8.7 (2024-02-07) | 5.8.7 | 情海网盘 | 91.4 MB |
-| 344 | [阅读] 番茄小说_5.8.7_VIP (2024-02-07) | 5.8.7 | 情海网盘 | 93.9 MB |
-| 345 | [阅读] 番茄小说_5.9.7_破解版 (2023-12-20) | 5.9.7 | 情海网盘 | 72.9 MB |
-| 346 | [阅读] 番茄小说_5.9.7破解vip (2023-12-19) | 5.9.7 | 情海网盘 | 96.6 MB |
-| 347 | [阅读] 番茄小说_6.0.3 (2023-12-26) | 6.0.3 | 情海网盘 | 98.1 MB |
-| 348 | [阅读] 番茄小说_6.0.4_解锁会员+去广告 (2023-12-27) | 6.0.4 | 情海网盘 | 106.0 MB |
-| 349 | [阅读] 番茄小说_6.0.5破解会员 (2023-12-22) | 6.0.5 | 情海网盘 | 99.0 MB |
-| 350 | [阅读] 番茄小说_6.0.7VIP破解版 (2023-12-27) | 6.0.7 | 情海网盘 | 107.0 MB |
-| 351 | [阅读] 番茄小说_6.0.8 (2024-02-03) | 6.0.8 | 情海网盘 | 103.1 MB |
-| 352 | [阅读] 番茄小说_6.0.8_VIP破解版 (2023-12-27) | 6.0.8 | 情海网盘 | 102.7 MB |
-| 353 | [阅读] 番茄小说_6.0.9_VIP (2024-01-02) | 6.0.9 | 情海网盘 | 103.5 MB |
-| 354 | [阅读] 番茄小说_6.2.5_TF_图层 (2024-05-15) | 6.2.5 | 情海网盘 | 117.6 MB |
-| 355 | [阅读] 番茄小说Pro (2024-01-06) | 1.0.0 | 情海网盘 | 60.1 MB |
-| 356 | [阅读] 番茄小说VIP版本_5.2.3 (2024-01-06) | 5.2.3 | 情海网盘 | 173.8 MB |
-| 357 | [阅读] 番茄小说VIP破解 (2023-12-27) | 1.0.0 | 情海网盘 | 136.4 MB |
-| 358 | [阅读] 番薯小说阅读器_2.5.36 (2024-01-28) | 2.5.36 | 情海网盘 | 48.5 MB |
-| 359 | [阅读] 瞄上漫画 (2023-12-15) | 1.0.0 | 情海网盘 | 11.2 MB |
-| 360 | [阅读] 石头阅读 (2024-02-07) | 1.0.0 | 情海网盘 | 50.1 MB |
-| 361 | [阅读] 石头阅读_13.9 (2024-02-07) | 13.9.0 | 情海网盘 | 23.5 MB |
-| 362 | [阅读] 笔趣阁_1.0.5_看小说漫画神器 (2023-12-15) | 1.0.5 | 情海网盘 | 31.5 MB |
-| 363 | [阅读] 红果小说5.3.9 (2023-12-14) | 5.3.9 | 情海网盘 | 64.3 MB |
-| 364 | [阅读] 红果小说_5.3.9 (2024-03-02) | 5.3.9 | 情海网盘 | 61.6 MB |
-| 365 | [阅读] 红果小说_5.8.3_无广告弹窗 (2023-12-15) | 5.8.3 | 情海网盘 | 64.8 MB |
-| 366 | [阅读] 花火阅读_1.3.3 (2024-02-19) | 1.3.3 | 情海网盘 | 27.9 MB |
-| 367 | [阅读] 蒙哥阅读器_4.30 (2024-01-06) | 4.30.0 | 情海网盘 | 98.5 MB |
-| 368 | [阅读] 趣话漫画 (2024-01-06) | 1.0.0 | 情海网盘 | 19.1 MB |
-| 369 | [阅读] 阅友小说_4.1.70 (2024-01-07) | 4.1.70 | 情海网盘 | 42.7 MB |
-| 370 | [阅读] 青鸟阅读_2.1.2 (2024-02-19) | 2.1.2 | 情海网盘 | 42.2 MB |
-| 371 | [阅读] 飒漫画 (2024-01-06) | 1.0.0 | 情海网盘 | 78.3 MB |
-| 372 | [阅读] 飞韵听书看书 (2024-01-08) | 1.0.0 | 情海网盘 | 29.2 MB |
-| 373 | [阅读] 鲨鱼听书_0.3.6 (2024-02-19) | 0.3.6 | 情海网盘 | 22.7 MB |
+| 22 | [其他] Tsumiru (2026-12-24) | 1.8.0 | Suwayomi | 16.8 MB |
+| 23 | [其他] ZFeed (2026-12-16) | 0.0.5 | mcxen | 15.6 MB |
+| 24 | [其他] 红果独立版 (2026-12-16) | 0.2.2 | OOIUa | 4.3 MB |
+| 25 | [影音] 2345影视_1.0.1 (2024-05-31) | 1.0.1 | 情海网盘 | 44.5 MB |
+| 26 | [影音] 3Speak.tv - Acela (2022-12-08) | 1.0.3 | sagarkothari88 | 837.6 KB |
+| 27 | [影音] AerioTV (2026-11-16) | 1.8.45 | jonzey231 | 23.8 MB |
+| 28 | [影音] AlohaMusic (2026-12-22) | 1.26.1222 | iSkyJIE | 15.8 MB |
+| 29 | [影音] amperfy (2020-03-19) | 0.3.2 | BLeeEZ | 17.4 MB |
+| 30 | [影音] animeko (2026-12-23) | 6.5.0 | open-ani | 46.2 MB |
+| 31 | [影音] Aplayer_5.1_Alook播放器 (2023-12-25) | 5.1.0 | 情海网盘 | 23.1 MB |
+| 32 | [影音] AppRhyme播放器_1.0.3 (2024-07-03) | 1.0.3 | 情海网盘 | 20.3 MB |
+| 33 | [影音] Apps2Samsung (2026-11-19) | 3.3.3 | Apps2Samsung | 43.5 MB |
+| 34 | [影音] APTV 1.2.10解锁Pro (2024-02-19) | 1.2.10 | 情海网盘 | 42.8 MB |
+| 35 | [影音] APTV Pro (2024-02-03) | 1.0.0 | 情海网盘 | 38.6 MB |
+| 36 | [影音] APTV1.2.11 解锁 Pro 修复自签可用 (2024-01-05) | 1.2.11 | 情海网盘 | 43.0 MB |
+| 37 | [影音] APTV_1.0.11 (2024-03-02) | 1.0.11 | 情海网盘 | 20.6 MB |
+| 38 | [影音] APTV_1.0.7 (2024-03-02) | 1.0.7 | 情海网盘 | 21.6 MB |
+| 39 | [影音] APTV_1.2.10 pro (2024-03-02) | 1.2.10 | 情海网盘 | 43.6 MB |
+| 40 | [影音] APTV_1.2.12_破解版 (2024-04-13) | 1.2.12 | 情海网盘 | 44.7 MB |
+| 41 | [影音] ATV-Bilibili-demo (2026-12-21) | 1.0 | yichengchen | 4.4 MB |
+| 42 | [影音] Bangumi (2026-12-02) | 8.42.4 | czy0729 | 28.8 MB |
+| 43 | [影音] BBPlayer-iOS (2026-12-10) | 1.3.3 | dusttrustrs | 32.1 MB |
+| 44 | [影音] Beans Music (2026-09-06) | 1.6.6 | XIaodou0416 | 8.4 MB |
+| 45 | [影音] BiliArknights-IPA-Patcher (2026-12-20) | 2.0.2 | MiohalationM | 6.0 MB |
+| 46 | [影音] BiliBiliMApp (2026-11-19) | 3.2.0 | TouchFriend | 270.7 MB |
+| 47 | [影音] bilimusic (2026-12-20) | 1.12.2 | NaivG | 24.7 MB |
+| 48 | [影音] BiliMusic-Desktop (2026-12-23) | 0.6.4 | licpp | 13.5 MB |
+| 49 | [影音] blazify-ios (2026-12-13) | 0.6.0 | rajendra7169 | 8.2 MB |
+| 50 | [影音] ByeTunes (2026-12-07) | 3.0 | EduAlexxis | 15.7 MB |
+| 51 | [影音] Cmby (2026-11-30) | 0.7.0 | CeRu-007 | 44.4 MB |
+| 52 | [影音] Corew (2026-12-11) | 0.2.1 | raxwqx | 713.2 KB |
+| 53 | [影音] Cosmos-Music-Player (2026-12-20) | 1.3.2 | clquwu | 8.2 MB |
+| 54 | [影音] debrify (2026-11-24) | 0.11.3 | varunsalian | 60.2 MB |
+| 55 | [影音] DouTV (2026-12-15) | 0.4.24 | s949492225 | 3.9 MB |
+| 56 | [影音] Enji (2026-12-22) | 0.7.4 | MCDFsteve | 8.3 MB |
+| 57 | [影音] ExPiliPlus (2026-12-06) | 1.0.3 | sanshanhyo | 30.7 MB |
+| 58 | [影音] FL Studio Mobile_4.4.5_音频音乐剪辑 (2023-12-15) | 4.4.5 | 情海网盘 | 225.7 MB |
+| 59 | [影音] flow-music (2026-12-10) | 0.7.0 | 906351854 | 1.1 MB |
+| 60 | [影音] FocuBili (2026-12-03) | 1.9.1 | L1Xu4n | 21.0 MB |
+| 61 | [影音] fon (2026-12-24) | 1.0 | esasabiyatov-afk | 1.4 MB |
+| 62 | [影音] go-music-dl (2026-12-23) | 1.1.12 | guohuiyuan | 15.0 MB |
+| 63 | [影音] GSE IPTV (2024-03-01) | 1.0.0 | 情海网盘 | 45.7 MB |
+| 64 | [影音] Han1mePlus (2026-12-06) | 1.2.7 | 1wc10086 | 19.1 MB |
+| 65 | [影音] Harbor-iOS (2026-12-19) | 1.5.0 | dynnx | 38.4 MB |
+| 66 | [影音] heybox-ios (2026-12-24) | 0.17.1 | dzt4y8b8mm-rgb | 1.9 MB |
+| 67 | [影音] Infuse Pro播放器_7.4.4 (2023-12-26) | 7.4.4 | 情海网盘 | 42.0 MB |
+| 68 | [影音] Infuse-7.4.5-ios最好用播放器 (2023-12-14) | 7.4.5 | 情海网盘 | 38.5 MB |
+| 69 | [影音] iPlay5 (2026-11-27) | 0.14.6 | reefbarman | 5.8 MB |
+| 70 | [影音] iPlay_1.0_小点播放器 (2023-12-20) | 1.0.0 | 情海网盘 | 38.3 MB |
+| 71 | [影音] i短剧 (2026-12-23) | 1.0.38 | my-name-is-alan | 53.2 MB |
+| 72 | [影音] jellyfin-ios (2020-05-01) | 1.1.0 | jellyfin | 186.3 MB |
+| 73 | [影音] kgka_music_thirdparty (2026-12-14) | 3.22.5 | huanbuer2-svg | 12.7 MB |
+| 74 | [影音] KikoFlu (2026-08-30) | 3.8.2 | pa-jesusf | 12.8 MB |
+| 75 | [影音] Lily-ios (2026-12-22) | 1.1.0 | Visxoz | 14.4 MB |
+| 76 | [影音] Listen1 纯净听歌 内置四大平台音乐资源 (2024-01-08) | 1.0.0 | 情海网盘 | 5.1 MB |
+| 77 | [影音] LIVI (2026-12-24) | 11.0.0 | f-io | 40.7 MB |
+| 78 | [影音] localwave (2026-11-05) | 1.0.0 | olegpustovit | 99.0 MB |
+| 79 | [影音] lx-music-desktop-enhanced (2026-12-24) | 0.1.0 | xinzhihong-ship-it | 12.2 MB |
+| 80 | [影音] LyricFlow (2026-12-24) | 17.78 | nununununununununununununu | 14.6 MB |
+| 81 | [影音] MarcoMovie (2026-12-20) | 0.8.20 | Pilipala9919 | 63.1 MB |
+| 82 | [影音] MBHaxe (2026-11-26) | 1.4.2 | RandomityGuy | 58.7 MB |
+| 83 | [影音] MediaBloom-iOS (2026-12-22) | 2.4.2 | AdriFOG | 54.1 MB |
+| 84 | [影音] Melomi (2026-11-14) | 1.3.0 | 小王子源 | 24.7 MB |
+| 85 | [影音] meow (2026-12-24) | 1.6.9 | upchr | 105.2 MB |
+| 86 | [影音] Metrolist (2026-12-24) | 1.0 | MetrolistGroup | 40.9 MB |
+| 87 | [影音] mixmusic (2026-12-24) | 0.5.15 | fzn0x | 32.9 MB |
+| 88 | [影音] Monolith (2026-11-22) | 1.5.3 | naveed-gung | 10.7 MB |
+| 89 | [影音] Moonfin-Core (2026-12-17) | 3.2.0 | Moonfin-Client | 69.8 MB |
+| 90 | [影音] Mornye (2026-12-24) | 5.6.0 | mornyeapp | 39.9 MB |
+| 91 | [影音] MoviePilot-App (2026-12-22) | 2.1.5 | jxxghp | 29.6 MB |
+| 92 | [影音] navigator (2026-12-24) | 0.4.0 | AyaanZaveri | 36.6 MB |
+| 93 | [影音] NeoBili (2026-12-20) | 1.4.1 | Fab1e2000 | 63.6 MB |
+| 94 | [影音] NipaPlay-Reload (2026-12-10) | 2.0.0 | AimesSoft | 60.4 MB |
+| 95 | [影音] nPlayer Plus_3.12.17_媒体播放器 (2023-12-20) | 3.12.17 | 情海网盘 | 67.1 MB |
+| 96 | [影音] OmoFun_1.0.3_动漫神器 (2023-12-19) | 1.0.3 | 情海网盘 | 79.4 MB |
+| 97 | [影音] onda (2026-12-23) | 1.53.0 | Foglio24 | 47.0 MB |
+| 98 | [影音] OnsideTV (2026-02-03) | 2.3 | mongoosemonke504 | 3.1 MB |
+| 99 | [影音] OpalPlayer (2026-12-06) | 0.9.10 | OpalPlayer | 23.6 MB |
+| 100 | [影音] open-apex-drama (2026-12-23) | 1.10.3 | Sxuan-Coder | 20.9 MB |
+| 101 | [影音] Palladium (2026-12-08) | 1.5.2 | tfourj | 42.1 MB |
+| 102 | [影音] PhotoToFolder (2026-12-16) | 3.21.0 | zhu101111 | 14.7 MB |
+| 103 | [影音] pier-apple-tv (2026-12-19) | 1.5.0 | dynnx | 38.1 MB |
+| 104 | [影音] pier-ios (2026-12-19) | 1.5.0 | dynnx | 38.4 MB |
+| 105 | [影音] PiliPod (2026-12-15) | 0.4.1 | BPTPW | 8.5 MB |
+| 106 | [影音] Plozz (2026-12-23) | 1.0 | brandomoore | 81.9 MB |
+| 107 | [影音] PPTV聚力 (2024-01-06) | 1.0.0 | 情海网盘 | 74.3 MB |
+| 108 | [影音] PTV_9.9.9无限制订阅版 (2024-01-06) | 9.9.9 | 情海网盘 | 20.9 MB |
+| 109 | [影音] QQ音乐_11.5.5+去广告 (2024-02-01) | 11.5.5 | 情海网盘 | 237.1 MB |
+| 110 | [影音] QQ音乐_12.7.0_去广告 (2024-01-06) | 12.7.0 | 情海网盘 | 208.0 MB |
+| 111 | [影音] QQ音乐_解锁音质 (2026-11-21) | 20.4.0 | 小王子源 | 558.0 MB |
+| 112 | [影音] QQ音乐破解9.9.5版本 (2024-01-06) | 9.9.5 | 情海网盘 | 83.7 MB |
+| 113 | [影音] Record Maker_2.0.1_套壳视频 (2024-11-24) | 2.0.1 | 情海网盘 | 107.4 MB |
+| 114 | [影音] rewind (2026-12-16) | 1.4.0 | sqmrak | 6.8 MB |
+| 115 | [影音] rush_hour_ios_android (2026-11-10) | 2.2.2 | ekomlenovic | 18.2 MB |
+| 116 | [影音] shiyin-music (2026-12-22) | 3.1.3 | bamboostrip | 17.8 MB |
+| 117 | [影音] Simple Live_1.4.5_直播聚合-1 (2023-12-18) | 1.4.5 | 情海网盘 | 17.2 MB |
+| 118 | [影音] Smart IPTV_5.3 (2024-03-01) | 5.3.0 | 情海网盘 | 33.8 MB |
+| 119 | [影音] songloft-player-flutter (2026-12-21) | 1.0 | songloft-org | 30.2 MB |
+| 120 | [影音] Sonicove (2026-11-27) | 1.7.49 | xuni-xiaoyu | 9.7 MB |
+| 121 | [影音] Spool (2026-12-19) | 1.9.0 | emoonadev | 3.9 MB |
+| 122 | [影音] strmify (2026-12-07) | 1.21.0 | vjdev1212 | 30.6 MB |
+| 123 | [影音] Swiftfin (2022-01-20) | 70 | jellyfin | 23.0 MB |
+| 124 | [影音] SwiftPili (2026-12-22) | 1.0 | haikiseven | 67.6 MB |
+| 125 | [影音] syncplay-mobile (2026-12-17) | 0.28.0 | yuroyami | 88.8 MB |
+| 126 | [影音] TiPss_3.0.0_国际版短视频 (2024-05-08) | 3.0.0 | 情海网盘 | 31.6 MB |
+| 127 | [影音] TrollAgent (2026-11-05) | 1.0 | zrrt | 139.2 MB |
+| 128 | [影音] tubehaus (2026-12-20) | 3.0.1 | biolend83 | 25.1 MB |
+| 129 | [影音] uz影视_1.6.32_配置码1111 (2024-12-05) | 1.6.32 | 情海网盘 | 25.2 MB |
+| 130 | [影音] Video star vip (2024-03-01) | 1.0.0 | 情海网盘 | 154.5 MB |
+| 131 | [影音] Videoleap_2.20.1_破解版 (2023-12-25) | 2.20.1 | 情海网盘 | 320.4 MB |
+| 132 | [影音] Videoleap_破解版1.23.1 (2023-12-18) | 1.23.1 | 情海网盘 | 187.8 MB |
+| 133 | [影音] VidGrab (2026-10-13) | 1.3.6 | iamjhe08 | 29.8 MB |
+| 134 | [影音] VlogNow_视频剪辑 (2023-12-15) | 1.0.0 | 情海网盘 | 210.8 MB |
+| 135 | [影音] xplayer (2026-11-21) | 2.7.0 | TNT-Likely | 20.5 MB |
+| 136 | [影音] YouTube Music 5.46.2 (2024-03-01) | 5.46.2 | 情海网盘 | 58.0 MB |
+| 137 | [影音] YouTube Music 5.46.2_增强 (2024-03-02) | 5.46.2 | 情海网盘 | 61.1 MB |
+| 138 | [影音] YouTube Music 6.25.2 (2024-03-02) | 6.25.2 | 情海网盘 | 60.3 MB |
+| 139 | [影音] YouTube Music 6.26.3 (2024-03-02) | 6.26.3 | 情海网盘 | 65.7 MB |
+| 140 | [影音] YouTube Music Pro_6.31.2_增强 (2023-12-26) | 6.31.2 | 情海网盘 | 64.6 MB |
+| 141 | [影音] YouTube Music6.33.3解锁会员 (2024-01-04) | 6.33.3 | 情海网盘 | 66.6 MB |
+| 142 | [影音] YouTube Music6.37.1解锁会员 (2024-02-24) | 6.37.1 | 情海网盘 | 77.3 MB |
+| 143 | [影音] YouTube Music6.39.4解锁会员 (2024-02-19) | 6.39.4 | 情海网盘 | 78.7 MB |
+| 144 | [影音] YouTube Music_5.55.1 (2024-02-08) | 5.55.1 | 情海网盘 | 60.3 MB |
+| 145 | [影音] YouTube Music_6.19.2 (2024-02-03) | 6.19.2 | 情海网盘 | 66.6 MB |
+| 146 | [影音] YouTube Music_6.33.3 (2024-01-08) | 6.33.3 | 情海网盘 | 72.8 MB |
+| 147 | [影音] YouTube Music_6.44.2 (2024-03-21) | 6.44.2 | 情海网盘 | 72.4 MB |
+| 148 | [影音] YouTube Music_6.44.3 (2024-03-30) | 6.44.3 | 情海网盘 | 89.3 MB |
+| 149 | [影音] YouTube Music_6.45.4_旗舰版 (2024-03-30) | 6.45.4 | 情海网盘 | 77.6 MB |
+| 150 | [影音] Youtubemusic_6.01.2 (2024-02-08) | 6.01.2 | 情海网盘 | 56.2 MB |
+| 151 | [影音] ytkace (2026-12-22) | 1.3.1 | itzzace | 140.1 MB |
+| 152 | [影音] YunX-Z-Downloader (2026-12-11) | 2.1.2 | gzdx0615-cmd | 9.9 MB |
+| 153 | [影音] ZettaStreamIOS (2026-11-05) | 1.1.0 | Stiven-Gjekaj | 26.3 MB |
+| 154 | [影音] 万能播放器_1.3.10 (2023-12-24) | 1.3.10 | 情海网盘 | 18.9 MB |
+| 155 | [影音] 三号动漫_1.1.2 (2024-04-06) | 1.1.2 | 情海网盘 | 43.3 MB |
+| 156 | [影音] 人人视频 (2025-04-18) | 1.2 | 小王子源 | 30.0 MB |
+| 157 | [影音] 动漫之家 (2024-03-01) | 1.0.0 | 情海网盘 | 76.4 MB |
+| 158 | [影音] 动漫之家_2.0.7 (2024-03-02) | 2.0.7 | 情海网盘 | 77.3 MB |
+| 159 | [影音] 动漫之家X_2.0.7 (2023-12-26) | 2.0.7 | 情海网盘 | 76.4 MB |
+| 160 | [影音] 哔哩哔哩7.5.0-可缓存视频导出视频 去广告 (2024-01-07) | 7.5.0 | 情海网盘 | 135.2 MB |
+| 161 | [影音] 嘶哩嘶哩_2.8.8_动漫无广告 (2023-12-15) | 2.8.8 | 情海网盘 | 43.8 MB |
+| 162 | [影音] 多多影视 (2024-07-04) | 1.0.0 | 情海网盘 | 31.1 MB |
+| 163 | [影音] 大师兄影视_3.5.0变身-联系我们 输入666 提交即可 (2024-03-11) | 3.5.0 | 情海网盘 | 37.3 MB |
+| 164 | [影音] 大师兄影视_3.6.5变身-666 (2024-05-23) | 3.6.5 | 情海网盘 | 33.5 MB |
+| 165 | [影音] 大师兄影身 (2026-03-28) | 5.2.0 | 小王子源 | 34.0 MB |
+| 166 | [影音] 央视频_2.8.7 (2024-02-04) | 2.8.7 | 情海网盘 | 43.7 MB |
+| 167 | [影音] 套路视频社交_6.8.0 (2023-12-26) | 6.8.0 | 情海网盘 | 140.1 MB |
+| 168 | [影音] 奶牛视频_1.0_解锁付费视频 (2024-01-06) | 1.0.0 | 情海网盘 | 20.0 MB |
+| 169 | [影音] 小点播放器 (2023-12-14) | 1.0.0 | 情海网盘 | 6.3 MB |
+| 170 | [影音] 小蓝视频1.0.0（破解会员） (2024-02-19) | 1.0.0 | 情海网盘 | 75.3 MB |
+| 171 | [影音] 开心追剧_1.2.0 (2024-01-05) | 1.2.0 | 情海网盘 | 30.0 MB |
+| 172 | [影音] 影视猫_1.1.4_空壳 (2024-12-05) | 1.1.4 | 情海网盘 | 35.8 MB |
+| 173 | [影音] 影视视频_1.2.7 (2024-08-22) | 1.2.7 | 情海网盘 | 9.3 MB |
+| 174 | [影音] 快手直播伴侣_4.5.20 (2024-01-06) | 4.5.20 | 情海网盘 | 63.7 MB |
+| 175 | [影音] 搜狐视频-5.6.0.1 (2024-01-06) | 5.6.0 | 情海网盘 | 32.8 MB |
+| 176 | [影音] 新泡泡影视_变身 123456 (2024-01-05) | 1.0.0 | 情海网盘 | 20.0 MB |
+| 177 | [影音] 早晨的露水_1.2_影视 (2024-11-24) | 1.2.0 | 情海网盘 | 13.3 MB |
+| 178 | [影音] 最右5.11.1去广告无水印视频 (2024-01-06) | 5.11.1 | 情海网盘 | 87.8 MB |
+| 179 | [影音] 李白浏览器_1.3_支持网页视频下载 (2024-06-11) | 1.3.0 | 情海网盘 | 19.0 MB |
+| 180 | [影音] 橘子影视 (2026-08-26) | 6.2.0 | 小王子源 | 35.0 MB |
+| 181 | [影音] 次元城动漫_3.2.3 (2024-03-01) | 3.2.3 | 情海网盘 | 24.1 MB |
+| 182 | [影音] 比赛直播 (2024-01-06) | 1.0.0 | 情海网盘 | 60.2 MB |
+| 183 | [影音] 水仙直播_5.0.2 (2024-01-08) | 5.0.2 | 情海网盘 | 53.4 MB |
+| 184 | [影音] 油管音乐 (2024-03-01) | 1.0.0 | 情海网盘 | 80.7 MB |
+| 185 | [影音] 泡泡影视_打开应用-问题反馈-输入泡泡666 (2024-01-30) | 1.0.0 | 情海网盘 | 29.7 MB |
+| 186 | [影音] 泡泡视频 (2023-12-14) | 1.0.0 | 情海网盘 | 31.8 MB |
+| 187 | [影音] 泡泡视频_1.0.1 (2024-01-08) | 1.0.1 | 情海网盘 | 18.3 MB |
+| 188 | [影音] 波点音乐_1.3.5_广告加速 (2024-07-16) | 1.3.5 | 情海网盘 | 50.1 MB |
+| 189 | [影音] 波点音乐_3.0.1砸壳(新人送三个月会员) (2024-01-04) | 3.0.1 | 情海网盘 | 111.7 MB |
+| 190 | [影音] 波点音乐_4.1.3 (2024-05-14) | 4.1.3 | 情海网盘 | 143.4 MB |
+| 191 | [影音] 波点音乐_4.3.1_广告加速 (2024-07-16) | 4.3.1 | 情海网盘 | 136.9 MB |
+| 192 | [影音] 爱影视_8.9.1 (2024-07-04) | 8.9.1 | 情海网盘 | 50.7 MB |
+| 193 | [影音] 猫影视_1.1.2 (2024-07-03) | 1.1.2 | 情海网盘 | 21.0 MB |
+| 194 | [影音] 电影猎手 (2024-12-05) | 1.0.0 | 情海网盘 | 16.4 MB |
+| 195 | [影音] 电视直播-可看电视可投屏 (2024-01-06) | 1.0.0 | 情海网盘 | 21.9 MB |
+| 196 | [影音] 番茄畅听 (2025-06-18) | 5.92 | 小王子源 | 193.0 MB |
+| 197 | [影音] 番茄畅听音乐版_5.1.9 (2024-05-14) | 5.1.9 | 情海网盘 | 42.2 MB |
+| 198 | [影音] 稀饭动漫_2.5.0 (2024-03-01) | 2.5.0 | 情海网盘 | 44.9 MB |
+| 199 | [影音] 红果短剧 (2025-01-26) | 6.5.7 | 小王子源 | 0 B |
+| 200 | [影音] 红果短剧_6.1.1 (2024-01-19) | 6.1.1 | 情海网盘 | 107.9 MB |
+| 201 | [影音] 红果短剧_广告加速 (2023-12-15) | 1.0.0 | 情海网盘 | 100.3 MB |
+| 202 | [影音] 聚合直播 (2023-12-14) | 1.0.0 | 情海网盘 | 17.2 MB |
+| 203 | [影音] 胖胖影视_1.0.0 (2024-05-23) | 1.0.0 | 情海网盘 | 40.1 MB |
+| 204 | [影音] 腾讯视频8.10.05去广告 (2024-01-04) | 8.10.05 | 情海网盘 | 204.6 MB |
+| 205 | [影音] 腾讯视频8.10.10去广告 (2024-07-04) | 8.10.10 | 情海网盘 | 207.3 MB |
+| 206 | [影音] 腾讯视频8.10.25去广告 (2024-02-21) | 8.10.25 | 情海网盘 | 19.6 MB |
+| 207 | [影音] 腾讯视频8.7.40全权限去广告 (2024-01-28) | 8.7.40 | 情海网盘 | 180.5 MB |
+| 208 | [影音] 腾讯视频8.9.56去广告 (2023-12-14) | 8.9.56 | 情海网盘 | 202.8 MB |
+| 209 | [影音] 腾讯视频8.9.95去广告 (2023-12-20) | 8.9.95 | 情海网盘 | 203.7 MB |
+| 210 | [影音] 腾讯视频_8.10.55_去广告 (2024-03-29) | 8.10.55 | 情海网盘 | 217.6 MB |
+| 211 | [影音] 腾讯视频净化版_8.10.10 (2024-01-15) | 8.10.10 | 情海网盘 | 209.5 MB |
+| 212 | [影音] 芒果TV净化版_8.0.1 (2024-01-15) | 8.0.1 | 情海网盘 | 134.1 MB |
+| 213 | [影音] 芝麻影视_1.0.7_去广告 (2024-11-24) | 1.0.7 | 情海网盘 | 32.5 MB |
+| 214 | [影音] 荐片播放器 (2024-01-06) | 1.0.0 | 情海网盘 | 34.6 MB |
+| 215 | [影音] 荟聚动漫 (2024-02-19) | 1.0.0 | 情海网盘 | 77.4 MB |
+| 216 | [影音] 荟聚动漫NoAds (2023-12-26) | 1.0.0 | 情海网盘 | 77.4 MB |
+| 217 | [影音] 虎牙直播_10.9.0 (2024-01-06) | 10.9.0 | 情海网盘 | 137.0 MB |
+| 218 | [影音] 虎牙直播_砸壳11.11.0 (2024-01-11) | 11.11.0 | 情海网盘 | 167.5 MB |
+| 219 | [影音] 虚拟视频➕伪装计算机多功能插件 (2026-07-22) | 1 | 酷卡源 | 1.0 MB |
+| 220 | [影音] 西瓜视频净化版_8.1.8 (2024-01-15) | 8.1.8 | 情海网盘 | 164.7 MB |
+| 221 | [影音] 视频专业版_5.5.1 (2024-01-03) | 5.5.1 | 情海网盘 | 70.3 MB |
+| 222 | [影音] 视频无水印解析_1.0 (2024-01-06) | 1.0.0 | 情海网盘 | 114.5 KB |
+| 223 | [影音] 视频水印宝_2.7.8 (2023-12-19) | 2.7.8 | 情海网盘 | 27.3 MB |
+| 224 | [影音] 视频盒子 (2024-03-26) | 1.0.0 | 情海网盘 | 12.9 MB |
+| 225 | [影音] 视频解压工具 (2023-12-26) | 1.0.0 | 情海网盘 | 5.5 MB |
+| 226 | [影音] 视频转换器 (2023-12-14) | 1.0.0 | 情海网盘 | 15.4 MB |
+| 227 | [影音] 视频配音_1.2.0 (2024-01-06) | 1.2.0 | 情海网盘 | 12.8 MB |
+| 228 | [影音] 起点读书_5.9.268_去广告视频加速 (2024-01-05) | 5.9.268 | 情海网盘 | 113.0 MB |
+| 229 | [影音] 趣听音乐 (2023-12-14) | 1.0.0 | 情海网盘 | 13.6 MB |
+| 230 | [影音] 趣听音乐1.1.4 (2024-02-03) | 1.1.4 | 情海网盘 | 13.7 MB |
+| 231 | [影音] 趣听音乐_1.0.9 (2024-01-06) | 1.0.9 | 情海网盘 | 26.4 MB |
+| 232 | [影音] 趣听音乐_1.1.1_破解版 (2024-02-04) | 1.1.1 | 情海网盘 | 26.6 MB |
+| 233 | [影音] 趣听音乐_9.9.0砸壳 (2024-02-03) | 9.9.0 | 情海网盘 | 26.2 MB |
+| 234 | [影音] 追剧日历_1.5.0 (2024-12-05) | 1.5.0 | 情海网盘 | 19.0 MB |
+| 235 | [影音] 追剧猫_3.2.0_紧急更新 (2024-12-05) | 3.2.0 | 情海网盘 | 44.7 MB |
+| 236 | [影音] 酷我音乐纯净版_1.0.2 (2024-06-06) | 1.0.2 | 情海网盘 | 56.3 MB |
+| 237 | [影音] 酷狗音乐-12.1.4_砸壳 (2024-01-23) | 12.1.4 | 情海网盘 | 207.6 MB |
+| 238 | [影音] 酷狗音乐_12.2.6 (2024-05-14) | 12.2.6 | 情海网盘 | 202.2 MB |
+| 239 | [影音] 酷狗音乐_12.5.0 (2024-10-24) | 12.5.0 | 情海网盘 | 213.3 MB |
+| 240 | [影音] 铃声大师_1.5 (2023-12-14) | 1.5.0 | 情海网盘 | 45.6 MB |
+| 241 | [影音] 银杏视频（去广告） (2023-12-26) | 1.0.0 | 情海网盘 | 11.5 MB |
+| 242 | [影音] 韩剧Tv (2026-09-22) | 1.3.10 | 小王子源 | 45.0 MB |
+| 243 | [影音] 麦咭TV_4.2.12 (2024-01-06) | 4.2.12 | 情海网盘 | 103.8 MB |
+| 244 | [影音] 麻画影视_1.0.3 (2024-10-24) | 1.0.3 | 情海网盘 | 31.6 MB |
+| 245 | [摄影修图] Wallcraft壁纸v2.8_解锁Pro (2023-12-26) | 2.8.0 | 情海网盘 | 15.0 MB |
+| 246 | [摄影修图] WallpaperSetter 1.0.1壁纸设置器 (2024-01-05) | 1.0.1 | 情海网盘 | 143.6 KB |
+| 247 | [摄影修图] 元气壁纸_1.0.4 (2024-05-27) | 1.0.4 | 情海网盘 | 10.9 MB |
+| 248 | [摄影修图] 克拉壁纸_7.2.6 (2024-01-28) | 7.2.6 | 情海网盘 | 19.8 MB |
+| 249 | [摄影修图] 克拉壁纸_7.5.4 (2023-12-26) | 7.5.4 | 情海网盘 | 44.4 MB |
+| 250 | [摄影修图] 克拉壁纸_7.5.5_破解版 (2024-03-30) | 7.5.5 | 情海网盘 | 48.4 MB |
+| 251 | [摄影修图] 克拉壁纸破解vip (2024-01-06) | 1.0.0 | 情海网盘 | 19.8 MB |
+| 252 | [摄影修图] 动态壁纸_1.9.4 (2024-01-06) | 1.9.4 | 情海网盘 | 26.4 MB |
+| 253 | [摄影修图] 壁纸_4.5.5 (2024-03-01) | 4.5.5 | 情海网盘 | 9.2 MB |
+| 254 | [摄影修图] 壁纸制作_1.5.2 (2024-03-01) | 1.5.2 | 情海网盘 | 25.2 MB |
+| 255 | [摄影修图] 我的Live壁纸2.41.0版(完全解锁) (2024-01-03) | 2.41.0 | 情海网盘 | 121.5 MB |
+| 256 | [摄影修图] 最美壁纸_4.4.2 (2024-02-03) | 4.4.2 | 情海网盘 | 52.7 MB |
+| 257 | [摄影修图] 最美壁纸_4.4.2_破解版 (2023-12-26) | 4.4.2 | 情海网盘 | 56.9 MB |
+| 258 | [摄影修图] 最美壁纸_5.0.5 (2024-03-01) | 5.0.5 | 情海网盘 | 46.8 MB |
+| 259 | [摄影修图] 熊猫动态壁纸_1.4.7_ (2023-12-14) | 1.4.7 | 情海网盘 | 30.3 MB |
+| 260 | [摄影修图] 精灵壁纸_1.5.0 (2024-02-04) | 1.5.0 | 情海网盘 | 10.2 MB |
+| 261 | [摄影修图] 纸塘壁纸_1.6.0_修改版 (2023-12-26) | 1.6.0 | 情海网盘 | 9.5 MB |
+| 262 | [摄影修图] 纸糖壁纸破解 (2023-12-26) | 1.0.0 | 情海网盘 | 8.8 MB |
+| 263 | [摄影修图] 薄荷壁纸_1.8.98_解锁会员 (2024-11-28) | 1.8.98 | 情海网盘 | 179.3 MB |
+| 264 | [游戏] 星球视频_1.3.4 (2024-05-18) | 1.3.4 | 情海网盘 | 19.0 MB |
+| 265 | [游戏] 星球视频_9.9.9 (2024-02-03) | 9.9.9 | 情海网盘 | 23.3 MB |
+| 266 | [游戏] 江湖小说_1.8.9 (2024-01-28) | 1.8.9 | 情海网盘 | 37.7 MB |
+| 267 | [阅读] absorb (2026-12-23) | 1.16.0 | pounat | 48.5 MB |
+| 268 | [阅读] AniPad (2026-12-23) | 1.2.1 | er1nz | 107.4 MB |
+| 269 | [阅读] Asabunko (2026-10-24) | 3.0.0 | Stiven-Gjekaj | 5.8 MB |
+| 270 | [阅读] Bakabase (2026-12-24) | 2.5.0 | anobaka | 17.7 MB |
+| 271 | [阅读] BeeCount (2026-11-14) | 4.0.0 | TNT-Likely | 38.3 MB |
+| 272 | [阅读] DComicReborn (2026-11-22) | 2.5.16 | hanerx | 16.8 MB |
+| 273 | [阅读] EasyCopy (2026-11-15) | 2.9.0 | huangusaki | 12.8 MB |
+| 274 | [阅读] EirenYu (2026-12-12) | 2.0.0 | Brainer-00 | 14.8 MB |
+| 275 | [阅读] Fushi (2026-12-24) | 3.4.2 | hajisensai | 106.5 MB |
+| 276 | [阅读] haka_comic (2026-12-07) | 1.2.9 | raoxwup | 12.2 MB |
+| 277 | [阅读] jasmine (2023-11-01) | 1.5.5 | ComicSparks | 17.2 MB |
+| 278 | [阅读] Jerreader (2026-12-22) | 3.0.0 | WZR0821 | 40.1 MB |
+| 279 | [阅读] jmcomic-app (2026-12-24) | 2.4 | denia-dev | 3.4 MB |
+| 280 | [阅读] kmreader (2026-02-19) | 3.5 | kmworks | 13.9 MB |
+| 281 | [阅读] LANreader (2026-12-24) | 3.11.10 | Doraemoe | 11.9 MB |
+| 282 | [阅读] LiteTale (2026-12-20) | 1.3.2 | metaMMY07 | 38.1 MB |
+| 283 | [阅读] mangayomi (2026-11-20) | 0.9.97 | kodjodevf | 112.0 MB |
+| 284 | [阅读] novelai-image-desktop (2026-12-23) | 3.4.5 | 2786886095 | 88.4 MB |
+| 285 | [阅读] novelia-swift (2026-12-11) | 1.7.1 | Guanine000 | 14.6 MB |
+| 286 | [阅读] paper-comic-reader (2026-12-04) | 1.4.6 | Wiredframe | 6.3 MB |
+| 287 | [阅读] PicaX (2026-12-18) | 1.4.2 | youshen2 | 23.9 MB |
+| 288 | [阅读] PiPixiv (2026-12-20) | 2.9.2 | darriousliu | 23.6 MB |
+| 289 | [阅读] scancore (2026-12-24) | 4.0.0 | medium-gh | 36.2 MB |
+| 290 | [阅读] shirayuki (2026-12-03) | 0.1.1 | chitsanfei | 9.3 MB |
+| 291 | [阅读] trollstore-lite-tv (2026-11-25) | 2.1.6 | comicchang | 551.1 KB |
+| 292 | [阅读] wax (2025-02-24) | 1.3.3 | ComicSparks | 14.2 MB |
+| 293 | [阅读] yorin-ios (2026-12-22) | 0.22.31 | yorinapp | 59.9 MB |
+| 294 | [阅读] Yuedu-reader (2026-05-31) | 1.0.4 | CHANG-JUI-LIN | 21.7 MB |
+| 295 | [阅读] zaimanhua (2026-11-17) | 2.6.1 | funkeyyou | 26.3 MB |
+| 296 | [阅读] Zangetsu (2026-11-30) | 2.3.7 | Spyou | 48.1 MB |
+| 297 | [阅读] 一天阅读1.3.6_无广告 (2024-02-03) | 1.3.6 | 情海网盘 | 22.6 MB |
+| 298 | [阅读] 一天阅读_1.3.5 (2024-02-19) | 1.3.5 | 情海网盘 | 23.0 MB |
+| 299 | [阅读] 七猫小说7.6.2 (2024-01-06) | 7.6.2 | 情海网盘 | 41.0 MB |
+| 300 | [阅读] 七猫小说_5.6 (2023-12-14) | 5.6.0 | 情海网盘 | 37.4 MB |
+| 301 | [阅读] 七猫小说_6.20 (2024-03-02) | 6.20.0 | 情海网盘 | 35.2 MB |
+| 302 | [阅读] 七猫小说_6.20_Pro (2024-01-06) | 6.20.0 | 情海网盘 | 36.4 MB |
+| 303 | [阅读] 七猫小说_6.20去除全部广告 (2023-12-15) | 6.20.0 | 情海网盘 | 36.6 MB |
+| 304 | [阅读] 七猫小说_7.32 (2024-01-12) | 7.32.0 | 情海网盘 | 55.3 MB |
+| 305 | [阅读] 七猫小说_破解会员 (2023-12-26) | 1.0.0 | 情海网盘 | 37.9 MB |
+| 306 | [阅读] 七猫小说Pro_7.14 (2024-02-03) | 7.14.0 | 情海网盘 | 42.5 MB |
+| 307 | [阅读] 全民阅读_1.0.7 (2024-01-06) | 1.0.7 | 情海网盘 | 88.5 MB |
+| 308 | [阅读] 卤蛋畅听书 (2024-01-20) | 1.0.0 | 情海网盘 | 15.6 MB |
+| 309 | [阅读] 可达阅读器_2.1.4 (2024-10-06) | 2.1.4 | 情海网盘 | 59.7 MB |
+| 310 | [阅读] 咪咪阅读 (2024-02-19) | 1.0.0 | 情海网盘 | 100.3 MB |
+| 311 | [阅读] 咪咪阅读Crack (2023-12-26) | 1.0.0 | 情海网盘 | 100.3 MB |
+| 312 | [阅读] 喵喵阅读_1.2.2 (2024-01-28) | 1.2.2 | 情海网盘 | 26.2 MB |
+| 313 | [阅读] 夜猫阅读_1.0.0 (2024-02-19) | 1.0.0 | 情海网盘 | 26.6 MB |
+| 314 | [阅读] 小说阅读器_1.9 (2024-01-28) | 1.9.0 | 情海网盘 | 35.6 MB |
+| 315 | [阅读] 得间小说-解锁vip (2024-02-07) | 1.0.0 | 情海网盘 | 46.7 MB |
+| 316 | [阅读] 得间小说_4.9.6 (2023-12-15) | 4.9.6 | 情海网盘 | 47.2 MB |
+| 317 | [阅读] 新语听书_4.2.23 (2024-01-28) | 4.2.23 | 情海网盘 | 72.5 MB |
+| 318 | [阅读] 新语听书_4.2.24 (2024-02-19) | 4.2.24 | 情海网盘 | 71.2 MB |
+| 319 | [阅读] 新语听书_v4.2.23 (2024-01-11) | 4.2.23 | 情海网盘 | 73.0 MB |
+| 320 | [阅读] 星文阅读_1.0 (2024-01-06) | 1.0.0 | 情海网盘 | 10.1 MB |
+| 321 | [阅读] 有妖气漫画 (2024-01-06) | 1.0.0 | 情海网盘 | 51.6 MB |
+| 322 | [阅读] 极简阅读_2.1.0 (2024-02-12) | 2.1.0 | 情海网盘 | 38.6 MB |
+| 323 | [阅读] 氧气听书_5.5.4_解锁VIP章节 (2024-01-06) | 5.5.4 | 情海网盘 | 31.8 MB |
+| 324 | [阅读] 河马阅读器_1.4.8 (2024-02-24) | 1.4.8 | 情海网盘 | 30.7 MB |
+| 325 | [阅读] 淘淘阅读_1.9.9 (2023-12-26) | 1.9.9 | 情海网盘 | 24.8 MB |
+| 326 | [阅读] 淘淘阅读_1.9.9点添加书源-搜索 (2023-12-15) | 1.9.9 | 情海网盘 | 24.8 MB |
+| 327 | [阅读] 淘淘阅读_2.0.0 (2024-01-05) | 2.0.0 | 情海网盘 | 24.8 MB |
+| 328 | [阅读] 源阅读 (2024-02-19) | 1.0.0 | 情海网盘 | 27.2 MB |
+| 329 | [阅读] 源阅读1.5.0 (2024-01-06) | 1.5.0 | 情海网盘 | 29.4 MB |
+| 330 | [阅读] 源阅读_1.4.9 (2024-02-07) | 1.4.9 | 情海网盘 | 29.0 MB |
+| 331 | [阅读] 源阅读_1.5.0 (2024-02-07) | 1.5.0 | 情海网盘 | 29.6 MB |
+| 332 | [阅读] 源阅读_ipa.store (2023-12-26) | 1.0.0 | 情海网盘 | 27.2 MB |
+| 333 | [阅读] 漫画大全_1.05 (2024-02-08) | 1.05.0 | 情海网盘 | 95.3 MB |
+| 334 | [阅读] 漫画脸相机 (2023-12-26) | 1.0.0 | 情海网盘 | 17.9 MB |
+| 335 | [阅读] 电子书阅读器 (2024-01-06) | 1.0.0 | 情海网盘 | 55.3 MB |
+| 336 | [阅读] 番茄小说 破解会员 (2024-01-06) | 1.0.0 | 情海网盘 | 67.7 MB |
+| 337 | [阅读] 番茄小说-破解会员 (2023-12-26) | 1.0.0 | 情海网盘 | 57.8 MB |
+| 338 | [阅读] 番茄小说_5.2.1 (2024-02-07) | 5.2.1 | 情海网盘 | 66.8 MB |
+| 339 | [阅读] 番茄小说_5.3.1VIP (2024-01-06) | 5.3.1 | 情海网盘 | 57.8 MB |
+| 340 | [阅读] 番茄小说_5.3.9 (2024-02-03) | 5.3.9 | 情海网盘 | 62.1 MB |
+| 341 | [阅读] 番茄小说_5.4.1 (2024-02-07) | 5.4.1 | 情海网盘 | 61.0 MB |
+| 342 | [阅读] 番茄小说_5.4.7 (2024-02-03) | 5.4.7 | 情海网盘 | 67.8 MB |
+| 343 | [阅读] 番茄小说_5.4.7-VIP破解版 (2023-12-18) | 5.4.7 | 情海网盘 | 69.9 MB |
+| 344 | [阅读] 番茄小说_5.5.0 (2024-02-07) | 5.5.0 | 情海网盘 | 68.0 MB |
+| 345 | [阅读] 番茄小说_5.5.7_VIP (2023-12-26) | 5.5.7 | 情海网盘 | 76.7 MB |
+| 346 | [阅读] 番茄小说_5.8.0 (2024-02-03) | 5.8.0 | 情海网盘 | 73.4 MB |
+| 347 | [阅读] 番茄小说_5.8.7 (2024-02-07) | 5.8.7 | 情海网盘 | 91.4 MB |
+| 348 | [阅读] 番茄小说_5.8.7_VIP (2024-02-07) | 5.8.7 | 情海网盘 | 93.9 MB |
+| 349 | [阅读] 番茄小说_5.9.7_破解版 (2023-12-20) | 5.9.7 | 情海网盘 | 72.9 MB |
+| 350 | [阅读] 番茄小说_5.9.7破解vip (2023-12-19) | 5.9.7 | 情海网盘 | 96.6 MB |
+| 351 | [阅读] 番茄小说_6.0.3 (2023-12-26) | 6.0.3 | 情海网盘 | 98.1 MB |
+| 352 | [阅读] 番茄小说_6.0.4_解锁会员+去广告 (2023-12-27) | 6.0.4 | 情海网盘 | 106.0 MB |
+| 353 | [阅读] 番茄小说_6.0.5破解会员 (2023-12-22) | 6.0.5 | 情海网盘 | 99.0 MB |
+| 354 | [阅读] 番茄小说_6.0.7VIP破解版 (2023-12-27) | 6.0.7 | 情海网盘 | 107.0 MB |
+| 355 | [阅读] 番茄小说_6.0.8 (2024-02-03) | 6.0.8 | 情海网盘 | 103.1 MB |
+| 356 | [阅读] 番茄小说_6.0.8_VIP破解版 (2023-12-27) | 6.0.8 | 情海网盘 | 102.7 MB |
+| 357 | [阅读] 番茄小说_6.0.9_VIP (2024-01-02) | 6.0.9 | 情海网盘 | 103.5 MB |
+| 358 | [阅读] 番茄小说_6.2.5_TF_图层 (2024-05-15) | 6.2.5 | 情海网盘 | 117.6 MB |
+| 359 | [阅读] 番茄小说Pro (2024-01-06) | 1.0.0 | 情海网盘 | 60.1 MB |
+| 360 | [阅读] 番茄小说VIP版本_5.2.3 (2024-01-06) | 5.2.3 | 情海网盘 | 173.8 MB |
+| 361 | [阅读] 番茄小说VIP破解 (2023-12-27) | 1.0.0 | 情海网盘 | 136.4 MB |
+| 362 | [阅读] 番薯小说阅读器_2.5.36 (2024-01-28) | 2.5.36 | 情海网盘 | 48.5 MB |
+| 363 | [阅读] 瞄上漫画 (2023-12-15) | 1.0.0 | 情海网盘 | 11.2 MB |
+| 364 | [阅读] 石头阅读 (2024-02-07) | 1.0.0 | 情海网盘 | 50.1 MB |
+| 365 | [阅读] 石头阅读_13.9 (2024-02-07) | 13.9.0 | 情海网盘 | 23.5 MB |
+| 366 | [阅读] 笔趣阁_1.0.5_看小说漫画神器 (2023-12-15) | 1.0.5 | 情海网盘 | 31.5 MB |
+| 367 | [阅读] 红果小说5.3.9 (2023-12-14) | 5.3.9 | 情海网盘 | 64.3 MB |
+| 368 | [阅读] 红果小说_5.3.9 (2024-03-02) | 5.3.9 | 情海网盘 | 61.6 MB |
+| 369 | [阅读] 红果小说_5.8.3_无广告弹窗 (2023-12-15) | 5.8.3 | 情海网盘 | 64.8 MB |
+| 370 | [阅读] 花火阅读_1.3.3 (2024-02-19) | 1.3.3 | 情海网盘 | 27.9 MB |
+| 371 | [阅读] 蒙哥阅读器_4.30 (2024-01-06) | 4.30.0 | 情海网盘 | 98.5 MB |
+| 372 | [阅读] 趣话漫画 (2024-01-06) | 1.0.0 | 情海网盘 | 19.1 MB |
+| 373 | [阅读] 阅友小说_4.1.70 (2024-01-07) | 4.1.70 | 情海网盘 | 42.7 MB |
+| 374 | [阅读] 青鸟阅读_2.1.2 (2024-02-19) | 2.1.2 | 情海网盘 | 42.2 MB |
+| 375 | [阅读] 飒漫画 (2024-01-06) | 1.0.0 | 情海网盘 | 78.3 MB |
+| 376 | [阅读] 飞韵听书看书 (2024-01-08) | 1.0.0 | 情海网盘 | 29.2 MB |
+| 377 | [阅读] 鲨鱼听书_0.3.6 (2024-02-19) | 0.3.6 | 情海网盘 | 22.7 MB |
 
-## 其他（300 个）
+## 其他（297 个）
 
 | # | 应用名 | 版本 | 开发者 | 大小 |
 |---|--------|------|--------|------|
@@ -3344,7 +3350,7 @@
 | 13 | [其他] amgi (2026-11-06) | 0.3.0 | antigluten | 38.0 MB |
 | 14 | [其他] AniBaka (2026-12-12) | 5.3.0 | AniBakaBaka | 22.6 MB |
 | 15 | [其他] AniCh (2026-12-19) | 1.5.32 | Sle2p | 39.8 MB |
-| 16 | [其他] antigravity-mobile (2026-12-06) | 1.3.9 | GHSaiMo | 23.8 MB |
+| 16 | [其他] antigravity-mobile (2026-12-04) | 1.3.2 | GHSaiMo | 13.9 MB |
 | 17 | [其他] APNS Demo (2024-04-17) | 1.00 | CyPwn | 75.6 KB |
 | 18 | [其他] AppCake+ (2022-09-16) | 7.2.2 | CyPwn | 16.4 MB |
 | 19 | [其他] appdb (2023-08-24) | 1.1.6 | ned | 22.2 MB |
@@ -3358,117 +3364,117 @@
 | 27 | [其他] bitchat (2025-08-03) | 1.2.1 | CyPwn | 2.1 MB |
 | 28 | [其他] blobswap (2026-12-13) | 1.0 | rooootdev | 3.0 MB |
 | 29 | [其他] BlueWallet (2026-07-21) | 8.0.1 | BlueWallet | 28.4 MB |
-| 30 | [其他] BundleReader (2024-04-19) | 1.0 | CyPwn | 69.9 KB |
-| 31 | [其他] callrecorder (2024-07-07) | 2.93 | CyPwn | 106.3 MB |
-| 32 | [其他] CapCut++ (2026-11-02) | 12.6.0 | BYTEDANCE PTE. LTD. | 139.9 MB |
-| 33 | [其他] CAPerfHUDSwift (2024-06-14) | 1.0.2 | CyPwn | 1.0 MB |
-| 34 | [其他] carriers (2026-11-15) | 1.2.1 | yvl013 | 2.6 MB |
-| 35 | [其他] Channels (2020-03-24) | 1.8.0 | Furkan Simsir | 8.7 MB |
-| 36 | [其他] chatgpt-ios-wrapper (2026-12-06) | 1.12.1 | quangtruong2003 | 1.1 MB |
-| 37 | [其他] ChatGPTw15 (2025-08-09) | 1.0 | CyPwn | 2.4 MB |
-| 38 | [其他] ChromaHue (2022-11-07) | 2.1.0 | CyPwn | 2.8 MB |
-| 39 | [其他] cl1m4x (2022-11-07) | 1.3 | CyPwn | 16.5 MB |
-| 40 | [其他] ClarityWallpaperPro7.2.6 (2022-05-12) | 7.2.6 | CyPwn | 41.9 MB |
-| 41 | [其他] Climax (2024-07-07) | 2.1 | CyPwn | 939.1 KB |
-| 42 | [其他] CloverPit (2026-07-07) | 1.4.8 | CyPwn | 139.6 MB |
-| 43 | [其他] course_helper (2026-12-17) | 1.2.8 | AneryCoft | 25.4 MB |
-| 44 | [其他] CrazyCattle3D (2025-04-22) | 1.0.0 | CyPwn | 56.7 MB |
-| 45 | [其他] Crunchyroll++ (2019-10-01) | 3.5.1 | unlimapps | 11.1 MB |
-| 46 | [其他] CryptoMiner (2023-10-18) | 0.5 | CyPwn | 65.8 MB |
-| 47 | [其他] CyPwnStore (2025-03-16) | 7.1 | CyPwn | 854.5 KB |
-| 48 | [其他] DarkSpeed (2026-08-08) | 1.0 | huami1314 | 929.3 KB |
-| 49 | [其他] Dartotsu (2026-11-24) | 1.2.2 | aayush2622 | 84.8 MB |
-| 50 | [其他] Deezer++ (2023-10-22) | 7.15.0 | iJulioVerne | 30.6 MB |
-| 51 | [其他] Delta iPac Edition (2021-11-19) | 1 | Riley Testut & Ian Clawson | 18.8 MB |
-| 52 | [其他] Deltarune (2025-08-30) | 1.1.727 | CyPwn | 472.8 MB |
-| 53 | [其他] Deltroid (2023-02-02) | 1.5 | SideStore Team | 46.1 MB |
-| 54 | [其他] DLiPA (2026-08-03) | 1.4 | Ahmed Bafkir | 521.7 KB |
-| 55 | [其他] Doer (2026-11-17) | 1.8.8.1 | moliango | 27.2 MB |
-| 56 | [其他] DolphiniOS (2026-06-20) | 5.0.0 | OatmealDome | 17.1 MB |
-| 57 | [其他] DramaFlix (2023-03-25) | 1.1.0 | CyPwn | 11.3 MB |
-| 58 | [其他] dsh-mobile (2026-12-20) | 1.9.1 | Clarklevis1995 | 39.9 MB |
-| 59 | [其他] dsh-tether (2026-12-15) | 0.2.3 | zexadev | 6.7 MB |
-| 60 | [其他] DualgramPro (2022-05-03) | 1.22 | CyPwn | 3.4 MB |
-| 61 | [其他] DukeX (2026-06-30) | 1.0.2 | Manic EMU Development Team | 19.4 MB |
-| 62 | [其他] Dystopia (2023-06-25) | 1.0.0 | CyPwn | 14.0 MB |
-| 63 | [其他] Egern (2024-05-10) | 1.19.1 | CyPwn | 16.0 MB |
-| 64 | [其他] EhPanda (2026-11-30) | 3.1.0 | EhPanda-Team | 20.1 MB |
-| 65 | [其他] emuThreeDS (2023-05-13) | 1.0.5.2 | Antique | 30.3 MB |
-| 66 | [其他] ESign 5.0 noLogs V1.1 (2024-07-10) | 5.0.0 | CyPwn | 7.7 MB |
-| 67 | [其他] EvictLib (2026-11-25) | 1.0 | vassilidev | 1.5 MB |
-| 68 | [其他] EzFN (2023-11-18) | 10.00.0 | CyPwn | 73.0 MB |
-| 69 | [其他] Fathom (2026-09-14) | 1.0.0 | Leviidev | 1.1 MB |
-| 70 | [其他] Feather (2026-12-09) | 2.10.0 | Samara | 13.5 MB |
-| 71 | [其他] FileBrowser Pro (2025-07-16) | 25.7 | CyPwn | 27.1 MB |
-| 72 | [其他] Filmr Pro (2020-12-17) | 7.5.4 | Stei App | 209.5 MB |
-| 73 | [其他] Filza Escaped (2020-05-04) | 3.7 | Bas vT | 13.9 MB |
-| 74 | [其他] FineReader PDF Pro (2022-08-21) | 15.4.2 | CyPwn | 61.4 MB |
-| 75 | [其他] Firebird Emu (2023-01-07) | 1.5 | nspire-emus | 9.5 MB |
-| 76 | [其他] Fladder (2026-11-20) | 0.12.1 | DonutWare | 35.1 MB |
-| 77 | [其他] Flake (2026-12-19) | 1.2.5 | squairdev | 2.6 MB |
-| 78 | [其他] fluxdo (2026-12-15) | 0.2.34 | Lingyan000 | 50.1 MB |
-| 79 | [其他] forja-ios (2026-12-15) | 1.7 | Apolox28 | 10.6 MB |
-| 80 | [其他] Fortnite+Release-7.40-CL (2025-11-30) | 7.40.2 | CyPwn | 94.3 MB |
-| 81 | [其他] FRLegends++ (2022-10-06) | 0.3.2 | CyPwn | 95.7 MB |
-| 82 | [其他] FTPManager (2025-05-20) | 8.5.4 | CyPwn | 23.1 MB |
-| 83 | [其他] Garden-Launcher-iOS (2026-11-22) | 7.10 | hanprm9-dot | 31.8 MB |
-| 84 | [其他] GBA4iOS (2020-03-24) | 2.1 | Riley Testut | 7.6 MB |
-| 85 | [其他] GeniePro (2024-10-05) | 7.1.2 | CyPwn | 57.4 MB |
-| 86 | [其他] GeraKStore (2026-12-23) | 13.90 | gkuhtov | 49.7 MB |
-| 87 | [其他] GoCoEdit (2025-09-01) | 23.0 | CyPwn | 14.0 MB |
-| 88 | [其他] Grid-Mobile (2026-12-15) | 2.3.0 | Rezivure | 43.3 MB |
-| 89 | [其他] Haaretz Eng Unlocked (2024-07-10) | 5.60 | CyPwn | 17.0 MB |
-| 90 | [其他] Haaretz Heb Unlocked (2024-07-10) | 5.2.176 | CyPwn | 29.1 MB |
-| 91 | [其他] Hanairo (2026-07-21) | 1.0.0 | youshen2 | 5.1 MB |
-| 92 | [其他] HeadsUp Satella (2022-11-20) | 5.1.41 | CyPwn | 178.5 MB |
-| 93 | [其他] HelloWeatherVIP (2024-07-28) | 3.13.15 | CyPwn | 9.8 MB |
-| 94 | [其他] HG-ios (2026-11-29) | 1.3.27 | a54731037 | 7.4 MB |
-| 95 | [其他] HomeRoll (2026-12-16) | 1.0.36 | silentprovider423 | 3.0 MB |
-| 96 | [其他] hongguo-ios-releases (2026-11-29) | 1.3.27 | a54731037 | 7.4 MB |
-| 97 | [其他] horizon-pocket-edition-ios (2026-12-23) | 1.1.6 | shopifygav222 | 53.3 MB |
-| 98 | [其他] Husk (2026-11-05) | 3.4 | Leviidev | 135.7 MB |
-| 99 | [其他] Husk-zh-Hans (2026-10-18) | 3.0.0 | ghb997 | 172.4 MB |
-| 100 | [其他] iDeck (2026-11-06) | 0.1.3 | kuscholar | 165.8 MB |
-| 101 | [其他] iDOS (2020-10-20) | 2.1 | litchie | 5.4 MB |
-| 102 | [其他] Ignited (2024-01-29) | 1.8.6 | Lit Development | 71.1 MB |
-| 103 | [其他] iLoaderX (2026-12-23) | 1.7.6 | iamgasgass | 24.3 MB |
-| 104 | [其他] iNDS (2021-03-01) | 1.10.8 | iNDS Team | 8.2 MB |
-| 105 | [其他] ios-source (2026-12-22) | 1.3.0.3 | sevexs | 1.3 MB |
-| 106 | [其他] iota6.0 (2024-12-30) | 13.1.0 | CyPwn | 182.3 MB |
-| 107 | [其他] iPadn (2026-11-23) | 2.3.5 | mengangs | 47.7 MB |
-| 108 | [其他] iperf-ios (2026-11-29) | 1.0 | ndfred | 135.1 KB |
-| 109 | [其他] Iridium (2026-10-04) | 0.2.0 | intraducine | 381.4 MB |
-| 110 | [其他] iTablaPro (2022-08-21) | 11.6.1 | CyPwn | 40.8 MB |
-| 111 | [其他] iTorrent (2026-12-01) | 2.3.0 | XITRIX | 23.9 MB |
-| 112 | [其他] iTransmission (2025-03-31) | 1.0 | CyPwn | 3.5 MB |
-| 113 | [其他] Jaility (2022-08-04) | 1.2 | CyPwn | 1.2 MB |
-| 114 | [其他] Jump (2025-03-12) | 9.8.0 | CyPwn | 27.1 MB |
-| 115 | [其他] kartpad (2026-10-05) | 0.7.13 | chrissotraidis | 8.2 MB |
-| 116 | [其他] Kazumi (2026-12-21) | 2.5.1 | Predidit | 30.1 MB |
-| 117 | [其他] Kazumi-Swift (2026-12-21) | 3.2.1 | LinkPass888 | 20.1 MB |
-| 118 | [其他] Keka (2023-01-11) | 1.0.1 | CyPwn | 12.9 MB |
-| 119 | [其他] KillMyOTA (2023-01-30) | 1.1 | CyPwn | 331.5 KB |
-| 120 | [其他] kioku (2026-12-23) | 0.2.15 | krmanik | 105.0 MB |
-| 121 | [其他] kok3shidoll (2022-05-17) | 2.2.1 | CyPwn | 8.7 MB |
-| 122 | [其他] KPAttendance (2026-12-20) | 1.1.17 | ongkiii | 2.5 MB |
-| 123 | [其他] Kumone (2026-12-12) | 0.4.2 | missuo | 4.6 MB |
-| 124 | [其他] LensLink (2026-11-29) | 1.18.0 | MyNamesEMurray | 6.8 MB |
-| 125 | [其他] LightNovelShelf (2026-11-25) | 1.13.3 | LightNovelShelf | 11.4 MB |
-| 126 | [其他] LinuxRunner (2026-11-29) | 1.1.3 | mxhm11cr | 30.3 MB |
-| 127 | [其他] linyu (2026-12-22) | 3.2.3 | yehu-imei | 2.0 MB |
-| 128 | [其他] LiveContainer+SideStore (2026-12-18) | 3.8.16 | LiveContainer Team | 21.0 MB |
-| 129 | [其他] LoveIwara (2026-12-10) | 0.9.0 | FoxSensei001 | 45.8 MB |
-| 130 | [其他] LSX4 (2026-12-10) | 128.9955 | lpfoj | 74.0 MB |
-| 131 | [其他] Madeira (2026-11-04) | 0.2.0 | Will Faust | 177.8 MB |
-| 132 | [其他] maid2 0 (2025-05-05) | 2.0.7 | CyPwn | 30.1 MB |
-| 133 | [其他] MAME4iOS (2022-12-12) | 2022.5 | yoshisuga | 49.9 MB |
-| 134 | [其他] ManicEMU (2026-12-16) | 2.1.0 | Manic EMU Development Team | 311.2 MB |
-| 135 | [其他] marquee-ios (2026-12-11) | 0.1.125 | nphil | 24.0 MB |
-| 136 | [其他] mattermost-mobile (2026-12-19) | 2.47.1 | mattermost | 46.6 MB |
-| 137 | [其他] Messenger++ (2026-10-17) | 584.0.0 | Michael Lema | 119.2 MB |
-| 138 | [其他] Mini vMac (2024-07-09) | 2.6 | Gryphel Project & zydeco | 652.8 KB |
-| 139 | [其他] MiniWatts (2026-12-06) | 1.7.1 | ResistanceTo | 3.2 MB |
-| 140 | [其他] Mornye (2026-12-18) | 5.5.5 | zarzet | 38.1 MB |
+| 30 | [其他] brave-browser (2026-12-24) | 1.103.55 | brave | 290.7 MB |
+| 31 | [其他] BundleReader (2024-04-19) | 1.0 | CyPwn | 69.9 KB |
+| 32 | [其他] callrecorder (2024-07-07) | 2.93 | CyPwn | 106.3 MB |
+| 33 | [其他] CapCut++ (2026-11-02) | 12.6.0 | BYTEDANCE PTE. LTD. | 139.9 MB |
+| 34 | [其他] CAPerfHUDSwift (2024-06-14) | 1.0.2 | CyPwn | 1.0 MB |
+| 35 | [其他] carriers (2026-11-15) | 1.2.1 | yvl013 | 2.6 MB |
+| 36 | [其他] Channels (2020-03-24) | 1.8.0 | Furkan Simsir | 8.7 MB |
+| 37 | [其他] chatgpt-ios-wrapper (2026-12-06) | 1.12.1 | quangtruong2003 | 1.1 MB |
+| 38 | [其他] ChatGPTw15 (2025-08-09) | 1.0 | CyPwn | 2.4 MB |
+| 39 | [其他] ChromaHue (2022-11-07) | 2.1.0 | CyPwn | 2.8 MB |
+| 40 | [其他] cl1m4x (2022-11-07) | 1.3 | CyPwn | 16.5 MB |
+| 41 | [其他] ClarityWallpaperPro7.2.6 (2022-05-12) | 7.2.6 | CyPwn | 41.9 MB |
+| 42 | [其他] Climax (2024-07-07) | 2.1 | CyPwn | 939.1 KB |
+| 43 | [其他] CloverPit (2026-07-07) | 1.4.8 | CyPwn | 139.6 MB |
+| 44 | [其他] coolapk-desktop (2026-12-24) | 1.51.3 | coolapk-desktop | 9.0 MB |
+| 45 | [其他] course_helper (2026-12-17) | 1.2.8 | AneryCoft | 25.4 MB |
+| 46 | [其他] CrazyCattle3D (2025-04-22) | 1.0.0 | CyPwn | 56.7 MB |
+| 47 | [其他] Crunchyroll++ (2019-10-01) | 3.5.1 | unlimapps | 11.1 MB |
+| 48 | [其他] CryptoMiner (2023-10-18) | 0.5 | CyPwn | 65.8 MB |
+| 49 | [其他] CyPwnStore (2025-03-16) | 7.1 | CyPwn | 854.5 KB |
+| 50 | [其他] DarkSpeed (2026-08-08) | 1.0 | huami1314 | 929.3 KB |
+| 51 | [其他] Dartotsu (2026-11-24) | 1.2.2 | aayush2622 | 84.8 MB |
+| 52 | [其他] Deezer++ (2023-10-22) | 7.15.0 | iJulioVerne | 30.6 MB |
+| 53 | [其他] Delta iPac Edition (2021-11-19) | 1 | Riley Testut & Ian Clawson | 18.8 MB |
+| 54 | [其他] Deltarune (2025-08-30) | 1.1.727 | CyPwn | 472.8 MB |
+| 55 | [其他] Deltroid (2023-02-02) | 1.5 | SideStore Team | 46.1 MB |
+| 56 | [其他] DLiPA (2026-08-03) | 1.4 | Ahmed Bafkir | 521.7 KB |
+| 57 | [其他] Doer (2026-11-17) | 1.8.8.1 | moliango | 27.2 MB |
+| 58 | [其他] DolphiniOS (2026-06-20) | 5.0.0 | OatmealDome | 17.1 MB |
+| 59 | [其他] DramaFlix (2023-03-25) | 1.1.0 | CyPwn | 11.3 MB |
+| 60 | [其他] dsh-mobile (2026-12-20) | 1.9.1 | Clarklevis1995 | 39.9 MB |
+| 61 | [其他] dsh-tether (2026-12-15) | 0.2.3 | zexadev | 6.7 MB |
+| 62 | [其他] DualgramPro (2022-05-03) | 1.22 | CyPwn | 3.4 MB |
+| 63 | [其他] DukeX (2026-06-30) | 1.0.2 | Manic EMU Development Team | 19.4 MB |
+| 64 | [其他] Dystopia (2023-06-25) | 1.0.0 | CyPwn | 14.0 MB |
+| 65 | [其他] Egern (2024-05-10) | 1.19.1 | CyPwn | 16.0 MB |
+| 66 | [其他] EhPanda (2026-11-30) | 3.1.0 | EhPanda-Team | 20.1 MB |
+| 67 | [其他] emuThreeDS (2023-05-13) | 1.0.5.2 | Antique | 30.3 MB |
+| 68 | [其他] ESign 5.0 noLogs V1.1 (2024-07-10) | 5.0.0 | CyPwn | 7.7 MB |
+| 69 | [其他] EvictLib (2026-11-25) | 1.0 | vassilidev | 1.5 MB |
+| 70 | [其他] EzFN (2023-11-18) | 10.00.0 | CyPwn | 73.0 MB |
+| 71 | [其他] Fathom (2026-09-14) | 1.0.0 | Leviidev | 1.1 MB |
+| 72 | [其他] Feather (2026-12-09) | 2.10.0 | Samara | 13.5 MB |
+| 73 | [其他] FileBrowser Pro (2025-07-16) | 25.7 | CyPwn | 27.1 MB |
+| 74 | [其他] Filmr Pro (2020-12-17) | 7.5.4 | Stei App | 209.5 MB |
+| 75 | [其他] Filza Escaped (2020-05-04) | 3.7 | Bas vT | 13.9 MB |
+| 76 | [其他] FineReader PDF Pro (2022-08-21) | 15.4.2 | CyPwn | 61.4 MB |
+| 77 | [其他] Firebird Emu (2023-01-07) | 1.5 | nspire-emus | 9.5 MB |
+| 78 | [其他] Fladder (2026-11-20) | 0.12.1 | DonutWare | 35.1 MB |
+| 79 | [其他] Flake (2026-12-19) | 1.2.5 | squairdev | 2.6 MB |
+| 80 | [其他] fluxdo (2026-12-15) | 0.2.34 | Lingyan000 | 50.1 MB |
+| 81 | [其他] forja-ios (2026-12-15) | 1.7 | Apolox28 | 10.6 MB |
+| 82 | [其他] Fortnite+Release-7.40-CL (2025-11-30) | 7.40.2 | CyPwn | 94.3 MB |
+| 83 | [其他] FRLegends++ (2022-10-06) | 0.3.2 | CyPwn | 95.7 MB |
+| 84 | [其他] FTPManager (2025-05-20) | 8.5.4 | CyPwn | 23.1 MB |
+| 85 | [其他] Garden-Launcher-iOS (2026-11-22) | 7.10 | hanprm9-dot | 31.8 MB |
+| 86 | [其他] GBA4iOS (2020-03-24) | 2.1 | Riley Testut | 7.6 MB |
+| 87 | [其他] GeniePro (2024-10-05) | 7.1.2 | CyPwn | 57.4 MB |
+| 88 | [其他] GeraKStore (2026-12-23) | 13.90 | gkuhtov | 49.7 MB |
+| 89 | [其他] GoCoEdit (2025-09-01) | 23.0 | CyPwn | 14.0 MB |
+| 90 | [其他] Grid-Mobile (2026-12-15) | 2.3.0 | Rezivure | 43.3 MB |
+| 91 | [其他] Haaretz Eng Unlocked (2024-07-10) | 5.60 | CyPwn | 17.0 MB |
+| 92 | [其他] Haaretz Heb Unlocked (2024-07-10) | 5.2.176 | CyPwn | 29.1 MB |
+| 93 | [其他] Hanairo (2026-07-21) | 1.0.0 | youshen2 | 5.1 MB |
+| 94 | [其他] HeadsUp Satella (2022-11-20) | 5.1.41 | CyPwn | 178.5 MB |
+| 95 | [其他] HelloWeatherVIP (2024-07-28) | 3.13.15 | CyPwn | 9.8 MB |
+| 96 | [其他] HG-ios (2026-11-29) | 1.3.27 | a54731037 | 7.4 MB |
+| 97 | [其他] HomeRoll (2026-12-16) | 1.0.36 | silentprovider423 | 3.0 MB |
+| 98 | [其他] hongguo-ios-releases (2026-11-29) | 1.3.27 | a54731037 | 7.4 MB |
+| 99 | [其他] horizon-pocket-edition-ios (2026-12-24) | 1.1.7 | shopifygav222 | 53.4 MB |
+| 100 | [其他] Husk (2026-11-05) | 3.4 | Leviidev | 135.7 MB |
+| 101 | [其他] Husk-zh-Hans (2026-10-18) | 3.0.0 | ghb997 | 172.4 MB |
+| 102 | [其他] iDeck (2026-11-06) | 0.1.3 | kuscholar | 165.8 MB |
+| 103 | [其他] iDOS (2020-10-20) | 2.1 | litchie | 5.4 MB |
+| 104 | [其他] Ignited (2024-01-29) | 1.8.6 | Lit Development | 71.1 MB |
+| 105 | [其他] iLoaderX (2026-12-23) | 1.7.6 | iamgasgass | 24.3 MB |
+| 106 | [其他] iNDS (2021-03-01) | 1.10.8 | iNDS Team | 8.2 MB |
+| 107 | [其他] ios-source (2026-12-22) | 1.3.0.3 | sevexs | 1.3 MB |
+| 108 | [其他] iota6.0 (2024-12-30) | 13.1.0 | CyPwn | 182.3 MB |
+| 109 | [其他] iPadn (2026-11-23) | 2.3.5 | mengangs | 47.7 MB |
+| 110 | [其他] iperf-ios (2026-11-29) | 1.0 | ndfred | 135.1 KB |
+| 111 | [其他] Iridium (2026-10-04) | 0.2.0 | intraducine | 381.4 MB |
+| 112 | [其他] iTablaPro (2022-08-21) | 11.6.1 | CyPwn | 40.8 MB |
+| 113 | [其他] iTorrent (2026-12-01) | 2.3.0 | XITRIX | 23.9 MB |
+| 114 | [其他] iTransmission (2025-03-31) | 1.0 | CyPwn | 3.5 MB |
+| 115 | [其他] Jaility (2022-08-04) | 1.2 | CyPwn | 1.2 MB |
+| 116 | [其他] Jump (2025-03-12) | 9.8.0 | CyPwn | 27.1 MB |
+| 117 | [其他] kartpad (2026-10-05) | 0.7.13 | chrissotraidis | 8.2 MB |
+| 118 | [其他] Kazumi (2026-12-21) | 2.5.1 | Predidit | 30.1 MB |
+| 119 | [其他] Kazumi-Swift (2026-12-21) | 3.2.1 | LinkPass888 | 20.1 MB |
+| 120 | [其他] Keka (2023-01-11) | 1.0.1 | CyPwn | 12.9 MB |
+| 121 | [其他] KillMyOTA (2023-01-30) | 1.1 | CyPwn | 331.5 KB |
+| 122 | [其他] kioku (2026-12-23) | 0.2.15 | krmanik | 105.0 MB |
+| 123 | [其他] kok3shidoll (2022-05-17) | 2.2.1 | CyPwn | 8.7 MB |
+| 124 | [其他] KPAttendance (2026-12-20) | 1.1.17 | ongkiii | 2.5 MB |
+| 125 | [其他] Kumone (2026-12-12) | 0.4.2 | missuo | 4.6 MB |
+| 126 | [其他] LensLink (2026-11-29) | 1.18.0 | MyNamesEMurray | 6.8 MB |
+| 127 | [其他] LightNovelShelf (2026-11-25) | 1.13.3 | LightNovelShelf | 11.4 MB |
+| 128 | [其他] LinuxRunner (2026-11-29) | 1.1.3 | mxhm11cr | 30.3 MB |
+| 129 | [其他] linyu (2026-12-22) | 3.2.3 | yehu-imei | 2.0 MB |
+| 130 | [其他] LiveContainer+SideStore (2026-12-18) | 3.8.16 | LiveContainer Team | 21.0 MB |
+| 131 | [其他] LoveIwara (2026-12-10) | 0.9.0 | FoxSensei001 | 45.8 MB |
+| 132 | [其他] LSX4 (2026-12-10) | 128.9955 | lpfoj | 74.0 MB |
+| 133 | [其他] maid2 0 (2025-05-05) | 2.0.7 | CyPwn | 30.1 MB |
+| 134 | [其他] MAME4iOS (2022-12-12) | 2022.5 | yoshisuga | 49.9 MB |
+| 135 | [其他] ManicEMU (2026-12-16) | 2.1.0 | Manic EMU Development Team | 311.2 MB |
+| 136 | [其他] marquee-ios (2026-12-11) | 0.1.125 | nphil | 24.0 MB |
+| 137 | [其他] mattermost-mobile (2026-12-19) | 2.47.1 | mattermost | 46.6 MB |
+| 138 | [其他] Messenger++ (2026-10-17) | 584.0.0 | Michael Lema | 119.2 MB |
+| 139 | [其他] Mini vMac (2024-07-09) | 2.6 | Gryphel Project & zydeco | 652.8 KB |
+| 140 | [其他] MiniWatts (2026-12-06) | 1.7.1 | ResistanceTo | 3.2 MB |
 | 141 | [其他] Musly (2026-12-08) | 2.1.0 | dddevid | 13.7 MB |
 | 142 | [其他] Naiad (2022-12-31) | 1.0 | CyPwn | 16.5 MB |
 | 143 | [其他] neechan (2026-11-26) | 2.5.5 | leros1337 | 15.0 MB |
@@ -3575,57 +3581,54 @@
 | 244 | [其他] TrollFools (2026-03-27) | 4.2 | huami1314 | 5.8 MB |
 | 245 | [其他] True Skate (2025-12-14) | 1.5.102 | CyPwn | 115.9 MB |
 | 246 | [其他] TS.Notes (2025-01-24) | 0.1 | CyPwn | 493.3 KB |
-| 247 | [其他] Tsumiru (2026-12-09) | 1.7.0 | Suwayomi | 16.7 MB |
-| 248 | [其他] TwinDesk (2026-12-24) | 3.4.1 | InukaAsith | 5.4 MB |
-| 249 | [其他] TwitchAdBlock (2026-12-23) | 32.5 | gunnerkidBT | 180.6 MB |
-| 250 | [其他] Ulysses 27.3k (2022-11-06) | 27.3 | CyPwn | 20.4 MB |
-| 251 | [其他] UniversalPaperclips (2025-05-17) | 2.1.0 | CyPwn | 16.1 MB |
-| 252 | [其他] UTM (2026-11-18) | 5.0.9 | osy | 143.7 MB |
-| 253 | [其他] UTM SE (2023-08-04) | 4.3.5 | osy | 208.1 MB |
-| 254 | [其他] VCMI (2026-08-15) | 1.7.5 | VCMI Team | 26.9 MB |
-| 255 | [其他] VeneraNext (2026-12-22) | 1.21.0 | CyrilPeng | 21.2 MB |
-| 256 | [其他] Vesc Tool (2026-02-20) | 6.06.2 | CyPwn | 86.3 MB |
-| 257 | [其他] VidList (2024-07-28) | 1.2 | CyPwn | 19.1 MB |
-| 258 | [其他] Vinegar (2022-11-26) | 2.4.2 | CyPwn | 210.5 KB |
-| 259 | [其他] Violyn 1 4 (2026-01-12) | 1.4.4 | CyPwn | 1.2 MB |
-| 260 | [其他] vision-mobile (2025-04-01) | 3.3.0 | ecency | 28.1 MB |
-| 261 | [其他] VisionMPV (2026-12-20) | 1.38.29 | sunweike | 45.6 MB |
-| 262 | [其他] VRCM (2026-12-22) | 1.1.7 | vrcm-team | 25.9 MB |
-| 263 | [其他] Wallcraft Pro (2022-08-06) | 2.8 | CyPwn | 15.0 MB |
-| 264 | [其他] wallet (2026-10-08) | 2.114.66 | gemwalletcom | 31.9 MB |
-| 265 | [其他] WazePlus (2023-12-23) | 4.100.0 | CyPwn | 55.6 MB |
-| 266 | [其他] WDBFontOverwrite (2023-02-09) | 1.10.8 | Zhuowei + Ginsudev | 5.1 MB |
-| 267 | [其他] WDBRemoveThreeAppLimit (2023-02-16) | 1.0 | Zhuowei | 31.3 KB |
-| 268 | [其他] Whitelist (2023-03-30) | 1.1.0 | CyPwn | 585.1 KB |
-| 269 | [其他] WorldWallet (2026-12-19) | 0.7.0 | yann359 | 1.9 MB |
-| 270 | [其他] WQToolkit (2026-11-11) | 1.0 | MchinaMd57764 | 4.6 MB |
-| 271 | [其他] X++ (2026-12-17) | 12.53 | Densor | 293.0 MB |
-| 272 | [其他] yatse-ios (2026-12-17) | 1.0 | bpawnzZ | 3.4 MB |
-| 273 | [其他] Yattee (2026-10-31) | 2.0.0 | Yattee | 38.0 MB |
-| 274 | [其他] Yomiru (2026-11-30) | 1.7.0 | hesitation-snow | 14.9 MB |
-| 275 | [其他] YouCamPerfect (2022-09-26) | 5.76.1 | CyPwn | 124.9 MB |
-| 276 | [影音] atvTools (2025-02-25) | 1.5.0 | CyPwn | 19.9 MB |
-| 277 | [影音] KMusic (2026-03-12) | 2.3.0 | Mac-XK | 3.7 MB |
-| 278 | [影音] MD3Music (2026-11-09) | 6.2.0 | EPXiaohua | 56.8 MB |
-| 279 | [影音] SpotveeC (2025-11-21) | 3.5.3 | Whoeevee & Asdfzxcvbn | 83.0 MB |
-| 280 | [影音] TikTok++ (2026-11-10) | 47.7.0 | aJBbo | 516.1 MB |
-| 281 | [影音] VivaVideo VIP (2022-05-15) | 9.3.6 | CyPwn | 83.5 MB |
-| 282 | [影音] YTMusicUltimate v1.4.1 YTM6.03.1 (2026-12-20) | 9.51.1 | CyPwn | 108.3 MB |
-| 283 | [游戏] AirCard-iOS (2026-10-04) | 1.3.2 | Mak5er | 4.4 MB |
-| 284 | [游戏] Candy Crush (2022-08-08) | 1.226.0 | CyPwn | 76.4 MB |
-| 285 | [社交] Apollo for Reddit - GLASS (2026-12-14) | 4.2.1 | Christian Selig (& Apollo-Reborn contributors) | 129.7 MB |
-| 286 | [社交] Facebook++ (2026-12-17) | 591.0.0 | Michael Lema | 256.5 MB |
-| 287 | [社交] Instagram Rhino (2020-09-07) | 167.0 | Michael Lema | 61.9 MB |
-| 288 | [社交] Opaline (2026-12-17) | 1.13.0 | verback2308 | 6.4 MB |
-| 289 | [社交] Reddit++ (2026-12-16) | 2026.50.0 | Moe | 143.4 MB |
-| 290 | [系统工具] InjectionIPA (2025-12-05) | 5.0 | CyPwn | 4.2 MB |
-| 291 | [系统工具] Root (2022-09-14) | 1.0.0 | CyPwn | 2.8 MB |
-| 292 | [系统工具] XPatcher (2022-01-07) | 2.2 | Wh0ba | 348.8 KB |
-| 293 | [网络工具] Phantom VPN PhantomReset (2024-08-09) | 3.9.6 | CyPwn | 27.9 MB |
-| 294 | [网络工具] StarVPN (2022-11-15) | 3.6.0 | CyPwn | 6.2 MB |
-| 295 | [网络工具] The Free VPN (2025-08-02) | 1.10.1 | CyPwn | 97.6 MB |
-| 296 | [网络工具] VPN FAST (2025-08-20) | 1.8.6 | CyPwn | 24.2 MB |
-| 297 | [网络工具] VPN Freedom (2025-08-04) | 1.2.2 | CyPwn | 5.8 MB |
-| 298 | [网络工具] VPN Proxy Master (2025-08-05) | 2.2.8 | CyPwn | 13.2 MB |
-| 299 | [阅读] AnimeFlow (2026-12-18) | 2.8.1 | openAnimeFlow | 38.2 MB |
-| 300 | [阅读] 小浣熊阅读 (2026-12-18) | 0.1.26 | Aminark | 30.7 MB |
+| 247 | [其他] TwitchAdBlock (2026-12-23) | 32.5 | gunnerkidBT | 180.6 MB |
+| 248 | [其他] Ulysses 27.3k (2022-11-06) | 27.3 | CyPwn | 20.4 MB |
+| 249 | [其他] UniversalPaperclips (2025-05-17) | 2.1.0 | CyPwn | 16.1 MB |
+| 250 | [其他] UTM (2026-11-18) | 5.0.9 | osy | 143.7 MB |
+| 251 | [其他] UTM SE (2023-08-04) | 4.3.5 | osy | 208.1 MB |
+| 252 | [其他] VCMI (2026-08-15) | 1.7.5 | VCMI Team | 26.9 MB |
+| 253 | [其他] VeneraNext (2026-12-22) | 1.21.0 | CyrilPeng | 21.2 MB |
+| 254 | [其他] Vesc Tool (2026-02-20) | 6.06.2 | CyPwn | 86.3 MB |
+| 255 | [其他] VidList (2024-07-28) | 1.2 | CyPwn | 19.1 MB |
+| 256 | [其他] Vinegar (2022-11-26) | 2.4.2 | CyPwn | 210.5 KB |
+| 257 | [其他] Violyn 1 4 (2026-01-12) | 1.4.4 | CyPwn | 1.2 MB |
+| 258 | [其他] vision-mobile (2025-04-01) | 3.3.0 | ecency | 28.1 MB |
+| 259 | [其他] VisionMPV (2026-12-24) | 1.39.1 | sunweike | 62.3 MB |
+| 260 | [其他] VRCM (2026-12-22) | 1.1.7 | vrcm-team | 25.9 MB |
+| 261 | [其他] Wallcraft Pro (2022-08-06) | 2.8 | CyPwn | 15.0 MB |
+| 262 | [其他] wallet (2026-10-08) | 2.114.66 | gemwalletcom | 31.9 MB |
+| 263 | [其他] WazePlus (2023-12-23) | 4.100.0 | CyPwn | 55.6 MB |
+| 264 | [其他] WDBFontOverwrite (2023-02-09) | 1.10.8 | Zhuowei + Ginsudev | 5.1 MB |
+| 265 | [其他] WDBRemoveThreeAppLimit (2023-02-16) | 1.0 | Zhuowei | 31.3 KB |
+| 266 | [其他] Whitelist (2023-03-30) | 1.1.0 | CyPwn | 585.1 KB |
+| 267 | [其他] WorldWallet (2026-12-19) | 0.7.0 | yann359 | 1.9 MB |
+| 268 | [其他] WQToolkit (2026-11-11) | 1.0 | MchinaMd57764 | 4.6 MB |
+| 269 | [其他] X++ (2026-12-17) | 12.53 | Densor | 293.0 MB |
+| 270 | [其他] yatse-ios (2026-12-17) | 1.0 | bpawnzZ | 3.4 MB |
+| 271 | [其他] Yattee (2026-10-31) | 2.0.0 | Yattee | 38.0 MB |
+| 272 | [其他] Yomiru (2026-11-30) | 1.7.0 | hesitation-snow | 14.9 MB |
+| 273 | [其他] YouCamPerfect (2022-09-26) | 5.76.1 | CyPwn | 124.9 MB |
+| 274 | [影音] atvTools (2025-02-25) | 1.5.0 | CyPwn | 19.9 MB |
+| 275 | [影音] KMusic (2026-03-12) | 2.3.0 | Mac-XK | 3.7 MB |
+| 276 | [影音] MD3Music (2026-11-09) | 6.2.0 | EPXiaohua | 56.8 MB |
+| 277 | [影音] SpotveeC (2025-11-21) | 3.5.3 | Whoeevee & Asdfzxcvbn | 83.0 MB |
+| 278 | [影音] TikTok++ (2026-11-10) | 47.7.0 | aJBbo | 516.1 MB |
+| 279 | [影音] VivaVideo VIP (2022-05-15) | 9.3.6 | CyPwn | 83.5 MB |
+| 280 | [影音] YTMusicUltimate v1.4.1 YTM6.03.1 (2026-12-20) | 9.51.1 | CyPwn | 108.3 MB |
+| 281 | [游戏] AirCard-iOS (2026-10-04) | 1.3.2 | Mak5er | 4.4 MB |
+| 282 | [游戏] Candy Crush (2022-08-08) | 1.226.0 | CyPwn | 76.4 MB |
+| 283 | [社交] Apollo for Reddit - GLASS (2026-12-14) | 4.2.1 | Christian Selig (& Apollo-Reborn contributors) | 129.7 MB |
+| 284 | [社交] Facebook++ (2026-12-17) | 591.0.0 | Michael Lema | 256.5 MB |
+| 285 | [社交] Instagram Rhino (2020-09-07) | 167.0 | Michael Lema | 61.9 MB |
+| 286 | [社交] Opaline (2026-12-17) | 1.13.0 | verback2308 | 6.4 MB |
+| 287 | [社交] Reddit++ (2026-12-16) | 2026.50.0 | Moe | 143.4 MB |
+| 288 | [系统工具] InjectionIPA (2025-12-05) | 5.0 | CyPwn | 4.2 MB |
+| 289 | [系统工具] Root (2022-09-14) | 1.0.0 | CyPwn | 2.8 MB |
+| 290 | [系统工具] XPatcher (2022-01-07) | 2.2 | Wh0ba | 348.8 KB |
+| 291 | [网络工具] Phantom VPN PhantomReset (2024-08-09) | 3.9.6 | CyPwn | 27.9 MB |
+| 292 | [网络工具] StarVPN (2022-11-15) | 3.6.0 | CyPwn | 6.2 MB |
+| 293 | [网络工具] The Free VPN (2025-08-02) | 1.10.1 | CyPwn | 97.6 MB |
+| 294 | [网络工具] VPN FAST (2025-08-20) | 1.8.6 | CyPwn | 24.2 MB |
+| 295 | [网络工具] VPN Freedom (2025-08-04) | 1.2.2 | CyPwn | 5.8 MB |
+| 296 | [网络工具] VPN Proxy Master (2025-08-05) | 2.2.8 | CyPwn | 13.2 MB |
+| 297 | [阅读] AnimeFlow (2026-12-18) | 2.8.1 | openAnimeFlow | 38.2 MB |
